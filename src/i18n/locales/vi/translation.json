@@ -34,7 +34,11 @@
     "clueCollected": "Tìm thấy manh mối: {{name}}",
     "saved": "Đã lưu vào ô {{slot}}",
     "loaded": "Đã tải ô {{slot}}",
-    "noSave": "Chưa có dữ liệu lưu trong ô này."
+    "noSave": "Chưa có dữ liệu lưu trong ô này.",
+    "touchMove": "Di chuyển",
+    "touchInteract": "Tương tác",
+    "touchJump": "Nhảy",
+    "touchRun": "Chạy"
   },
   "settings": {
     "title": "Cài đặt",
@@ -103,24 +107,72 @@
     "timeline": "Dòng thời gian"
   },
   "locations": {
-    "square": { "name": "Quảng Trường Thị Trấn", "desc": "Đài phun nước Vịt Vàng giữa trung tâm." },
-    "bakery": { "name": "Tiệm Bánh Vỏ Vàng", "desc": "Mùi croissant bơ thơm và chiếc khay trống trơn." },
-    "police": { "name": "Đồn Cảnh Sát", "desc": "Huy hiệu đồng, cà phê nguội và hồ sơ thị trấn." },
-    "office": { "name": "Văn Phòng Thám Tử Vịt", "desc": "Nơi phảng phất mùi lông ướt và công lý." },
-    "cafe": { "name": "Quán Cà Phê Râu Mèo", "desc": "Ô dù sân hiên và trung tâm tin đồn." },
-    "museum": { "name": "Bảo Tàng Thị Trấn Thú", "desc": "Mái vòm đá cẩm thạch bảo vệ cổ vật quý giá." },
-    "residential": { "name": "Khu Nhà Thảo Nguyên", "desc": "Xóm nhà yên tĩnh nơi bước chân vội để lại dấu bùn." },
-    "park": { "name": "Công Viên Suối Liễu", "desc": "Ghế đá dưới tán sồi và lối đèn lồng ban đêm." }
+    "square": {
+      "name": "Quảng Trường Thị Trấn",
+      "desc": "Đài phun nước Vịt Vàng giữa trung tâm."
+    },
+    "bakery": {
+      "name": "Tiệm Bánh Vỏ Vàng",
+      "desc": "Mùi croissant bơ thơm và chiếc khay trống trơn."
+    },
+    "police": {
+      "name": "Đồn Cảnh Sát",
+      "desc": "Huy hiệu đồng, cà phê nguội và hồ sơ thị trấn."
+    },
+    "office": {
+      "name": "Văn Phòng Thám Tử Vịt",
+      "desc": "Nơi phảng phất mùi lông ướt và công lý."
+    },
+    "cafe": {
+      "name": "Quán Cà Phê Râu Mèo",
+      "desc": "Ô dù sân hiên và trung tâm tin đồn."
+    },
+    "museum": {
+      "name": "Bảo Tàng Thị Trấn Thú",
+      "desc": "Mái vòm đá cẩm thạch bảo vệ cổ vật quý giá."
+    },
+    "residential": {
+      "name": "Khu Nhà Thảo Nguyên",
+      "desc": "Xóm nhà yên tĩnh nơi bước chân vội để lại dấu bùn."
+    },
+    "park": {
+      "name": "Công Viên Suối Liễu",
+      "desc": "Ghế đá dưới tán sồi và lối đèn lồng ban đêm."
+    }
   },
   "npcs": {
-    "baker_bear": { "name": "Gấu Barnaby", "title": "Thợ làm bánh" },
-    "officer_dog": { "name": "Cảnh sát Biscuit", "title": "Cảnh sát thị trấn" },
-    "curator_owl": { "name": "Giáo sư Hoot", "title": "Giám đốc bảo tàng" },
-    "barista_cat": { "name": "Mèo Cleo", "title": "Nhân viên pha chế" },
-    "postman_rabbit": { "name": "Thỏ Pip", "title": "Nhân viên bưu điện" },
-    "florist_fox": { "name": "Cáo Ruby", "title": "Chủ tiệm hoa" },
-    "mayor_pig": { "name": "Thị trưởng Truffle", "title": "Thị trưởng" },
-    "night_raccoon": { "name": "Vesper", "title": "Vị Khách Nửa Đêm" }
+    "baker_bear": {
+      "name": "Gấu Barnaby",
+      "title": "Thợ làm bánh"
+    },
+    "officer_dog": {
+      "name": "Cảnh sát Biscuit",
+      "title": "Cảnh sát thị trấn"
+    },
+    "curator_owl": {
+      "name": "Giáo sư Hoot",
+      "title": "Giám đốc bảo tàng"
+    },
+    "barista_cat": {
+      "name": "Mèo Cleo",
+      "title": "Nhân viên pha chế"
+    },
+    "postman_rabbit": {
+      "name": "Thỏ Pip",
+      "title": "Nhân viên bưu điện"
+    },
+    "florist_fox": {
+      "name": "Cáo Ruby",
+      "title": "Chủ tiệm hoa"
+    },
+    "mayor_pig": {
+      "name": "Thị trưởng Truffle",
+      "title": "Thị trưởng"
+    },
+    "night_raccoon": {
+      "name": "Vesper",
+      "title": "Vị Khách Nửa Đêm"
+    }
   },
   "cases": {
     "case_001": {
@@ -152,24 +204,78 @@
     }
   },
   "clues": {
-    "c1_crumb_tin": { "name": "Hộp bánh trống", "desc": "Vẫn còn ấm! Dấu tay đầy bột quanh khóa, mở đúng 06:30." },
-    "c1_paw_prints": { "name": "Dấu chân dính bột", "desc": "Những bước nhảy dài phủ bột mì hướng về phía tây." },
-    "c1_rabbit_watch": { "name": "Đồng hồ bỏ túi nứt", "desc": "Dừng lúc 06:42 gần khu nhà. Khắc chữ 'P.C.'." },
-    "c1_cafe_receipt": { "name": "Hóa đơn cà phê", "desc": "In lúc 08:05 — một ly carrot latte trả bằng cúc áo." },
-    "c1_rabbit_testimony": { "name": "Lời khai của Pip", "desc": "'Tôi ngồi yên ở quán cà phê từ 06:00 đến 08:00 không nhúc nhích!'" },
-    "c1_odd_feather": { "name": "Chiếc lông huy hiệu bạc", "desc": "Nằm cạnh ghế công viên, có đóng dấu đèn lồng trăng khuyết." },
-    "c2_empty_plaque": { "name": "Bảng đồng xước nhẹ", "desc": "Tượng Vịt Vàng được nhấc rất khéo — không hề bị cạy." },
-    "c2_velvet_glove": { "name": "Găng tay nhung đỏ", "desc": "Cỡ XXL, thơm mùi sáp truffle và mực bút máy." },
-    "c2_ledger_page": { "name": "Trang sổ kho bị xé", "desc": "Ghi khoản rút tiền trái phép đúng đêm xảy ra vụ trộm." },
-    "c2_secret_blueprint": { "name": "Bản vẽ hầm bí mật", "desc": "Đường hầm nối liền Bảo tàng với Công viên Suối Liễu." },
-    "c2_mayor_testimony": { "name": "Tuyên bố của Thị trưởng", "desc": "'Ngân khố hoàn toàn sạch sẽ — tôi không vào Bảo tàng buổi tối!'" },
-    "c2_dropped_key": { "name": "Chìa đồng dự phòng", "desc": "Chìa cửa phụ bảo tàng rơi gần bụi liễu công viên." },
-    "c3_lantern": { "name": "Đèn lồng ám muội", "desc": "Đèn đồng dưới gốc sồi phảng phất dầu hoa oải hương." },
-    "c3_coded_note": { "name": "Mảnh giấy mật mã", "desc": "Trước tiệm bánh: 'Trước chuyến tàu sáng — giao Sổ Cái cho công lý.'" },
-    "c3_vault_key": { "name": "Chìa hầm dính muội", "desc": "Bám muội dầu hoa oải hương tươi từ công viên." },
-    "c3_midnight_cup": { "name": "Tách trà nguội nửa đêm", "desc": "Trà gia vị để lại trên sân hiên lúc 23:50." },
-    "c3_raccoon_confession": { "name": "Lời khai của Vesper", "desc": "'Tôi chưa hề chạm vào hầm bảo tàng — chỉ thích dạo đêm thôi!'" },
-    "c3_golden_ledger": { "name": "Sổ Cái Vàng", "desc": "Toàn bộ sổ sách chứng minh ai đứng sau vụ che đậy." }
+    "c1_crumb_tin": {
+      "name": "Hộp bánh trống",
+      "desc": "Vẫn còn ấm! Dấu tay đầy bột quanh khóa, mở đúng 06:30."
+    },
+    "c1_paw_prints": {
+      "name": "Dấu chân dính bột",
+      "desc": "Những bước nhảy dài phủ bột mì hướng về phía tây."
+    },
+    "c1_rabbit_watch": {
+      "name": "Đồng hồ bỏ túi nứt",
+      "desc": "Dừng lúc 06:42 gần khu nhà. Khắc chữ 'P.C.'."
+    },
+    "c1_cafe_receipt": {
+      "name": "Hóa đơn cà phê",
+      "desc": "In lúc 08:05 — một ly carrot latte trả bằng cúc áo."
+    },
+    "c1_rabbit_testimony": {
+      "name": "Lời khai của Pip",
+      "desc": "'Tôi ngồi yên ở quán cà phê từ 06:00 đến 08:00 không nhúc nhích!'"
+    },
+    "c1_odd_feather": {
+      "name": "Chiếc lông huy hiệu bạc",
+      "desc": "Nằm cạnh ghế công viên, có đóng dấu đèn lồng trăng khuyết."
+    },
+    "c2_empty_plaque": {
+      "name": "Bảng đồng xước nhẹ",
+      "desc": "Tượng Vịt Vàng được nhấc rất khéo — không hề bị cạy."
+    },
+    "c2_velvet_glove": {
+      "name": "Găng tay nhung đỏ",
+      "desc": "Cỡ XXL, thơm mùi sáp truffle và mực bút máy."
+    },
+    "c2_ledger_page": {
+      "name": "Trang sổ kho bị xé",
+      "desc": "Ghi khoản rút tiền trái phép đúng đêm xảy ra vụ trộm."
+    },
+    "c2_secret_blueprint": {
+      "name": "Bản vẽ hầm bí mật",
+      "desc": "Đường hầm nối liền Bảo tàng với Công viên Suối Liễu."
+    },
+    "c2_mayor_testimony": {
+      "name": "Tuyên bố của Thị trưởng",
+      "desc": "'Ngân khố hoàn toàn sạch sẽ — tôi không vào Bảo tàng buổi tối!'"
+    },
+    "c2_dropped_key": {
+      "name": "Chìa đồng dự phòng",
+      "desc": "Chìa cửa phụ bảo tàng rơi gần bụi liễu công viên."
+    },
+    "c3_lantern": {
+      "name": "Đèn lồng ám muội",
+      "desc": "Đèn đồng dưới gốc sồi phảng phất dầu hoa oải hương."
+    },
+    "c3_coded_note": {
+      "name": "Mảnh giấy mật mã",
+      "desc": "Trước tiệm bánh: 'Trước chuyến tàu sáng — giao Sổ Cái cho công lý.'"
+    },
+    "c3_vault_key": {
+      "name": "Chìa hầm dính muội",
+      "desc": "Bám muội dầu hoa oải hương tươi từ công viên."
+    },
+    "c3_midnight_cup": {
+      "name": "Tách trà nguội nửa đêm",
+      "desc": "Trà gia vị để lại trên sân hiên lúc 23:50."
+    },
+    "c3_raccoon_confession": {
+      "name": "Lời khai của Vesper",
+      "desc": "'Tôi chưa hề chạm vào hầm bảo tàng — chỉ thích dạo đêm thôi!'"
+    },
+    "c3_golden_ledger": {
+      "name": "Sổ Cái Vàng",
+      "desc": "Toàn bộ sổ sách chứng minh ai đứng sau vụ che đậy."
+    }
   },
   "links": {
     "c1_trail": "Vụn bánh dẫn thẳng tới dấu chân nhảy",
@@ -183,17 +289,54 @@
     "c3_contra": "MÂU THUẪN: Muội đèn chứng minh Vesper mở hầm!"
   },
   "suspects": {
-    "baker_bear": { "role": "Thợ làm bánh", "alibi1": "Nhào bột lúa mạch ở bếp sau từ 05:30.", "motive1": "Khó có thể tự trộm bánh mình cưng nhất." },
-    "postman_rabbit": { "role": "Nhân viên bưu điện", "alibi1": "Khai nghỉ ở quán cà phê 06:00–08:00.", "motive1": "Quá đói sau ca phân loại thư thâu đêm." },
-    "barista_cat": { "role": "Pha chế trưởng", "alibi1": "Đánh bóng thìa từ lúc bình minh.", "motive1": "Muốn hút khách sáng từ tiệm bánh.", "alibi3": "Dọn bàn cuối rồi đóng quán lúc nửa đêm.", "motive3": "Thấy có người uống trà sau giờ đóng cửa." },
-    "curator_owl": { "role": "Giám đốc bảo tàng", "alibi2": "Phân loại tranh bướm đêm ở cánh bắc.", "motive2": "Phí bảo hiểm cổ vật khá đắt đỏ." },
-    "mayor_pig": { "role": "Thị trưởng", "alibi2": "Khai ở nhà lau kính một mắt cả tối.", "motive2": "Có tin đồn ngân khố bị hụt tiền." },
-    "officer_dog": { "role": "Cảnh sát", "alibi2": "Tuần tra hàng rào đông với đèn pin kêu chít.", "motive2": "Là người giữ chìa phụ." },
-    "night_raccoon": { "role": "Vị Khách Nửa Đêm", "alibi3": "Nói chỉ hóng gió công viên.", "motive3": "Túi có dấu trăng khuyết bí ẩn." },
-    "florist_fox": { "role": "Chủ tiệm hoa", "alibi3": "Tưới hoa oải hương cạnh giàn gỗ.", "motive3": "Mùi dầu đèn giống hệt tiệm của cô." }
+    "baker_bear": {
+      "role": "Thợ làm bánh",
+      "alibi1": "Nhào bột lúa mạch ở bếp sau từ 05:30.",
+      "motive1": "Khó có thể tự trộm bánh mình cưng nhất."
+    },
+    "postman_rabbit": {
+      "role": "Nhân viên bưu điện",
+      "alibi1": "Khai nghỉ ở quán cà phê 06:00–08:00.",
+      "motive1": "Quá đói sau ca phân loại thư thâu đêm."
+    },
+    "barista_cat": {
+      "role": "Pha chế trưởng",
+      "alibi1": "Đánh bóng thìa từ lúc bình minh.",
+      "motive1": "Muốn hút khách sáng từ tiệm bánh.",
+      "alibi3": "Dọn bàn cuối rồi đóng quán lúc nửa đêm.",
+      "motive3": "Thấy có người uống trà sau giờ đóng cửa."
+    },
+    "curator_owl": {
+      "role": "Giám đốc bảo tàng",
+      "alibi2": "Phân loại tranh bướm đêm ở cánh bắc.",
+      "motive2": "Phí bảo hiểm cổ vật khá đắt đỏ."
+    },
+    "mayor_pig": {
+      "role": "Thị trưởng",
+      "alibi2": "Khai ở nhà lau kính một mắt cả tối.",
+      "motive2": "Có tin đồn ngân khố bị hụt tiền."
+    },
+    "officer_dog": {
+      "role": "Cảnh sát",
+      "alibi2": "Tuần tra hàng rào đông với đèn pin kêu chít.",
+      "motive2": "Là người giữ chìa phụ."
+    },
+    "night_raccoon": {
+      "role": "Vị Khách Nửa Đêm",
+      "alibi3": "Nói chỉ hóng gió công viên.",
+      "motive3": "Túi có dấu trăng khuyết bí ẩn."
+    },
+    "florist_fox": {
+      "role": "Chủ tiệm hoa",
+      "alibi3": "Tưới hoa oải hương cạnh giàn gỗ.",
+      "motive3": "Mùi dầu đèn giống hệt tiệm của cô."
+    }
   },
   "dialogue": {
-    "common": { "bye": "Hẹn gặp lại.", "thanks": "Manh mối quý giá, cảm ơn!" },
+    "common": {
+      "bye": "Hẹn gặp lại.",
+      "thanks": "Manh mối quý giá, cảm ơn!"
+    },
     "baker_bear": {
       "c1_intro": "Ôi Thám tử Vịt! Nguy rồi! Khay bánh croissant quý giá của tôi bay mất tiêu!",
       "c1_q1": "Lần cuối bác thấy khay bánh là lúc nào?",

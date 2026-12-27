@@ -34,7 +34,11 @@
     "clueCollected": "Indice trouvé : {{name}}",
     "saved": "Sauvegardé dans l'emplacement {{slot}}",
     "loaded": "Emplacement {{slot}} chargé",
-    "noSave": "Aucune sauvegarde ici."
+    "noSave": "Aucune sauvegarde ici.",
+    "touchMove": "Bouger",
+    "touchInteract": "Action",
+    "touchJump": "Sauter",
+    "touchRun": "Courir"
   },
   "settings": {
     "title": "Paramètres",
@@ -103,24 +107,72 @@
     "timeline": "Chronologie"
   },
   "locations": {
-    "square": { "name": "Place du Bourg", "desc": "La Fontaine du Canard d'Or au cœur du village." },
-    "bakery": { "name": "Boulangerie Croûte d'Or", "desc": "Parfum de croissant chaud et plateau vide." },
-    "police": { "name": "Commissariat", "desc": "Badges dorés, café tiède et archives." },
-    "office": { "name": "Agence Canard Détective", "desc": "Un bureau sentant la plume humide et la justice." },
-    "cafe": { "name": "Café Moustache & Grain", "desc": "Parasols douillets et quartier général des potins." },
-    "museum": { "name": "Musée de Bourg-Animal", "desc": "Salle en marbre à dôme abritant les reliques." },
-    "residential": { "name": "Cottages du Pré", "desc": "Maisons calmes où la hâte laisse des traces." },
-    "park": { "name": "Parc des Saules", "desc": "Bancs de chêne et lanternes à la nuit tombée." }
+    "square": {
+      "name": "Place du Bourg",
+      "desc": "La Fontaine du Canard d'Or au cœur du village."
+    },
+    "bakery": {
+      "name": "Boulangerie Croûte d'Or",
+      "desc": "Parfum de croissant chaud et plateau vide."
+    },
+    "police": {
+      "name": "Commissariat",
+      "desc": "Badges dorés, café tiède et archives."
+    },
+    "office": {
+      "name": "Agence Canard Détective",
+      "desc": "Un bureau sentant la plume humide et la justice."
+    },
+    "cafe": {
+      "name": "Café Moustache & Grain",
+      "desc": "Parasols douillets et quartier général des potins."
+    },
+    "museum": {
+      "name": "Musée de Bourg-Animal",
+      "desc": "Salle en marbre à dôme abritant les reliques."
+    },
+    "residential": {
+      "name": "Cottages du Pré",
+      "desc": "Maisons calmes où la hâte laisse des traces."
+    },
+    "park": {
+      "name": "Parc des Saules",
+      "desc": "Bancs de chêne et lanternes à la nuit tombée."
+    }
   },
   "npcs": {
-    "baker_bear": { "name": "Barnabé l'Ours", "title": "Boulanger" },
-    "officer_dog": { "name": "Sergent Biscuit", "title": "Constable" },
-    "curator_owl": { "name": "Professeur Hoot", "title": "Conservateur" },
-    "barista_cat": { "name": "Cléo Moustache", "title": "Barista" },
-    "postman_rabbit": { "name": "Pip Trèfle", "title": "Facteur express" },
-    "florist_fox": { "name": "Rubis Ronce", "title": "Fleuriste" },
-    "mayor_pig": { "name": "Maire Truffe", "title": "Maire" },
-    "night_raccoon": { "name": "Vesper", "title": "Visiteur de Minuit" }
+    "baker_bear": {
+      "name": "Barnabé l'Ours",
+      "title": "Boulanger"
+    },
+    "officer_dog": {
+      "name": "Sergent Biscuit",
+      "title": "Constable"
+    },
+    "curator_owl": {
+      "name": "Professeur Hoot",
+      "title": "Conservateur"
+    },
+    "barista_cat": {
+      "name": "Cléo Moustache",
+      "title": "Barista"
+    },
+    "postman_rabbit": {
+      "name": "Pip Trèfle",
+      "title": "Facteur express"
+    },
+    "florist_fox": {
+      "name": "Rubis Ronce",
+      "title": "Fleuriste"
+    },
+    "mayor_pig": {
+      "name": "Maire Truffe",
+      "title": "Maire"
+    },
+    "night_raccoon": {
+      "name": "Vesper",
+      "title": "Visiteur de Minuit"
+    }
   },
   "cases": {
     "case_001": {
@@ -152,24 +204,78 @@
     }
   },
   "clues": {
-    "c1_crumb_tin": { "name": "Boîte à croissants vide", "desc": "Encore tiède ! Farine sur le loquet, ouverte à 06:30." },
-    "c1_paw_prints": { "name": "Traces farineuses", "desc": "Longues empreintes bondissantes filant vers l'ouest." },
-    "c1_rabbit_watch": { "name": "Montre cassée", "desc": "Arrêtée à 06:42. Gravée 'P.C.'." },
-    "c1_cafe_receipt": { "name": "Ticket du café", "desc": "08:05 — Un latte carotte payé en boutons." },
-    "c1_rabbit_testimony": { "name": "Alibi de Pip", "desc": "'Je suis resté sage au café de 06:00 à 08:00 !'" },
-    "c1_odd_feather": { "name": "Plume argentée", "desc": "Marquée d'une petite lanterne en croissant." },
-    "c2_empty_plaque": { "name": "Plaque rayée", "desc": "Soulevée avec soin — aucune trace d'effraction." },
-    "c2_velvet_glove": { "name": "Gant de velours", "desc": "Taille XXL, parfumé à la truffe et à l'encre." },
-    "c2_ledger_page": { "name": "Page du registre", "desc": "Retrait suspect le soir du vol au musée." },
-    "c2_secret_blueprint": { "name": "Plan de la voûte", "desc": "Un tunnel relie le Musée au Parc des Saules." },
-    "c2_mayor_testimony": { "name": "Déclaration du maire", "desc": "'Il ne manque rien et je n'entre jamais au musée !'" },
-    "c2_dropped_key": { "name": "Double en laiton", "desc": "Clé latérale trouvée près du saule." },
-    "c3_lantern": { "name": "Lanterne fumeuse", "desc": "Sous le chêne, parfumée à l'huile de lavande." },
-    "c3_coded_note": { "name": "Mot codé", "desc": "'Avant le train de l'aube — rends le Livre à la justice.'" },
-    "c3_vault_key": { "name": "Clé noircie", "desc": "Suie fraîche de lavande provenant du parc." },
-    "c3_midnight_cup": { "name": "Tasse de thé froide", "desc": "Laissée sur la terrasse à 23:50." },
-    "c3_raccoon_confession": { "name": "Déclaration de Vesper", "desc": "'Je n'ai jamais touché la voûte, j'aime la nuit !'" },
-    "c3_golden_ledger": { "name": "Le Livre d'Or", "desc": "Comptabilité complète prouvant la dissimulation." }
+    "c1_crumb_tin": {
+      "name": "Boîte à croissants vide",
+      "desc": "Encore tiède ! Farine sur le loquet, ouverte à 06:30."
+    },
+    "c1_paw_prints": {
+      "name": "Traces farineuses",
+      "desc": "Longues empreintes bondissantes filant vers l'ouest."
+    },
+    "c1_rabbit_watch": {
+      "name": "Montre cassée",
+      "desc": "Arrêtée à 06:42. Gravée 'P.C.'."
+    },
+    "c1_cafe_receipt": {
+      "name": "Ticket du café",
+      "desc": "08:05 — Un latte carotte payé en boutons."
+    },
+    "c1_rabbit_testimony": {
+      "name": "Alibi de Pip",
+      "desc": "'Je suis resté sage au café de 06:00 à 08:00 !'"
+    },
+    "c1_odd_feather": {
+      "name": "Plume argentée",
+      "desc": "Marquée d'une petite lanterne en croissant."
+    },
+    "c2_empty_plaque": {
+      "name": "Plaque rayée",
+      "desc": "Soulevée avec soin — aucune trace d'effraction."
+    },
+    "c2_velvet_glove": {
+      "name": "Gant de velours",
+      "desc": "Taille XXL, parfumé à la truffe et à l'encre."
+    },
+    "c2_ledger_page": {
+      "name": "Page du registre",
+      "desc": "Retrait suspect le soir du vol au musée."
+    },
+    "c2_secret_blueprint": {
+      "name": "Plan de la voûte",
+      "desc": "Un tunnel relie le Musée au Parc des Saules."
+    },
+    "c2_mayor_testimony": {
+      "name": "Déclaration du maire",
+      "desc": "'Il ne manque rien et je n'entre jamais au musée !'"
+    },
+    "c2_dropped_key": {
+      "name": "Double en laiton",
+      "desc": "Clé latérale trouvée près du saule."
+    },
+    "c3_lantern": {
+      "name": "Lanterne fumeuse",
+      "desc": "Sous le chêne, parfumée à l'huile de lavande."
+    },
+    "c3_coded_note": {
+      "name": "Mot codé",
+      "desc": "'Avant le train de l'aube — rends le Livre à la justice.'"
+    },
+    "c3_vault_key": {
+      "name": "Clé noircie",
+      "desc": "Suie fraîche de lavande provenant du parc."
+    },
+    "c3_midnight_cup": {
+      "name": "Tasse de thé froide",
+      "desc": "Laissée sur la terrasse à 23:50."
+    },
+    "c3_raccoon_confession": {
+      "name": "Déclaration de Vesper",
+      "desc": "'Je n'ai jamais touché la voûte, j'aime la nuit !'"
+    },
+    "c3_golden_ledger": {
+      "name": "Le Livre d'Or",
+      "desc": "Comptabilité complète prouvant la dissimulation."
+    }
   },
   "links": {
     "c1_trail": "Les miettes mènent aux traces de bond",
@@ -183,17 +289,54 @@
     "c3_contra": "CONTRADICTION : La suie prouve l'ouverture !"
   },
   "suspects": {
-    "baker_bear": { "role": "Boulanger", "alibi1": "Pétrissait du seigle depuis 05:30.", "motive1": "Il aime trop ses croissants pour les voler." },
-    "postman_rabbit": { "role": "Facteur", "alibi1": "Prétend être resté au café 06:00–08:00.", "motive1": "Affamé après sa garde de nuit." },
-    "barista_cat": { "role": "Barista", "alibi1": "Polissait des cuillères dès l'aube.", "motive1": "Convoitait la clientèle matinale.", "alibi3": "A fermé à minuit.", "motive3": "A vu un client tardif." },
-    "curator_owl": { "role": "Conservateur", "alibi2": "Cataloguait des papillons de nuit.", "motive2": "Assurance très élevée." },
-    "mayor_pig": { "role": "Maire", "alibi2": "Prétend avoir poli son monocle.", "motive2": "Rumeurs de déficit municipal." },
-    "officer_dog": { "role": "Constable", "alibi2": "Patrouillait la clôture est.", "motive2": "Garde les doubles des clés." },
-    "night_raccoon": { "role": "Visiteur", "alibi3": "Prenait simplement l'air.", "motive3": "Porte le sceau de la lanterne." },
-    "florist_fox": { "role": "Fleuriste", "alibi3": "Arrosait la lavande nocturne.", "motive3": "L'huile sent sa boutique." }
+    "baker_bear": {
+      "role": "Boulanger",
+      "alibi1": "Pétrissait du seigle depuis 05:30.",
+      "motive1": "Il aime trop ses croissants pour les voler."
+    },
+    "postman_rabbit": {
+      "role": "Facteur",
+      "alibi1": "Prétend être resté au café 06:00–08:00.",
+      "motive1": "Affamé après sa garde de nuit."
+    },
+    "barista_cat": {
+      "role": "Barista",
+      "alibi1": "Polissait des cuillères dès l'aube.",
+      "motive1": "Convoitait la clientèle matinale.",
+      "alibi3": "A fermé à minuit.",
+      "motive3": "A vu un client tardif."
+    },
+    "curator_owl": {
+      "role": "Conservateur",
+      "alibi2": "Cataloguait des papillons de nuit.",
+      "motive2": "Assurance très élevée."
+    },
+    "mayor_pig": {
+      "role": "Maire",
+      "alibi2": "Prétend avoir poli son monocle.",
+      "motive2": "Rumeurs de déficit municipal."
+    },
+    "officer_dog": {
+      "role": "Constable",
+      "alibi2": "Patrouillait la clôture est.",
+      "motive2": "Garde les doubles des clés."
+    },
+    "night_raccoon": {
+      "role": "Visiteur",
+      "alibi3": "Prenait simplement l'air.",
+      "motive3": "Porte le sceau de la lanterne."
+    },
+    "florist_fox": {
+      "role": "Fleuriste",
+      "alibi3": "Arrosait la lavande nocturne.",
+      "motive3": "L'huile sent sa boutique."
+    }
   },
   "dialogue": {
-    "common": { "bye": "À bientôt.", "thanks": "Indice précieux, merci !" },
+    "common": {
+      "bye": "À bientôt.",
+      "thanks": "Indice précieux, merci !"
+    },
     "baker_bear": {
       "c1_intro": "Détective ! Catastrophe ! Tous mes croissants ont disparu !",
       "c1_q1": "Quand avez-vous vu le plateau ?",

@@ -55,37 +55,37 @@ def build_duck_detective():
     foot_r.location = (0.16, -0.05, 0.08)
     body_piv.location = (0, 0.0, 0.50)
 
-    # Plump rubber-duck body (lathe profile)
-    make_uv_sphere("DuckBody", radius=0.39, scale=(1.02, 1.15, 0.94), mat=mat_yellow, parent=body_piv, location=(0, 0.02, 0.0))
-    # Chest puff
-    make_uv_sphere("DuckChest", radius=0.25, scale=(0.95, 0.72, 0.9), mat=mat_yellow, parent=body_piv, location=(0, -0.22, 0.08))
+    # Plump rubber-duck body tucked cleanly inside the trench coat (front Y reaches -0.306)
+    make_uv_sphere("DuckBody", radius=0.36, scale=(0.95, 0.96, 0.92), mat=mat_yellow, parent=body_piv, location=(0, 0.04, -0.02))
+    # Subtle neck/upper chest fluff sitting neatly above the collar opening (never punches through coat!)
+    make_uv_sphere("DuckChest", radius=0.18, scale=(0.82, 0.52, 0.65), mat=mat_yellow, parent=body_piv, location=(0, -0.14, 0.21))
 
     # Cute curled duck tail
     make_uv_sphere("DuckTail", radius=0.16, scale=(0.9, 1.5, 0.75), mat=mat_yellow, parent=tail_piv, location=(0, 0.1, 0.07), rotation=(math.radians(32), 0, 0))
 
-    # Little trench coat cape/collar wrapped neatly around shoulders
+    # Full-coverage trench coat cleanly enveloping front chest, sides, and back (front Y reaches -0.435)
     make_lathe("TrenchBody", [
-        (0.41, -0.18),
-        (0.425, -0.02),
-        (0.395, 0.14),
-        (0.30, 0.25),
-        (0.24, 0.27),
-    ], segments=24, mat=mat_trench, parent=body_piv, location=(0, 0.04, 0.02))
-    # Coat belt
-    make_torus("TrenchBelt", major_radius=0.41, minor_radius=0.032, mat=mat_trench_d, parent=body_piv, location=(0, 0.04, -0.04))
-    make_box("BeltBuckle", size=(0.11, 0.04, 0.08), mat=mat_brass, parent=body_piv, location=(0, -0.37, -0.04), bevel=0.01)
-    # Shirt collar + red bowtie
-    make_cylinder("ShirtFront", radius1=0.15, radius2=0.12, depth=0.16, mat=mat_shirt, parent=body_piv, location=(0, -0.31, 0.19), rotation=(math.radians(24), 0, 0))
-    make_box("BowL", size=(0.09, 0.04, 0.07), mat=mat_bow, parent=body_piv, location=(-0.065, -0.37, 0.24), rotation=(0, math.radians(-12), 0), bevel=0.012)
-    make_box("BowR", size=(0.09, 0.04, 0.07), mat=mat_bow, parent=body_piv, location=(0.065, -0.37, 0.24), rotation=(0, math.radians(12), 0), bevel=0.012)
-    make_uv_sphere("BowKnot", radius=0.032, mat=mat_bow, parent=body_piv, location=(0, -0.38, 0.24))
-    # Lapels
-    make_box("LapelL", size=(0.10, 0.04, 0.22), mat=mat_trench_d, parent=body_piv, location=(-0.15, -0.34, 0.18), rotation=(math.radians(15), math.radians(-22), math.radians(-18)), bevel=0.01)
-    make_box("LapelR", size=(0.10, 0.04, 0.22), mat=mat_trench_d, parent=body_piv, location=(0.15, -0.34, 0.18), rotation=(math.radians(15), math.radians(22), math.radians(18)), bevel=0.01)
-    # Buttons
-    for z in (-0.11, -0.01, 0.09):
-        make_uv_sphere(f"CoatBtnL_{z:.2f}", radius=0.025, mat=mat_trench_d, parent=body_piv, location=(-0.10, -0.39, z))
-        make_uv_sphere(f"CoatBtnR_{z:.2f}", radius=0.025, mat=mat_trench_d, parent=body_piv, location=(0.10, -0.39, z))
+        (0.43, -0.20),
+        (0.455, -0.02),
+        (0.43, 0.14),
+        (0.34, 0.25),
+        (0.26, 0.28),
+    ], segments=28, mat=mat_trench, parent=body_piv, location=(0, 0.02, 0.02))
+    # Coat belt & proud brass buckle
+    make_torus("TrenchBelt", major_radius=0.455, minor_radius=0.036, mat=mat_trench_d, parent=body_piv, location=(0, 0.02, -0.04))
+    make_box("BeltBuckle", size=(0.12, 0.055, 0.09), mat=mat_brass, parent=body_piv, location=(0, -0.44, -0.04), bevel=0.012)
+    # Shirt collar + red bowtie seated cleanly on the front chest
+    make_cylinder("ShirtFront", radius1=0.155, radius2=0.125, depth=0.18, mat=mat_shirt, parent=body_piv, location=(0, -0.31, 0.20), rotation=(math.radians(22), 0, 0))
+    make_box("BowL", size=(0.095, 0.045, 0.075), mat=mat_bow, parent=body_piv, location=(-0.068, -0.405, 0.235), rotation=(0, math.radians(-12), 0), bevel=0.012)
+    make_box("BowR", size=(0.095, 0.045, 0.075), mat=mat_bow, parent=body_piv, location=(0.068, -0.405, 0.235), rotation=(0, math.radians(12), 0), bevel=0.012)
+    make_uv_sphere("BowKnot", radius=0.035, mat=mat_bow, parent=body_piv, location=(0, -0.42, 0.235))
+    # Lapels hugging the front slope of the trench coat
+    make_box("LapelL", size=(0.11, 0.048, 0.24), mat=mat_trench_d, parent=body_piv, location=(-0.155, -0.38, 0.175), rotation=(math.radians(18), math.radians(-22), math.radians(-18)), bevel=0.01)
+    make_box("LapelR", size=(0.11, 0.048, 0.24), mat=mat_trench_d, parent=body_piv, location=(0.155, -0.38, 0.175), rotation=(math.radians(18), math.radians(22), math.radians(18)), bevel=0.01)
+    # Double-breasted coat buttons following coat curvature
+    for z, by in ((-0.12, -0.428), (-0.01, -0.448), (0.09, -0.436)):
+        make_uv_sphere(f"CoatBtnL_{z:.2f}", radius=0.027, mat=mat_trench_d, parent=body_piv, location=(-0.105, by, z))
+        make_uv_sphere(f"CoatBtnR_{z:.2f}", radius=0.027, mat=mat_trench_d, parent=body_piv, location=(0.105, by, z))
 
     # Head
     make_uv_sphere("DuckHead", radius=0.33, scale=(1.04, 1.0, 0.96), mat=mat_yellow, parent=head_piv, location=(0, 0, 0.16))
@@ -121,18 +121,141 @@ def build_duck_detective():
     make_torus("HatBand", major_radius=0.29, minor_radius=0.032, mat=mat_band, parent=head_piv, location=(0, 0.01, 0.46))
     make_uv_sphere("HatPin", radius=0.035, mat=mat_brass, parent=head_piv, location=(0.28, -0.08, 0.47))
 
-    # Wings (flippers) — right wing carries brass Magnifying Glass!
-    make_uv_sphere("WingLMesh", radius=0.20, scale=(0.45, 0.85, 1.25), mat=mat_yellow, parent=wing_l, location=(-0.05, 0.02, -0.06), rotation=(math.radians(10), math.radians(18), 0))
-    make_uv_sphere("WingRMesh", radius=0.20, scale=(0.45, 0.85, 1.25), mat=mat_yellow, parent=wing_r, location=(0.05, 0.02, -0.06), rotation=(math.radians(10), math.radians(-18), 0))
-    # Trench sleeves accents
-    make_cylinder("SleeveL", radius1=0.11, radius2=0.125, depth=0.16, mat=mat_trench, parent=wing_l, location=(-0.02, 0.0, 0.05), rotation=(0, math.radians(-22), 0))
-    make_cylinder("SleeveR", radius1=0.11, radius2=0.125, depth=0.16, mat=mat_trench, parent=wing_r, location=(0.02, 0.0, 0.05), rotation=(0, math.radians(22), 0))
+    # Helper: closed oval tapered loft (rx, ry, z) so sleeves match the flattened duck wing cleanly
+    def make_oval_lathe(name, profile, segments=24, mat=None, parent=None, location=(0, 0, 0), rotation=(0, 0, 0)):
+        bm = bmesh.new()
+        rings = []
+        for rx, ry, z in profile:
+            ring = []
+            for i in range(segments):
+                ang = 2.0 * math.pi * i / segments
+                ring.append(bm.verts.new((rx * math.cos(ang), ry * math.sin(ang), z)))
+            rings.append(ring)
+        for k in range(len(rings) - 1):
+            r0, r1 = rings[k], rings[k + 1]
+            for i in range(segments):
+                ni = (i + 1) % segments
+                bm.faces.new((r0[i], r0[ni], r1[ni], r1[i]))
+        if profile[0][0] > 0.001 and profile[0][1] > 0.001:
+            bm.faces.new(list(reversed(rings[0])))
+        if profile[-1][0] > 0.001 and profile[-1][1] > 0.001:
+            bm.faces.new(rings[-1])
+        return create_mesh_obj(name, bm, mat=mat, parent=parent, location=location, rotation=rotation, smooth=True)
 
-    # Magnifying glass attached to right wing
-    mag_piv = make_empty("Magnifier", parent=wing_r, location=(0.12, -0.22, -0.10), rotation=(math.radians(-65), math.radians(10), 0))
-    make_cylinder("MagHandle", radius1=0.022, radius2=0.028, depth=0.24, mat=mat_trench_d, parent=mag_piv, location=(0, 0, 0))
-    make_torus("MagRim", major_radius=0.11, minor_radius=0.018, mat=mat_brass, parent=mag_piv, location=(0, 0, 0.22), rotation=(math.radians(90), 0, 0))
-    make_cylinder("MagLens", radius1=0.105, radius2=0.105, depth=0.018, mat=mat_lens, parent=mag_piv, location=(0, 0, 0.22), rotation=(math.radians(90), 0, 0))
+    # Wings & tailored sleeves — aligned along a shared ArmAxis so zero gaps or wall piercing can occur!
+    wing_axes = {}
+    for side, piv, s in (("L", wing_l, -1.0), ("R", wing_r, 1.0)):
+        # In Blender right-hand rule around +Y: negative rot_y tilts -Z outward toward +X (right side)
+        ax = make_empty(
+            f"ArmAxis_{side}",
+            parent=piv,
+            location=(s * 0.025, 0.0, 0.015),
+            rotation=(math.radians(-6), -s * math.radians(22), 0),
+        )
+        wing_axes[side] = ax
+
+        # Seamless shoulder cap blending smoothly into the trench coat torso
+        make_uv_sphere(
+            f"ShoulderCap_{side}",
+            radius=0.145,
+            scale=(0.88, 1.05, 0.88),
+            mat=mat_trench,
+            parent=ax,
+            location=(0, 0, 0.055),
+        )
+        # Solid oval trench coat sleeve (wider in Y than X to enclose the flipper cleanly)
+        make_oval_lathe(
+            f"Sleeve_{side}",
+            [
+                (0.114, 0.136, -0.105),
+                (0.120, 0.142, -0.02),
+                (0.126, 0.148, 0.08),
+            ],
+            segments=24,
+            mat=mat_trench,
+            parent=ax,
+        )
+        # Rolled cuff band + recessed solid dark lining cap so looking underneath never shows a hole
+        make_oval_lathe(
+            f"CuffBand_{side}",
+            [
+                (0.120, 0.142, -0.118),
+                (0.129, 0.151, -0.100),
+                (0.129, 0.151, -0.068),
+                (0.121, 0.143, -0.056),
+            ],
+            segments=24,
+            mat=mat_trench_d,
+            parent=ax,
+        )
+        make_oval_lathe(
+            f"CuffLining_{side}",
+            [
+                (0.108, 0.130, -0.116),
+                (0.108, 0.130, -0.092),
+            ],
+            segments=24,
+            mat=mat_trench_d,
+            parent=ax,
+        )
+        # Brass coat-cuff button on outer front face
+        make_uv_sphere(
+            f"CuffBtn_{side}",
+            radius=0.019,
+            mat=mat_brass,
+            parent=ax,
+            location=(s * 0.128, -0.042, -0.086),
+        )
+        # Sculpted yellow wing/arm emerging cleanly from the center of the cuff lining (strictly smaller than cuff)
+        make_oval_lathe(
+            f"Wing{side}Mesh",
+            [
+                (0.042, 0.062, -0.275),
+                (0.068, 0.096, -0.220),
+                (0.074, 0.104, -0.140),
+                (0.070, 0.098, -0.065),
+                (0.058, 0.080, 0.020),
+            ],
+            segments=22,
+            mat=mat_yellow,
+            parent=ax,
+        )
+        # Rounded flipper tip / mitten pad
+        make_uv_sphere(
+            f"Wing{side}Hand",
+            radius=0.075,
+            scale=(0.82, 1.05, 0.88),
+            mat=mat_yellow,
+            parent=ax,
+            location=(0.0, -0.018, -0.258),
+        )
+
+    # Magnifying glass held properly in the RIGHT hand — handle clasped forward-up, lens clear of arm & coat
+    mag_ax = wing_axes["R"]
+    # Small yellow thumb/feather wrap curling over the handle so it reads as firmly gripped
+    make_uv_sphere(
+        "WingRThumb",
+        radius=0.036,
+        scale=(0.95, 1.15, 0.82),
+        mat=mat_yellow,
+        parent=mag_ax,
+        location=(0.032, -0.088, -0.238),
+        rotation=(math.radians(35), 0, math.radians(-18)),
+    )
+    # Grip sits right against the outer-front edge of WingRHand; +X rot swings +Z forward (-Y), +Y rot leans +Z outward (+X)
+    mag_piv = make_empty(
+        "Magnifier",
+        parent=mag_ax,
+        location=(0.068, -0.094, -0.250),
+        rotation=(math.radians(54), math.radians(20), 0),
+    )
+    # Brass end pommel, dark polished wood handle, and brass collar ferrule
+    make_uv_sphere("MagPommel", radius=0.026, mat=mat_brass, parent=mag_piv, location=(0, 0, -0.048))
+    make_cylinder("MagHandle", radius1=0.022, radius2=0.026, depth=0.19, mat=mat_trench_d, parent=mag_piv, location=(0, 0, 0.045))
+    make_cylinder("MagFerrule", radius1=0.031, radius2=0.028, depth=0.030, mat=mat_brass, parent=mag_piv, location=(0, 0, 0.148))
+    # Brass rim & glossy lens seated directly atop the ferrule (bottom of rim z = 0.270 - 0.108 = 0.162)
+    make_torus("MagRim", major_radius=0.108, minor_radius=0.017, mat=mat_brass, parent=mag_piv, location=(0, 0, 0.270), rotation=(math.radians(90), 0, 0))
+    make_cylinder("MagLens", radius1=0.100, radius2=0.100, depth=0.015, mat=mat_lens, parent=mag_piv, location=(0, 0, 0.270), rotation=(math.radians(90), 0, 0))
 
     # Webbed orange feet
     for side, piv in (("L", foot_l), ("R", foot_r)):
@@ -167,7 +290,7 @@ def build_duck_detective():
     keyframe_transform(wing_l, 48, rotation=(0, 0, 0))
     a_wr = new_clip(wing_r, "Idle")
     keyframe_transform(wing_r, 1, rotation=(0, 0, 0))
-    keyframe_transform(wing_r, 24, rotation=(0.08, -0.08, 0))
+    keyframe_transform(wing_r, 24, rotation=(-0.08, -0.08, 0))
     keyframe_transform(wing_r, 48, rotation=(0, 0, 0))
     a_tl = new_clip(tail_piv, "Idle")
     keyframe_transform(tail_piv, 1, rotation=(0, 0, 0))
@@ -241,7 +364,7 @@ def build_duck_detective():
     keyframe_transform(head_piv, 16, rotation=(0, 0, 0))
     finish_clip([(body_piv, a_b), (head_piv, a_h)], "Turn")
 
-    # 5. Investigate (lean down, raise magnifying glass!)
+    # 5. Investigate (lean down, raise magnifying glass FORWARD to inspect clues!)
     a_b = new_clip(body_piv, "Investigate")
     keyframe_transform(body_piv, 1, location=(0, 0, 0.50), rotation=(0, 0, 0))
     keyframe_transform(body_piv, 14, location=(0, -0.06, 0.44), rotation=(0.34, 0, 0))
@@ -254,8 +377,9 @@ def build_duck_detective():
     keyframe_transform(head_piv, 46, rotation=(0, 0, 0))
     a_wr = new_clip(wing_r, "Investigate")
     keyframe_transform(wing_r, 1, rotation=(0, 0, 0))
-    keyframe_transform(wing_r, 14, rotation=(1.15, -0.35, 0.25))
-    keyframe_transform(wing_r, 34, rotation=(1.18, -0.20, 0.10))
+    # Negative X rotation swings the hanging right arm (-Z) FORWARD (-Y) and up
+    keyframe_transform(wing_r, 14, rotation=(-1.05, 0.18, 0.0))
+    keyframe_transform(wing_r, 34, rotation=(-1.08, 0.12, -0.06))
     keyframe_transform(wing_r, 46, rotation=(0, 0, 0))
     finish_clip([(body_piv, a_b), (head_piv, a_h), (wing_r, a_wr)], "Investigate")
 
@@ -272,7 +396,7 @@ def build_duck_detective():
     keyframe_transform(wing_l, 32, rotation=(0, 0, 0))
     a_wr = new_clip(wing_r, "Discovery")
     keyframe_transform(wing_r, 1, rotation=(0, 0, 0))
-    keyframe_transform(wing_r, 14, rotation=(0.45, -1.25, -0.2))
+    keyframe_transform(wing_r, 14, rotation=(-0.45, -1.25, -0.2))
     keyframe_transform(wing_r, 32, rotation=(0, 0, 0))
     finish_clip([(body_piv, a_b), (wing_l, a_wl), (wing_r, a_wr)], "Discovery")
 

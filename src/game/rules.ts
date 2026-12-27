@@ -157,3 +157,38 @@ export function moveArrayItem<T>(arr: T[], fromIndex: number, toIndex: number): 
   copy.splice(toIndex, 0, item);
   return copy;
 }
+
+export interface CircleObstacle {
+  x: number;
+  z: number;
+  radius: number;
+}
+
+export function resolveCircleObstacles(
+  x: number,
+  z: number,
+  playerRadius: number,
+  obstacles: CircleObstacle[],
+): { x: number; z: number } {
+  let rx = x;
+  let rz = z;
+  for (let pass = 0; pass < 2; pass++) {
+    for (const obs of obstacles) {
+      const dx = rx - obs.x;
+      const dz = rz - obs.z;
+      const minDist = playerRadius + obs.radius;
+      const distSq = dx * dx + dz * dz;
+      if (distSq < minDist * minDist) {
+        const dist = Math.sqrt(distSq);
+        if (dist > 0.0001) {
+          const push = (minDist - dist) / dist;
+          rx += dx * push;
+          rz += dz * push;
+        } else {
+          rx += minDist;
+        }
+      }
+    }
+  }
+  return { x: rx, z: rz };
+}

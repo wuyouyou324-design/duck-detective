@@ -1,5 +1,6 @@
 import RAPIER from '@dimforge/rapier3d-compat';
 import { RESIDENTIAL_HOUSES, TOWN_BOUNDS, TOWN_LOCATIONS } from '../data/locations';
+import { resolveCircleObstacles, type CircleObstacle } from './rules';
 
 export interface CharacterPhysicsState {
   x: number;
@@ -136,15 +137,40 @@ export class PhysicsWorld {
     }
   }
 
-  step(dx: number, dz: number, vy: number, dt: number): CharacterPhysicsState {
+  step(
+    dx: number,
+    dz: number,
+    vy: number,
+    dt: number,
+    dynamicObstacles: CircleObstacle[] = [],
+  ): CharacterPhysicsState {
+    const pr = 0.52;
+
     if (this.ready && this.world && this.playerBody && this.playerCollider && this.controller) {
       const desired = { x: dx, y: vy * dt, z: dz };
       this.controller.computeColliderMovement(this.playerCollider, desired);
       const corrected = this.controller.computedMovement();
       const cur = this.playerBody.translation();
-      const nx = Math.max(TOWN_BOUNDS.minX, Math.min(TOWN_BOUNDS.maxX, cur.x + corrected.x));
+      let nx = cur.x + corrected.x;
       const ny = Math.max(0.85, cur.y + corrected.y);
-      const nz = Math.max(TOWN_BOUNDS.minZ, Math.min(TOWN_BOUNDS.maxZ, cur.z + corrected.z));
+      let nz = cur.z + corrected.z;
+
+      if (dynamicObstacles.length > 0) {
+        const pushed = resolveCircleObstacles(nx, nz, pr, dynamicObstacles);
+        nx = pushed.x;
+        nz = pushed.z;
+        // Keep clear of central fountain & world bounds after pushout
+        const fDist = Math.hypot(nx, nz);
+        if (fDist < this.fountainRadius + pr && fDist > 0.001) {
+          const push = (this.fountainRadius + pr) / fDist;
+          nx *= push;
+          nz *= push;
+        }
+      }
+
+      nx = Math.max(TOWN_BOUNDS.minX, Math.min(TOWN_BOUNDS.maxX, nx));
+      nz = Math.max(TOWN_BOUNDS.minZ, Math.min(TOWN_BOUNDS.maxZ, nz));
+
       this.playerBody.setNextKinematicTranslation({ x: nx, y: ny, z: nz });
       this.world.step();
 
@@ -163,7 +189,12 @@ export class PhysicsWorld {
     // Fallback circle/AABB slide
     let nx = Math.max(TOWN_BOUNDS.minX, Math.min(TOWN_BOUNDS.maxX, this.pos.x + dx));
     let nz = Math.max(TOWN_BOUNDS.minZ, Math.min(TOWN_BOUNDS.maxZ, this.pos.z + dz));
-    const pr = 0.55;
+
+    if (dynamicObstacles.length > 0) {
+      const pushed = resolveCircleObstacles(nx, nz, pr, dynamicObstacles);
+      nx = Math.max(TOWN_BOUNDS.minX, Math.min(TOWN_BOUNDS.maxX, pushed.x));
+      nz = Math.max(TOWN_BOUNDS.minZ, Math.min(TOWN_BOUNDS.maxZ, pushed.z));
+    }
 
     // Fountain pushout
     const dist = Math.hypot(nx, nz);

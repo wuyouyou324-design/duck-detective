@@ -34,7 +34,11 @@
     "clueCollected": "Pista hallada: {{name}}",
     "saved": "Guardado en ranura {{slot}}",
     "loaded": "Cargada ranura {{slot}}",
-    "noSave": "No hay partida guardada en esta ranura."
+    "noSave": "No hay partida guardada en esta ranura.",
+    "touchMove": "Mover",
+    "touchInteract": "Acción",
+    "touchJump": "Saltar",
+    "touchRun": "Correr"
   },
   "settings": {
     "title": "Ajustes",
@@ -103,24 +107,72 @@
     "timeline": "Línea temporal"
   },
   "locations": {
-    "square": { "name": "Plaza del Pueblo", "desc": "La Fuente del Pato Dorado en el corazón del pueblo." },
-    "bakery": { "name": "Panadería Corteza Dorada", "desc": "Aroma a cruasán y una bandeja sospechosamente vacía." },
-    "police": { "name": "Comisaría", "desc": "Insignias, café frío y archivos municipales." },
-    "office": { "name": "Oficina de Pato Detective", "desc": "Un modesto despacho con aroma a plumas húmedas y justicia." },
-    "cafe": { "name": "Café Bigote y Grano", "desc": "Sombrillas acogedoras y cuartel general del chisme." },
-    "museum": { "name": "Museo de Villa Animal", "desc": "Un salón de mármol con cúpula que custodia reliquias." },
-    "residential": { "name": "Cabañas del Prado", "desc": "Casitas tranquilas donde las prisas dejan barro." },
-    "park": { "name": "Parque del Sauce", "desc": "Bancos de roble y faroles al anochecer." }
+    "square": {
+      "name": "Plaza del Pueblo",
+      "desc": "La Fuente del Pato Dorado en el corazón del pueblo."
+    },
+    "bakery": {
+      "name": "Panadería Corteza Dorada",
+      "desc": "Aroma a cruasán y una bandeja sospechosamente vacía."
+    },
+    "police": {
+      "name": "Comisaría",
+      "desc": "Insignias, café frío y archivos municipales."
+    },
+    "office": {
+      "name": "Oficina de Pato Detective",
+      "desc": "Un modesto despacho con aroma a plumas húmedas y justicia."
+    },
+    "cafe": {
+      "name": "Café Bigote y Grano",
+      "desc": "Sombrillas acogedoras y cuartel general del chisme."
+    },
+    "museum": {
+      "name": "Museo de Villa Animal",
+      "desc": "Un salón de mármol con cúpula que custodia reliquias."
+    },
+    "residential": {
+      "name": "Cabañas del Prado",
+      "desc": "Casitas tranquilas donde las prisas dejan barro."
+    },
+    "park": {
+      "name": "Parque del Sauce",
+      "desc": "Bancos de roble y faroles al anochecer."
+    }
   },
   "npcs": {
-    "baker_bear": { "name": "Oso Barnaby", "title": "Panadero jefe" },
-    "officer_dog": { "name": "Sargento Biscuit", "title": "Agente local" },
-    "curator_owl": { "name": "Profesor Hoot", "title": "Director del museo" },
-    "barista_cat": { "name": "Cleo Bigotes", "title": "Barista jefe" },
-    "postman_rabbit": { "name": "Pip Trébol", "title": "Cartero exprés" },
-    "florist_fox": { "name": "Ruby Zarza", "title": "Florista" },
-    "mayor_pig": { "name": "Alcalde Trufa", "title": "Alcalde" },
-    "night_raccoon": { "name": "Vesper", "title": "Visitante de Medianoche" }
+    "baker_bear": {
+      "name": "Oso Barnaby",
+      "title": "Panadero jefe"
+    },
+    "officer_dog": {
+      "name": "Sargento Biscuit",
+      "title": "Agente local"
+    },
+    "curator_owl": {
+      "name": "Profesor Hoot",
+      "title": "Director del museo"
+    },
+    "barista_cat": {
+      "name": "Cleo Bigotes",
+      "title": "Barista jefe"
+    },
+    "postman_rabbit": {
+      "name": "Pip Trébol",
+      "title": "Cartero exprés"
+    },
+    "florist_fox": {
+      "name": "Ruby Zarza",
+      "title": "Florista"
+    },
+    "mayor_pig": {
+      "name": "Alcalde Trufa",
+      "title": "Alcalde"
+    },
+    "night_raccoon": {
+      "name": "Vesper",
+      "title": "Visitante de Medianoche"
+    }
   },
   "cases": {
     "case_001": {
@@ -152,24 +204,78 @@
     }
   },
   "clues": {
-    "c1_crumb_tin": { "name": "Lata vacía de cruasanes", "desc": "¡Aún tibia! Harina en el cierre, abierta a las 06:30." },
-    "c1_paw_prints": { "name": "Huellas enharinadas", "desc": "Saltos largos con harina rumbo al oeste." },
-    "c1_rabbit_watch": { "name": "Reloj de bolsillo roto", "desc": "Parado a las 06:42. Grabado con 'P.C.'." },
-    "c1_cafe_receipt": { "name": "Recibo del café", "desc": "08:05 — Un latte de zanahoria pagado con botones." },
-    "c1_rabbit_testimony": { "name": "Coartada de Pip", "desc": "'¡Estuve quieto en el café de 06:00 a 08:00 sin moverme!'" },
-    "c1_odd_feather": { "name": "Pluma con emblema", "desc": "Junto al banco del parque, con marca de farol lunar." },
-    "c2_empty_plaque": { "name": "Placa de latón rayada", "desc": "El ídolo se levantó con cuidado, sin palancas." },
-    "c2_velvet_glove": { "name": "Guante de terciopelo", "desc": "Talla XXL, huele a pomada de trufa y tinta." },
-    "c2_ledger_page": { "name": "Hoja de libro mayor", "desc": "Retiro no autorizado la noche del robo." },
-    "c2_secret_blueprint": { "name": "Plano de la bóveda", "desc": "Un pasadizo oculto conecta el Museo y el Parque." },
-    "c2_mayor_testimony": { "name": "Declaración del alcalde", "desc": "'¡No falta ni una moneda y jamás entro al museo de noche!'" },
-    "c2_dropped_key": { "name": "Llave maestra extra", "desc": "Llave lateral del museo hallada junto al sauce." },
-    "c3_lantern": { "name": "Farol con hollín", "desc": "Bajo el roble, con aroma a aceite de lavanda." },
-    "c3_coded_note": { "name": "Nota cifrada", "desc": "En la panadería: 'Antes del tren del alba, entrega el Libro.'" },
-    "c3_vault_key": { "name": "Llave ennegrecida", "desc": "Manchada de hollín fresco de lavanda del parque." },
-    "c3_midnight_cup": { "name": "Taza de té fría", "desc": "Dejada en la terraza del café a las 23:50." },
-    "c3_raccoon_confession": { "name": "Testimonio de Vesper", "desc": "'Nunca toqué la bóveda, ¡solo amo los paseos nocturnos!'" },
-    "c3_golden_ledger": { "name": "El Libro Dorado", "desc": "Registro completo que prueba el encubrimiento." }
+    "c1_crumb_tin": {
+      "name": "Lata vacía de cruasanes",
+      "desc": "¡Aún tibia! Harina en el cierre, abierta a las 06:30."
+    },
+    "c1_paw_prints": {
+      "name": "Huellas enharinadas",
+      "desc": "Saltos largos con harina rumbo al oeste."
+    },
+    "c1_rabbit_watch": {
+      "name": "Reloj de bolsillo roto",
+      "desc": "Parado a las 06:42. Grabado con 'P.C.'."
+    },
+    "c1_cafe_receipt": {
+      "name": "Recibo del café",
+      "desc": "08:05 — Un latte de zanahoria pagado con botones."
+    },
+    "c1_rabbit_testimony": {
+      "name": "Coartada de Pip",
+      "desc": "'¡Estuve quieto en el café de 06:00 a 08:00 sin moverme!'"
+    },
+    "c1_odd_feather": {
+      "name": "Pluma con emblema",
+      "desc": "Junto al banco del parque, con marca de farol lunar."
+    },
+    "c2_empty_plaque": {
+      "name": "Placa de latón rayada",
+      "desc": "El ídolo se levantó con cuidado, sin palancas."
+    },
+    "c2_velvet_glove": {
+      "name": "Guante de terciopelo",
+      "desc": "Talla XXL, huele a pomada de trufa y tinta."
+    },
+    "c2_ledger_page": {
+      "name": "Hoja de libro mayor",
+      "desc": "Retiro no autorizado la noche del robo."
+    },
+    "c2_secret_blueprint": {
+      "name": "Plano de la bóveda",
+      "desc": "Un pasadizo oculto conecta el Museo y el Parque."
+    },
+    "c2_mayor_testimony": {
+      "name": "Declaración del alcalde",
+      "desc": "'¡No falta ni una moneda y jamás entro al museo de noche!'"
+    },
+    "c2_dropped_key": {
+      "name": "Llave maestra extra",
+      "desc": "Llave lateral del museo hallada junto al sauce."
+    },
+    "c3_lantern": {
+      "name": "Farol con hollín",
+      "desc": "Bajo el roble, con aroma a aceite de lavanda."
+    },
+    "c3_coded_note": {
+      "name": "Nota cifrada",
+      "desc": "En la panadería: 'Antes del tren del alba, entrega el Libro.'"
+    },
+    "c3_vault_key": {
+      "name": "Llave ennegrecida",
+      "desc": "Manchada de hollín fresco de lavanda del parque."
+    },
+    "c3_midnight_cup": {
+      "name": "Taza de té fría",
+      "desc": "Dejada en la terraza del café a las 23:50."
+    },
+    "c3_raccoon_confession": {
+      "name": "Testimonio de Vesper",
+      "desc": "'Nunca toqué la bóveda, ¡solo amo los paseos nocturnos!'"
+    },
+    "c3_golden_ledger": {
+      "name": "El Libro Dorado",
+      "desc": "Registro completo que prueba el encubrimiento."
+    }
   },
   "links": {
     "c1_trail": "Las migas llevan a las huellas de salto",
@@ -183,17 +289,54 @@
     "c3_contra": "CONTRADICCIÓN: ¡El hollín prueba que abrió la bóveda!"
   },
   "suspects": {
-    "baker_bear": { "role": "Panadero", "alibi1": "Amasando centeno desde las 05:30.", "motive1": "Adora sus cruasanes demasiado para robarlos." },
-    "postman_rabbit": { "role": "Cartero exprés", "alibi1": "Dice que descansó en el café de 06:00 a 08:00.", "motive1": "Muerto de hambre tras clasificar correo." },
-    "barista_cat": { "role": "Barista jefe", "alibi1": "Puliendo cucharas desde el alba.", "motive1": "Quiere la clientela matutina.", "alibi3": "Cerró la terraza a medianoche.", "motive3": "Vio a alguien beber té tarde." },
-    "curator_owl": { "role": "Director", "alibi2": "Catalogando polillas en el ala norte.", "motive2": "El seguro de antigüedades es altísimo." },
-    "mayor_pig": { "role": "Alcalde", "alibi2": "Dice haber pulido su monóculo en casa.", "motive2": "Rumores sobre fondos faltantes." },
-    "officer_dog": { "role": "Agente local", "alibi2": "Patrullando la valla este.", "motive2": "Custodia las llaves de repuesto." },
-    "night_raccoon": { "role": "Visitante", "alibi3": "Solo tomaba aire fresco.", "motive3": "Lleva el sello del farol lunar." },
-    "florist_fox": { "role": "Florista", "alibi3": "Regando lavanda nocturna.", "motive3": "El aceite huele como su tienda." }
+    "baker_bear": {
+      "role": "Panadero",
+      "alibi1": "Amasando centeno desde las 05:30.",
+      "motive1": "Adora sus cruasanes demasiado para robarlos."
+    },
+    "postman_rabbit": {
+      "role": "Cartero exprés",
+      "alibi1": "Dice que descansó en el café de 06:00 a 08:00.",
+      "motive1": "Muerto de hambre tras clasificar correo."
+    },
+    "barista_cat": {
+      "role": "Barista jefe",
+      "alibi1": "Puliendo cucharas desde el alba.",
+      "motive1": "Quiere la clientela matutina.",
+      "alibi3": "Cerró la terraza a medianoche.",
+      "motive3": "Vio a alguien beber té tarde."
+    },
+    "curator_owl": {
+      "role": "Director",
+      "alibi2": "Catalogando polillas en el ala norte.",
+      "motive2": "El seguro de antigüedades es altísimo."
+    },
+    "mayor_pig": {
+      "role": "Alcalde",
+      "alibi2": "Dice haber pulido su monóculo en casa.",
+      "motive2": "Rumores sobre fondos faltantes."
+    },
+    "officer_dog": {
+      "role": "Agente local",
+      "alibi2": "Patrullando la valla este.",
+      "motive2": "Custodia las llaves de repuesto."
+    },
+    "night_raccoon": {
+      "role": "Visitante",
+      "alibi3": "Solo tomaba aire fresco.",
+      "motive3": "Lleva el sello del farol lunar."
+    },
+    "florist_fox": {
+      "role": "Florista",
+      "alibi3": "Regando lavanda nocturna.",
+      "motive3": "El aceite huele como su tienda."
+    }
   },
   "dialogue": {
-    "common": { "bye": "Nos vemos.", "thanks": "¡Buena pista, gracias!" },
+    "common": {
+      "bye": "Nos vemos.",
+      "thanks": "¡Buena pista, gracias!"
+    },
     "baker_bear": {
       "c1_intro": "¡Ay, Detective! ¡Mis preciados cruasanes desaparecieron de la bandeja!",
       "c1_q1": "¿Cuándo los viste por última vez?",

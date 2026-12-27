@@ -10,6 +10,7 @@ import {
   findNearestLocation,
   isContradictionLink,
   moveArrayItem,
+  resolveCircleObstacles,
   toggleLink,
 } from './rules';
 import { SEASON_1_CASES } from '../data/cases';
@@ -114,4 +115,21 @@ test('all 10 locales have 100% translation key parity and non-empty strings', ()
     const missing = enKeys.filter((k) => !keys.includes(k));
     assert.deepEqual(missing, [], `Locale ${loc.code} is missing keys`);
   }
+});
+
+test('resolveCircleObstacles prevents walking through NPCs while allowing free movement outside radius', () => {
+  const npcs = [{ x: 2, z: 0, radius: 0.62 }];
+  // Far away: untouched
+  const free = resolveCircleObstacles(0, 0, 0.52, npcs);
+  assert.equal(free.x, 0);
+  assert.equal(free.z, 0);
+
+  // Overlapping from left: pushed out to minDist (1.14) away
+  const bumped = resolveCircleObstacles(1.5, 0, 0.52, npcs);
+  assert.ok(Math.hypot(bumped.x - 2, bumped.z - 0) >= 1.139);
+  assert.ok(bumped.x < 1.5);
+
+  // Exact center overlap: still safely pushed out
+  const exact = resolveCircleObstacles(2, 0, 0.52, npcs);
+  assert.ok(Math.hypot(exact.x - 2, exact.z - 0) >= 1.139);
 });

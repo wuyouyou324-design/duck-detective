@@ -10,6 +10,7 @@ import { JournalModal } from './components/JournalModal';
 import { CaseSelectModal } from './components/CaseSelectModal';
 import { PauseMenu } from './components/PauseMenu';
 import { CaseEndingModal } from './components/CaseEndingModal';
+import { MobileControls } from './components/MobileControls';
 
 export default function App() {
   const { t } = useTranslation();
@@ -185,6 +186,7 @@ export default function App() {
       )}
 
       {phase === 'playing' && <Hud />}
+      {phase === 'playing' && modal === 'none' && <MobileControls engineRef={engineRef} />}
       {phase === 'playing' && modal === 'dialogue' && <DialoguePanel />}
       {phase === 'playing' && modal === 'deduction' && <DeductionBoard />}
       {phase === 'playing' && modal === 'journal' && <JournalModal />}

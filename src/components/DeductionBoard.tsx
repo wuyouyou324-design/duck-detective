@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { X, ArrowLeft, ArrowRight, Trash2, CheckCircle2, AlertTriangle } from 'lucide-react';
 import { SEASON_1_CASES } from '../data/cases';
@@ -29,10 +29,36 @@ export function DeductionBoard() {
 
   const [selectedClueId, setSelectedClueId] = useState<string | null>(null);
   const [draggingId, setDraggingId] = useState<string | null>(null);
+  const [boardSize, setBoardSize] = useState<{ w: number; h: number }>({ w: 960, h: 420 });
+  const [cardHalfHeights, setCardHalfHeights] = useState<Record<string, number>>({});
   const dragMovedRef = useRef(false);
   const canvasRef = useRef<HTMLDivElement | null>(null);
+  const cardRefs = useRef<Record<string, HTMLButtonElement | null>>({});
 
   const collectedClues = caseDef.clues.filter((c) => collectedIds.includes(c.id));
+
+  useEffect(() => {
+    const el = canvasRef.current;
+    if (!el) return;
+    const measure = () => {
+      const rect = el.getBoundingClientRect();
+      if (rect.width > 0 && rect.height > 0) {
+        setBoardSize({ w: rect.width, h: rect.height });
+      }
+      const heights: Record<string, number> = {};
+      for (const [id, node] of Object.entries(cardRefs.current)) {
+        if (node) heights[id] = node.offsetHeight * 0.5;
+      }
+      setCardHalfHeights(heights);
+    };
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    for (const node of Object.values(cardRefs.current)) {
+      if (node) ro.observe(node);
+    }
+    return () => ro.disconnect();
+  }, [collectedClues.length]);
 
   const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
     if (!draggingId || !canvasRef.current) return;
@@ -64,6 +90,50 @@ export function DeductionBoard() {
   const selectedClue = selectedClueId
     ? caseDef.clues.find((c) => c.id === selectedClueId)
     : undefined;
+
+  // Compute pin anchor in corkboard pixel coordinates (top-center red thumbtack of each card)
+  const getPinPoint = (clueId: string) => {
+    const pos = board.cardPositions[clueId] ?? { x: 50, y: 50 };
+    const halfH = cardHalfHeights[clueId] ?? 52;
+    const px = (pos.x / 100) * boardSize.w;
+    // Match card padding (10px on sm+) + half pin height (5px) = 15px from card top
+    const py = Math.max(12, Math.min(boardSize.h - 12, (pos.y / 100) * boardSize.h - halfH + 15));
+    return { x: px, y: py };
+  };
+
+  const renderedLinks = board.links.map((link) => {
+    const a = getPinPoint(link.a);
+    const b = getPinPoint(link.b);
+    const dx = b.x - a.x;
+    const dy = b.y - a.y;
+    const dist = Math.hypot(dx, dy);
+    // Gentle catenary sag on horizontal links; softer on steep diagonals so titles stay legible
+    const horizRatio = dist > 1 ? Math.abs(dx) / dist : 1;
+    const sag = Math.min(34, Math.max(12, dist * 0.11 * horizRatio));
+    const cx = (a.x + b.x) * 0.5;
+    const cy = Math.min(boardSize.h - 14, (a.y + b.y) * 0.5 + sag);
+    // Quadratic bezier midpoint at t = 0.5
+    const mx = 0.25 * a.x + 0.5 * cx + 0.25 * b.x;
+    const my = 0.25 * a.y + 0.5 * cy + 0.25 * b.y;
+    const clampedMx = Math.max(96, Math.min(boardSize.w - 96, mx));
+    const clampedMy = Math.max(22, Math.min(boardSize.h - 22, my));
+    const contra = isContradictionLink(caseDef, link.a, link.b);
+    const req = isRequiredLink(caseDef, link.a, link.b);
+    const labelKey = findMatchingLinkLabelKey(caseDef, link.a, link.b);
+    const pathD = `M ${a.x} ${a.y} Q ${cx} ${cy} ${b.x} ${b.y}`;
+    return { link, a, b, pathD, clampedMx, clampedMy, contra, req, labelKey };
+  });
+
+  const connectedToneByCard: Record<string, 'contra' | 'req' | 'other'> = {};
+  for (const r of renderedLinks) {
+    const tone = r.contra ? 'contra' : r.req ? 'req' : 'other';
+    for (const id of [r.link.a, r.link.b]) {
+      const prev = connectedToneByCard[id];
+      if (tone === 'contra' || (tone === 'req' && prev !== 'contra') || !prev) {
+        connectedToneByCard[id] = tone;
+      }
+    }
+  }
 
   return (
     <div className="fixed inset-0 z-40 flex items-center justify-center bg-black/65 p-3 sm:p-5">
@@ -112,59 +182,8 @@ export function DeductionBoard() {
           onPointerMove={handlePointerMove}
           onPointerUp={() => setDraggingId(null)}
           onPointerLeave={() => setDraggingId(null)}
-          className="corkboard-bg relative min-h-[260px] flex-1 overflow-hidden border-b-2 border-[#6b4c30]"
+          className="corkboard-bg relative min-h-[300px] flex-1 overflow-hidden border-b-2 border-[#6b4c30]"
         >
-          {/* SVG Red Strings */}
-          <svg className="pointer-events-none absolute inset-0 h-full w-full" aria-hidden="true">
-            {board.links.map((link) => {
-              const pA = board.cardPositions[link.a] ?? { x: 20, y: 20 };
-              const pB = board.cardPositions[link.b] ?? { x: 80, y: 80 };
-              const contra = isContradictionLink(caseDef, link.a, link.b);
-              const req = isRequiredLink(caseDef, link.a, link.b);
-              const mx = (pA.x + pB.x) * 0.5;
-              const my = (pA.y + pB.y) * 0.5;
-              const labelKey = findMatchingLinkLabelKey(caseDef, link.a, link.b);
-              return (
-                <g key={`${link.a}-${link.b}`}>
-                  <line
-                    x1={`${pA.x}%`}
-                    y1={`${pA.y}%`}
-                    x2={`${pB.x}%`}
-                    y2={`${pB.y}%`}
-                    stroke={contra ? '#d92626' : req ? '#b82a24' : '#e6d6b8'}
-                    strokeWidth={contra ? 5 : req ? 3.5 : 2.5}
-                    strokeDasharray={req ? undefined : '6 5'}
-                  />
-                  {labelKey && (
-                    <g>
-                      <rect
-                        x={`${mx - 12}%`}
-                        y={`${my - 3.5}%`}
-                        width="24%"
-                        height="26"
-                        rx="5"
-                        fill={contra ? '#8c1f1c' : '#2b1c12'}
-                        stroke="#f4cb66"
-                        strokeWidth="1.2"
-                      />
-                      <text
-                        x={`${mx}%`}
-                        y={`${my + 0.5}%`}
-                        textAnchor="middle"
-                        dominantBaseline="middle"
-                        fill="#fff8e8"
-                        fontSize="11"
-                        fontWeight="700"
-                      >
-                        {t(labelKey).slice(0, 34)}
-                      </text>
-                    </g>
-                  )}
-                </g>
-              );
-            })}
-          </svg>
-
           {collectedClues.length === 0 ? (
             <div className="flex h-full items-center justify-center p-6">
               <div className="paper-panel max-w-md rounded-xl p-5 text-center text-sm font-medium text-[#3b281a]">
@@ -175,9 +194,13 @@ export function DeductionBoard() {
             collectedClues.map((clue) => {
               const pos = board.cardPositions[clue.id] ?? { x: clue.boardX, y: clue.boardY };
               const isSelected = selectedClueId === clue.id;
+              const tone = connectedToneByCard[clue.id];
               return (
                 <button
                   key={clue.id}
+                  ref={(node) => {
+                    cardRefs.current[clue.id] = node;
+                  }}
                   type="button"
                   onPointerDown={() => {
                     dragMovedRef.current = false;
@@ -189,15 +212,23 @@ export function DeductionBoard() {
                     top: `${pos.y}%`,
                     transform: 'translate(-50%, -50%)',
                   }}
-                  className={`absolute w-44 cursor-grab select-none rounded-lg border-2 p-2.5 text-left shadow-lg transition active:cursor-grabbing ${
+                  className={`absolute w-40 cursor-grab select-none rounded-lg border-2 p-2 text-left shadow-lg transition active:cursor-grabbing sm:w-44 sm:p-2.5 ${
                     isSelected
-                      ? 'z-20 border-[#d92626] bg-[#fff3cf] ring-2 ring-[#f4cb66]'
-                      : 'z-10 border-[#735133] bg-[#fdf6e7] hover:bg-[#fffaf0]'
+                      ? 'z-[18] border-[#d92626] bg-[#fff3cf] ring-2 ring-[#f4cb66]'
+                      : tone === 'contra'
+                        ? 'z-10 border-[#c92a2a] bg-[#fff6ef] hover:bg-[#fffaf0]'
+                        : tone === 'req'
+                          ? 'z-10 border-[#9e332c] bg-[#fdf6e7] hover:bg-[#fffaf0]'
+                          : 'z-10 border-[#735133] bg-[#fdf6e7] hover:bg-[#fffaf0]'
                   }`}
                 >
                   {/* Pin head */}
                   <span
-                    className="mx-auto mb-1 block h-2.5 w-2.5 rounded-full bg-[#b52a24] shadow-sm"
+                    className={`mx-auto mb-1 block h-2.5 w-2.5 rounded-full shadow-sm ${
+                      tone === 'contra'
+                        ? 'bg-[#e03131] ring-2 ring-[#ffd43b]'
+                        : 'bg-[#b52a24]'
+                    }`}
                     aria-hidden="true"
                   />
                   <div className="text-[11px] font-semibold uppercase tracking-wide text-[#7c5838]">
@@ -218,6 +249,80 @@ export function DeductionBoard() {
                 </button>
               );
             })
+          )}
+
+          {/* Pin-to-Pin Red Strings Overlay (above cards so links are never hidden underneath) */}
+          <svg
+            className="pointer-events-none absolute inset-0 z-20 h-full w-full"
+            viewBox={`0 0 ${boardSize.w} ${boardSize.h}`}
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <defs>
+              <filter id="stringShadow" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="2" stdDeviation="1.6" floodColor="#1a0e08" floodOpacity="0.55" />
+              </filter>
+            </defs>
+            {renderedLinks.map(({ link, a, b, pathD, contra, req }) => (
+              <g key={`${link.a}-${link.b}`} filter="url(#stringShadow)">
+                {/* Contrast outline so pale/red yarn stays crisp across cream cards */}
+                <path
+                  d={pathD}
+                  fill="none"
+                  stroke={contra ? '#3b0909' : req ? '#2b120e' : '#3a2a1d'}
+                  strokeOpacity="0.45"
+                  strokeWidth={contra ? 7 : req ? 5.5 : 4.5}
+                  strokeLinecap="round"
+                  strokeDasharray={req ? undefined : '7 6'}
+                />
+                <path
+                  d={pathD}
+                  fill="none"
+                  stroke={contra ? '#ef233c' : req ? '#c92a2a' : '#f1dfb8'}
+                  strokeOpacity="0.95"
+                  strokeWidth={contra ? 3.8 : req ? 3.0 : 2.5}
+                  strokeLinecap="round"
+                  strokeDasharray={req ? undefined : '7 6'}
+                />
+                <circle
+                  cx={a.x}
+                  cy={a.y}
+                  r={contra ? 5 : 4}
+                  fill={contra ? '#ffd43b' : '#fff3e0'}
+                  stroke={contra ? '#9b1c1c' : '#7f1d1d'}
+                  strokeWidth="1.8"
+                />
+                <circle
+                  cx={b.x}
+                  cy={b.y}
+                  r={contra ? 5 : 4}
+                  fill={contra ? '#ffd43b' : '#fff3e0'}
+                  stroke={contra ? '#9b1c1c' : '#7f1d1d'}
+                  strokeWidth="1.8"
+                />
+              </g>
+            ))}
+          </svg>
+
+          {/* HTML Link Label Badges (above strings & cards, never clipped or misaligned) */}
+          {renderedLinks.map(({ link, clampedMx, clampedMy, contra, labelKey }) =>
+            labelKey ? (
+              <div
+                key={`lbl-${link.a}-${link.b}`}
+                style={{
+                  left: `${clampedMx}px`,
+                  top: `${clampedMy}px`,
+                  transform: 'translate(-50%, -50%)',
+                }}
+                className={`pointer-events-none absolute z-30 max-w-[230px] rounded-md border px-2.5 py-1 text-center text-[11px] font-bold leading-tight text-[#fff8e8] shadow-md ${
+                  contra
+                    ? 'border-[#ffd43b] bg-[#8c1f1c]'
+                    : 'border-[#f4cb66] bg-[#2b1c12]/95'
+                }`}
+              >
+                {t(labelKey)}
+              </div>
+            ) : null,
           )}
         </div>
 

@@ -6,7 +6,7 @@ import { NPCS } from '../data/npcs';
 import { audioManager } from '../audio/audioManager';
 import { AssetManager, createContactShadowDisc } from './assets';
 import { PhysicsWorld } from './physics';
-import { distanceXZ, findNearestLocation } from './rules';
+import { distanceXZ, findNearestLocation, type CircleObstacle } from './rules';
 import { buildAnimalTown, type LightingRig } from './world';
 import type { CaseDefinition, NpcDefinition, QualityPreset, Vec3 } from '../types/game';
 
@@ -104,11 +104,15 @@ export class DuckDetectiveEngine {
   private camPitch = 0.34;
   private camDist = 9.2;
   private dragging = false;
+  private dragPointerId: number | null = null;
   private lastPointerX = 0;
   private lastPointerY = 0;
   private titleTime = 0;
 
   private keys = new Set<string>();
+  private touchMoveX = 0;
+  private touchMoveZ = 0;
+  private touchRun = false;
   private interactQueued = false;
   private jumpQueued = false;
   private disposed = false;
@@ -122,6 +126,7 @@ export class DuckDetectiveEngine {
 
   private dustPool: Array<{ mesh: THREE.Mesh; vel: THREE.Vector3; life: number }> = [];
   private dustCursor = 0;
+  private npcObstacles: CircleObstacle[] = [];
 
   private resizeObserver: ResizeObserver;
 
@@ -141,6 +146,7 @@ export class DuckDetectiveEngine {
     this.renderer.shadowMap.enabled = !this.isSoftwareGl && cb.getQuality() !== 'low';
     this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
     this.renderer.setSize(container.clientWidth || window.innerWidth, container.clientHeight || window.innerHeight);
+    this.renderer.domElement.style.touchAction = 'none';
     container.appendChild(this.renderer.domElement);
 
     this.scene = new THREE.Scene();
@@ -317,6 +323,23 @@ export class DuckDetectiveEngine {
     }
   }
 
+  public setTouchMove(x: number, z: number) {
+    this.touchMoveX = Math.max(-1, Math.min(1, x));
+    this.touchMoveZ = Math.max(-1, Math.min(1, z));
+  }
+
+  public setTouchRun(running: boolean) {
+    this.touchRun = running;
+  }
+
+  public triggerJump() {
+    this.jumpQueued = true;
+  }
+
+  public triggerInteract() {
+    this.interactQueued = true;
+  }
+
   public triggerDuckAction(name: 'Investigate' | 'Discovery') {
     if (!this.duckActions[name]) return;
     this.playDuckAnim(name, true);
@@ -432,14 +455,22 @@ export class DuckDetectiveEngine {
   };
 
   private onPointerDown = (e: PointerEvent) => {
-    if (e.target !== this.renderer.domElement) return;
+    if (e.target !== this.renderer.domElement || this.dragPointerId !== null) return;
     this.dragging = true;
+    this.dragPointerId = e.pointerId;
     this.lastPointerX = e.clientX;
     this.lastPointerY = e.clientY;
   };
 
   private onPointerMove = (e: PointerEvent) => {
-    if (!this.dragging || this.cb.getPhase() !== 'playing' || this.cb.getModal() !== 'none') return;
+    if (
+      !this.dragging ||
+      e.pointerId !== this.dragPointerId ||
+      this.cb.getPhase() !== 'playing' ||
+      this.cb.getModal() !== 'none'
+    ) {
+      return;
+    }
     const dx = e.clientX - this.lastPointerX;
     const dy = e.clientY - this.lastPointerY;
     this.lastPointerX = e.clientX;
@@ -450,8 +481,11 @@ export class DuckDetectiveEngine {
     this.camPitch = Math.max(0.14, Math.min(0.95, this.camPitch + dy * sens * inv));
   };
 
-  private onPointerUp = () => {
-    this.dragging = false;
+  private onPointerUp = (e: PointerEvent) => {
+    if (e.pointerId === this.dragPointerId) {
+      this.dragging = false;
+      this.dragPointerId = null;
+    }
   };
 
   private onWheel = (e: WheelEvent) => {
@@ -461,7 +495,11 @@ export class DuckDetectiveEngine {
 
   private onWindowBlur = () => {
     this.keys.clear();
+    this.touchMoveX = 0;
+    this.touchMoveZ = 0;
+    this.touchRun = false;
     this.dragging = false;
+    this.dragPointerId = null;
   };
 
   private onContextLost = (e: Event) => {
@@ -473,6 +511,7 @@ export class DuckDetectiveEngine {
     window.addEventListener('keyup', this.onKeyUp);
     window.addEventListener('blur', this.onWindowBlur);
     window.addEventListener('pointerup', this.onPointerUp);
+    window.addEventListener('pointercancel', this.onPointerUp);
     window.addEventListener('pointermove', this.onPointerMove);
     this.renderer.domElement.addEventListener('pointerdown', this.onPointerDown);
     this.renderer.domElement.addEventListener('wheel', this.onWheel, { passive: true });
@@ -634,15 +673,21 @@ export class DuckDetectiveEngine {
       this.elapsedSyncTimer = 0;
     }
 
-    let inX = 0;
-    let inZ = 0;
+    let inX = this.touchMoveX;
+    let inZ = this.touchMoveZ;
     if (this.keys.has('KeyW') || this.keys.has('ArrowUp')) inZ += 1;
     if (this.keys.has('KeyS') || this.keys.has('ArrowDown')) inZ -= 1;
     if (this.keys.has('KeyA') || this.keys.has('ArrowLeft')) inX -= 1;
     if (this.keys.has('KeyD') || this.keys.has('ArrowRight')) inX += 1;
 
-    const running = this.keys.has('ShiftLeft') || this.keys.has('ShiftRight');
-    const moveSpeed = running ? 9.4 : 5.8;
+    const inputLen = Math.hypot(inX, inZ);
+    if (inputLen > 1) {
+      inX /= inputLen;
+      inZ /= inputLen;
+    }
+
+    const running = this.keys.has('ShiftLeft') || this.keys.has('ShiftRight') || this.touchRun;
+    const moveSpeed = (running ? 9.4 : 5.8) * Math.min(1, inputLen);
 
     // Movement vector relative to camera yaw
     _vForward.set(-Math.sin(this.camYaw), 0, -Math.cos(this.camYaw));
@@ -650,7 +695,7 @@ export class DuckDetectiveEngine {
     _vMove.set(0, 0, 0);
     _vMove.addScaledVector(_vForward, inZ);
     _vMove.addScaledVector(_vRight, inX);
-    const moving = _vMove.lengthSq() > 0.001;
+    const moving = _vMove.lengthSq() > 0.0025;
     if (moving) _vMove.normalize();
 
     // Coyote time & Jump buffer
@@ -672,12 +717,19 @@ export class DuckDetectiveEngine {
       this.spawnBurst(this.duckGroup.position, 4, 0xefe2c0);
     }
 
+    this.npcObstacles.length = 0;
+    for (const npc of this.activeNpcs) {
+      if (!npc.group.visible) continue;
+      this.npcObstacles.push({ x: npc.pos.x, z: npc.pos.z, radius: 0.62 });
+    }
+
     this.playerVy -= 21 * dt;
     const state = this.physics.step(
       _vMove.x * moveSpeed * dt,
       _vMove.z * moveSpeed * dt,
       this.playerVy,
       dt,
+      this.npcObstacles,
     );
     this.playerVy = state.vy;
     if (state.grounded) {
@@ -797,6 +849,7 @@ export class DuckDetectiveEngine {
     window.removeEventListener('keyup', this.onKeyUp);
     window.removeEventListener('blur', this.onWindowBlur);
     window.removeEventListener('pointerup', this.onPointerUp);
+    window.removeEventListener('pointercancel', this.onPointerUp);
     window.removeEventListener('pointermove', this.onPointerMove);
     this.renderer.domElement.removeEventListener('pointerdown', this.onPointerDown);
     this.renderer.domElement.removeEventListener('wheel', this.onWheel);

@@ -304,7 +304,7 @@ export const useGameStore = create<GameStoreState>((set, get) => ({
               ...board.cardPositions,
               [clueId]: {
                 x: Math.max(10, Math.min(90, x)),
-                y: Math.max(14, Math.min(86, y)),
+                y: Math.max(14, Math.min(80, y)),
               },
             },
           },

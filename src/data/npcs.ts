@@ -31,7 +31,7 @@ export const NPCS: NpcDefinition[] = [
           id: 'morning',
           textKey: 'dialogue.baker_bear.c1_morning',
           choices: [
-            { labelKey: 'dialogue.baker_bear.c1_q2', nextNodeId: 'suspects' },
+            { labelKey: 'dialogue.baker_bear.c1_q2', nextNodeId: 'suspects', requiresClueId: 'c1_crumb_tin' },
             { labelKey: 'dialogue.common.bye', close: true },
           ],
         },

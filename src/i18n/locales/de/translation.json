@@ -34,7 +34,11 @@
     "clueCollected": "Hinweis gefunden: {{name}}",
     "saved": "In Platz {{slot}} gespeichert",
     "loaded": "Platz {{slot}} geladen",
-    "noSave": "Kein Spielstand in diesem Platz."
+    "noSave": "Kein Spielstand in diesem Platz.",
+    "touchMove": "Bewegen",
+    "touchInteract": "Aktion",
+    "touchJump": "Springen",
+    "touchRun": "Laufen"
   },
   "settings": {
     "title": "Einstellungen",
@@ -103,24 +107,72 @@
     "timeline": "Zeitlinie"
   },
   "locations": {
-    "square": { "name": "Marktplatz", "desc": "Der Goldene-Enten-Brunnen im Herzen der Stadt." },
-    "bakery": { "name": "Bäckerei Goldkruste", "desc": "Butterduft und ein verdächtig leeres Blech." },
-    "police": { "name": "Polizeiwache", "desc": "Messingmarken, kalter Kaffee und Akten." },
-    "office": { "name": "Detektei Ente", "desc": "Ein kleines Büro mit Duft nach nassen Federn." },
-    "cafe": { "name": "Café Schnurr & Bohne", "desc": "Sonnenschirme und Zentrum des Stadtklatschs." },
-    "museum": { "name": "Museum von Tierstadt", "desc": "Marmorhalle mit Kuppel voller Schätze." },
-    "residential": { "name": "Wiesenhäuser", "desc": "Ruhige Hütten mit schlammigen Spuren." },
-    "park": { "name": "Weidenbachpark", "desc": "Eichenbänke und Laternenpfade bei Nacht." }
+    "square": {
+      "name": "Marktplatz",
+      "desc": "Der Goldene-Enten-Brunnen im Herzen der Stadt."
+    },
+    "bakery": {
+      "name": "Bäckerei Goldkruste",
+      "desc": "Butterduft und ein verdächtig leeres Blech."
+    },
+    "police": {
+      "name": "Polizeiwache",
+      "desc": "Messingmarken, kalter Kaffee und Akten."
+    },
+    "office": {
+      "name": "Detektei Ente",
+      "desc": "Ein kleines Büro mit Duft nach nassen Federn."
+    },
+    "cafe": {
+      "name": "Café Schnurr & Bohne",
+      "desc": "Sonnenschirme und Zentrum des Stadtklatschs."
+    },
+    "museum": {
+      "name": "Museum von Tierstadt",
+      "desc": "Marmorhalle mit Kuppel voller Schätze."
+    },
+    "residential": {
+      "name": "Wiesenhäuser",
+      "desc": "Ruhige Hütten mit schlammigen Spuren."
+    },
+    "park": {
+      "name": "Weidenbachpark",
+      "desc": "Eichenbänke und Laternenpfade bei Nacht."
+    }
   },
   "npcs": {
-    "baker_bear": { "name": "Barnaby Bär", "title": "Bäckermeister" },
-    "officer_dog": { "name": "Wachtmeister Biscuit", "title": "Polizist" },
-    "curator_owl": { "name": "Professor Hoot", "title": "Kurator" },
-    "barista_cat": { "name": "Cleo Schnurr", "title": "Barista" },
-    "postman_rabbit": { "name": "Pip Klee", "title": "Postbote" },
-    "florist_fox": { "name": "Ruby Dorn", "title": "Floristin" },
-    "mayor_pig": { "name": "Bürgermeister Trüffel", "title": "Bürgermeister" },
-    "night_raccoon": { "name": "Vesper", "title": "Mitternachtsgast" }
+    "baker_bear": {
+      "name": "Barnaby Bär",
+      "title": "Bäckermeister"
+    },
+    "officer_dog": {
+      "name": "Wachtmeister Biscuit",
+      "title": "Polizist"
+    },
+    "curator_owl": {
+      "name": "Professor Hoot",
+      "title": "Kurator"
+    },
+    "barista_cat": {
+      "name": "Cleo Schnurr",
+      "title": "Barista"
+    },
+    "postman_rabbit": {
+      "name": "Pip Klee",
+      "title": "Postbote"
+    },
+    "florist_fox": {
+      "name": "Ruby Dorn",
+      "title": "Floristin"
+    },
+    "mayor_pig": {
+      "name": "Bürgermeister Trüffel",
+      "title": "Bürgermeister"
+    },
+    "night_raccoon": {
+      "name": "Vesper",
+      "title": "Mitternachtsgast"
+    }
   },
   "cases": {
     "case_001": {
@@ -152,24 +204,78 @@
     }
   },
   "clues": {
-    "c1_crumb_tin": { "name": "Leere Croissant-Dose", "desc": "Noch warm! Mehlspuren am Verschluss, 06:30." },
-    "c1_paw_prints": { "name": "Mehlpuren", "desc": "Lange Hoppelspuren Richtung Westen." },
-    "c1_rabbit_watch": { "name": "Kaputte Taschenuhr", "desc": "Gestoppt um 06:42. Gravur: 'P.C.'." },
-    "c1_cafe_receipt": { "name": "Café-Quittung", "desc": "08:05 — Karotten-Latte mit Knöpfen bezahlt." },
-    "c1_rabbit_testimony": { "name": "Pips Alibi", "desc": "'Ich saß von 06:00 bis 08:00 still im Café!'" },
-    "c1_odd_feather": { "name": "Silberne Feder", "desc": "Mit kleinem Halbmond-Laternen-Stempel." },
-    "c2_empty_plaque": { "name": "Zerkratzte Plakette", "desc": "Behutsam angehoben — keine Hebelspuren." },
-    "c2_velvet_glove": { "name": "Samthandschuh", "desc": "Größe XXL, duftet nach Trüffelpomade und Tinte." },
-    "c2_ledger_page": { "name": "Buchseite", "desc": "Unbefugte Abhebung genau in der Tatnacht." },
-    "c2_secret_blueprint": { "name": "Tresor-Bauplan", "desc": "Geheimgang zwischen Museum und Park." },
-    "c2_mayor_testimony": { "name": "Erklärung des Bürgermeisters", "desc": "'Kein Pfennig fehlt — ich meide das Museum abends!'" },
-    "c2_dropped_key": { "name": "Messing-Zweitschlüssel", "desc": "Neben der Weide im Park gefunden." },
-    "c3_lantern": { "name": "Rußige Laterne", "desc": "Unter der Eiche mit Lavendelöl-Duft." },
-    "c3_coded_note": { "name": "Verschlüsselter Zettel", "desc": "'Vor dem Frühzug — Buch der Gerechtigkeit übergeben.'" },
-    "c3_vault_key": { "name": "Geschwärzter Schlüssel", "desc": "Frischer Lavendelruß aus dem Park." },
-    "c3_midnight_cup": { "name": "Kalte Teetasse", "desc": "Um 23:50 auf der Terrasse zurückgelassen." },
-    "c3_raccoon_confession": { "name": "Vespers Aussage", "desc": "'Ich habe den Tresor nie berührt!'" },
-    "c3_golden_ledger": { "name": "Goldenes Hauptbuch", "desc": "Vollständiger Beweis der Vertuschung." }
+    "c1_crumb_tin": {
+      "name": "Leere Croissant-Dose",
+      "desc": "Noch warm! Mehlspuren am Verschluss, 06:30."
+    },
+    "c1_paw_prints": {
+      "name": "Mehlpuren",
+      "desc": "Lange Hoppelspuren Richtung Westen."
+    },
+    "c1_rabbit_watch": {
+      "name": "Kaputte Taschenuhr",
+      "desc": "Gestoppt um 06:42. Gravur: 'P.C.'."
+    },
+    "c1_cafe_receipt": {
+      "name": "Café-Quittung",
+      "desc": "08:05 — Karotten-Latte mit Knöpfen bezahlt."
+    },
+    "c1_rabbit_testimony": {
+      "name": "Pips Alibi",
+      "desc": "'Ich saß von 06:00 bis 08:00 still im Café!'"
+    },
+    "c1_odd_feather": {
+      "name": "Silberne Feder",
+      "desc": "Mit kleinem Halbmond-Laternen-Stempel."
+    },
+    "c2_empty_plaque": {
+      "name": "Zerkratzte Plakette",
+      "desc": "Behutsam angehoben — keine Hebelspuren."
+    },
+    "c2_velvet_glove": {
+      "name": "Samthandschuh",
+      "desc": "Größe XXL, duftet nach Trüffelpomade und Tinte."
+    },
+    "c2_ledger_page": {
+      "name": "Buchseite",
+      "desc": "Unbefugte Abhebung genau in der Tatnacht."
+    },
+    "c2_secret_blueprint": {
+      "name": "Tresor-Bauplan",
+      "desc": "Geheimgang zwischen Museum und Park."
+    },
+    "c2_mayor_testimony": {
+      "name": "Erklärung des Bürgermeisters",
+      "desc": "'Kein Pfennig fehlt — ich meide das Museum abends!'"
+    },
+    "c2_dropped_key": {
+      "name": "Messing-Zweitschlüssel",
+      "desc": "Neben der Weide im Park gefunden."
+    },
+    "c3_lantern": {
+      "name": "Rußige Laterne",
+      "desc": "Unter der Eiche mit Lavendelöl-Duft."
+    },
+    "c3_coded_note": {
+      "name": "Verschlüsselter Zettel",
+      "desc": "'Vor dem Frühzug — Buch der Gerechtigkeit übergeben.'"
+    },
+    "c3_vault_key": {
+      "name": "Geschwärzter Schlüssel",
+      "desc": "Frischer Lavendelruß aus dem Park."
+    },
+    "c3_midnight_cup": {
+      "name": "Kalte Teetasse",
+      "desc": "Um 23:50 auf der Terrasse zurückgelassen."
+    },
+    "c3_raccoon_confession": {
+      "name": "Vespers Aussage",
+      "desc": "'Ich habe den Tresor nie berührt!'"
+    },
+    "c3_golden_ledger": {
+      "name": "Goldenes Hauptbuch",
+      "desc": "Vollständiger Beweis der Vertuschung."
+    }
   },
   "links": {
     "c1_trail": "Krümel führen zu den Hoppelspuren",
@@ -183,17 +289,54 @@
     "c3_contra": "WIDERSPRUCH: Ruß beweist Tresoröffnung!"
   },
   "suspects": {
-    "baker_bear": { "role": "Bäcker", "alibi1": "Seit 05:30 beim Kneten.", "motive1": "Liebt seine Croissants zu sehr." },
-    "postman_rabbit": { "role": "Postbote", "alibi1": "Will 06:00–08:00 im Café gewesen sein.", "motive1": "Ausgehungert nach Nachtschicht." },
-    "barista_cat": { "role": "Barista", "alibi1": "Polierte Löffel seit Sonnenaufgang.", "motive1": "Will die Morgenkundschaft.", "alibi3": "Schloss um Mitternacht.", "motive3": "Sah späten Teegast." },
-    "curator_owl": { "role": "Kurator", "alibi2": "Katalogisierte Nachtfalter.", "motive2": "Hohe Versicherung." },
-    "mayor_pig": { "role": "Bürgermeister", "alibi2": "Polierte daheim sein Monokel.", "motive2": "Gerüchte über leere Kasse." },
-    "officer_dog": { "role": "Polizist", "alibi2": "Streife am Ostzaun.", "motive2": "Verwaltet Ersatzschlüssel." },
-    "night_raccoon": { "role": "Gast", "alibi3": "Nur frische Luft.", "motive3": "Trägt das Laternen-Siegel." },
-    "florist_fox": { "role": "Floristin", "alibi3": "Goss Nachtlavendel.", "motive3": "Ölduft wie ihr Laden." }
+    "baker_bear": {
+      "role": "Bäcker",
+      "alibi1": "Seit 05:30 beim Kneten.",
+      "motive1": "Liebt seine Croissants zu sehr."
+    },
+    "postman_rabbit": {
+      "role": "Postbote",
+      "alibi1": "Will 06:00–08:00 im Café gewesen sein.",
+      "motive1": "Ausgehungert nach Nachtschicht."
+    },
+    "barista_cat": {
+      "role": "Barista",
+      "alibi1": "Polierte Löffel seit Sonnenaufgang.",
+      "motive1": "Will die Morgenkundschaft.",
+      "alibi3": "Schloss um Mitternacht.",
+      "motive3": "Sah späten Teegast."
+    },
+    "curator_owl": {
+      "role": "Kurator",
+      "alibi2": "Katalogisierte Nachtfalter.",
+      "motive2": "Hohe Versicherung."
+    },
+    "mayor_pig": {
+      "role": "Bürgermeister",
+      "alibi2": "Polierte daheim sein Monokel.",
+      "motive2": "Gerüchte über leere Kasse."
+    },
+    "officer_dog": {
+      "role": "Polizist",
+      "alibi2": "Streife am Ostzaun.",
+      "motive2": "Verwaltet Ersatzschlüssel."
+    },
+    "night_raccoon": {
+      "role": "Gast",
+      "alibi3": "Nur frische Luft.",
+      "motive3": "Trägt das Laternen-Siegel."
+    },
+    "florist_fox": {
+      "role": "Floristin",
+      "alibi3": "Goss Nachtlavendel.",
+      "motive3": "Ölduft wie ihr Laden."
+    }
   },
   "dialogue": {
-    "common": { "bye": "Bis bald.", "thanks": "Starker Hinweis, danke!" },
+    "common": {
+      "bye": "Bis bald.",
+      "thanks": "Starker Hinweis, danke!"
+    },
     "baker_bear": {
       "c1_intro": "Detektiv! Alle Trüffel-Croissants sind weg!",
       "c1_q1": "Wann sahst du sie zuletzt?",
