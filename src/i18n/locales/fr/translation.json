@@ -210,7 +210,7 @@
     },
     "c1_paw_prints": {
       "name": "Traces farineuses",
-      "desc": "Longues empreintes bondissantes filant vers l'ouest."
+      "desc": "Longues empreintes farinées à 06:35, filant vers l'ouest depuis la place."
     },
     "c1_rabbit_watch": {
       "name": "Montre cassée",
@@ -230,15 +230,15 @@
     },
     "c2_empty_plaque": {
       "name": "Plaque rayée",
-      "desc": "Soulevée avec soin — aucune trace d'effraction."
+      "desc": "L'idole a été retirée avec soin à 18:10 — aucune marque d'effraction."
     },
     "c2_velvet_glove": {
       "name": "Gant de velours",
-      "desc": "Taille XXL, parfumé à la truffe et à l'encre."
+      "desc": "Taille XXL, tombé devant le Musée vers 18:22. Odeur de pommade à la truffe et d'encre."
     },
     "c2_ledger_page": {
       "name": "Page du registre",
-      "desc": "Retrait suspect le soir du vol au musée."
+      "desc": "Perdue près du Commissariat à 18:40. Mentionne un retrait illégal ce soir."
     },
     "c2_secret_blueprint": {
       "name": "Plan de la voûte",
@@ -254,15 +254,15 @@
     },
     "c3_lantern": {
       "name": "Lanterne fumeuse",
-      "desc": "Sous le chêne, parfumée à l'huile de lavande."
+      "desc": "Lanterne en laiton sous le chêne à 23:20 avec une douce odeur d'huile de lavande."
     },
     "c3_coded_note": {
       "name": "Mot codé",
-      "desc": "'Avant le train de l'aube — rends le Livre à la justice.'"
+      "desc": "Glissée devant la Boulangerie à 23:40 : 'Avant le train de l'aube — rendez le Grand Livre.'"
     },
     "c3_vault_key": {
       "name": "Clé noircie",
-      "desc": "Suie fraîche de lavande provenant du parc."
+      "desc": "Utilisée sur le coffre du Musée à 23:55 — tachée de suie de lavande fraîche."
     },
     "c3_midnight_cup": {
       "name": "Tasse de thé froide",
@@ -341,35 +341,63 @@
       "c1_intro": "Détective ! Catastrophe ! Tous mes croissants ont disparu !",
       "c1_q1": "Quand avez-vous vu le plateau ?",
       "c1_q2": "Une silhouette pressée est-elle passée ?",
-      "c1_morning": "À 06:15 pile ! Un battement de cils et pouf, plus rien !",
-      "c1_suspects": "J'ai entendu des bonds rapides vers la Place avec un nuage de farine !",
-      "default": "Rien ne vaut un pain chaud — sauf résoudre une enquête."
+      "c1_morning": "À 06:15 j'ai retourné l'enseigne. À 06:30 la boîte était vide et les miettes filaient vers la place !",
+      "c1_suspects": "Vers 06:35 j'ai entendu des bonds pressés vers la place ; quelqu'un aux longues oreilles semait de la farine !",
+      "default": "Rien ne vaut un pain chaud — sauf résoudre une enquête.",
+      "c1_q3": "Où dois-je chercher maintenant ?",
+      "c1_trail": "Pars de la boîte tiède (06:30), suis les traces vers l'ouest (06:35), puis va aux Cottages et au Café !",
+      "c2_intro": "À peine l'alarme du Musée a retenti que quelqu'un a filé devant mon four !",
+      "c2_ask": "Qui a couru devant la Boulangerie ce soir ?",
+      "c2_seen": "Le maire Truffe a filé vers 18:20 avec des gants de velours cramoisi — juste après le vol de 18:10 !",
+      "c3_intro": "Oh détective ! Vers minuit ma clochette a tinté et j'ai trouvé un mot étrange !",
+      "c3_ask": "À quelle heure le billet codé a-t-il été laissé ?",
+      "c3_note": "À 23:40 pile ! Glissé sous la porte avec une odeur d'huile de lavande du parc."
     },
     "officer_dog": {
       "c1_intro": "J'ai flairé deux fois : seulement de la cannelle !",
       "c1_tip": "Des témoins près de la Place ?",
-      "c1_tip_body": "Suivez le chemin ouest et interrogez Pip !",
+      "c1_tip_body": "Les empreintes de 06:35 filent vers les Cottages, où une montre s'est brisée à 06:42. Interroge Pip !",
       "c2_intro": "L'idole a disparu sans trace d'effraction !",
       "c2_log": "Qui a le double ?",
-      "c2_log_body": "J'ai trouvé une page déchirée devant le commissariat.",
-      "default": "Gardez la loupe propre, Détective !"
+      "c2_log_body": "À 18:40 j'ai ramassé une page déchirée du registre devant le poste. Le voleur l'a perdue en fuyant !",
+      "default": "Gardez la loupe propre, Détective !",
+      "c1_order": "Peux-tu résumer l'ordre du matin ?",
+      "c1_order_body": "Boîte ouverte à 06:30, empreintes à 06:35 et montre stoppée à 06:42. Limpide !",
+      "c2_order": "Quel est l'ordre exact de la soirée ?",
+      "c2_order_body": "Idole volée à 18:10, gant cramoisi à 18:22, puis registre déchiré à 18:40 devant le poste !",
+      "c3_intro": "Rapport de nuit ! Le coffre du Musée vient de se refermer sans aucune rayure.",
+      "c3_ask": "Qu'as-tu trouvé près du coffre ?",
+      "c3_vault": "Une clé noircie à 23:55, pleine de suie de lavande fraîche comme la lanterne de 23:20 !"
     },
     "curator_owl": {
       "c2_intro": "Hou, quelle audace ! Plus que la plaque en laiton.",
       "c2_idol": "Alarme coupée ?",
-      "c2_idol_body": "Avec la clé principale ! Seuls le maire et moi l'avons.",
+      "c2_idol_body": "Alarme coupée au passe-partout à 18:10 ! Seuls le maire et moi en possédons un exemplaire.",
       "c2_glove": "Ce gant rouge vous dit quelque chose ?",
-      "c2_glove_body": "Par mes plumes ! Ce parfum est celui du maire Truffe !",
-      "default": "Le savoir déteste la boue."
+      "c2_glove_body": "Mes plumes ! Cette pommade appartient au maire Truffe. Le gant est tombé à 18:22.",
+      "default": "Le savoir déteste la boue.",
+      "c1_intro": "Hou, bonjour ! Depuis le Musée j'ai entendu des sauts pressés traverser la place.",
+      "c1_ask": "As-tu aperçu quelque chose d'ici ?",
+      "c1_seen": "Peu après 06:30 un livreur blanc a filé à l'ouest (06:35). À 06:42 un objet métallique a tinté !",
+      "c2_time": "Dans quel ordre précis tout est-il arrivé ?",
+      "c2_time_body": "Plaque vide à 18:10, gant à 18:22 et page du registre au Commissariat à 18:40 !",
+      "c3_intro": "Hou, quel drame ! Quelqu'un a ouvert le coffre souterrain sans rien forcer.",
+      "c3_ask": "Que manque-t-il dans le coffre ?",
+      "c3_ledger": "Le Grand Livre Doré ! Emporté à 23:55, il serait caché en sécurité aux Cottages du Pré !"
     },
     "barista_cat": {
       "c1_intro": "Un espresso ? Quel matin agité !",
       "c1_seen": "Pip était-il ici toute la matinée ?",
-      "c1_seen_body": "Pip ? Il a déboulé à 08:05 couvert de farine !",
+      "c1_seen_body": "Pip ? Il a déboulé à 08:05 couvert de farine et payé en boutons ! Vérifie le reçu en terrasse.",
       "c3_intro": "Quelqu'un a laissé un thé épicé à minuit.",
       "c3_cup": "Qui était-ce ?",
-      "c3_cup_body": "Un raton-laveur poli au chapeau incliné. Il voulait sauver le bourg.",
-      "default": "Le café gère l'aube, vous gérez le mystère."
+      "c3_cup_body": "Un raton laveur poli est passé à 23:50, a laissé de la suie de lavande et parlé du coffre avant l'aube.",
+      "default": "Le café gère l'aube, vous gérez le mystère.",
+      "c2_intro": "Soirée bizarre : le maire a raté son espresso habituel.",
+      "c2_ask": "Le maire est-il passé ce soir ?",
+      "c2_seen": "Pas une goutte ! Il vient d'habitude à 18:15, mais à 18:35 il courait vers le poste avec des papiers !",
+      "c3_time": "À quelle heure est-il parti ?",
+      "c3_time_body": "Deux gorgées de thé à 23:50 puis direction le Musée — juste avant 23:55 !"
     },
     "postman_rabbit": {
       "c1_intro": "Je suis innocent ! Pourquoi volerais-je des croissants ?",
@@ -377,13 +405,27 @@
       "c1_alibi_body": "Je suis resté immobile au café de 06:00 à 08:00 !",
       "c1_confront": "Et votre montre arrêtée à 06:42 ?",
       "c1_confront_body": "D'accord, j'avais trop faim… Mais j'ai vu une plume argentée tomber au parc !",
-      "default": "Promis, je paierai mon petit-déjeuner !"
+      "default": "Promis, je paierai mon petit-déjeuner !",
+      "c2_intro": "Ouf, quelle tournée ! Cette fois je jure que je n'ai pas approché le Musée !",
+      "c2_ask": "As-tu vu quelque chose d'étrange ?",
+      "c2_delivery": "J'ai laissé un plan du coffre à ton bureau et vu une clé en laiton près des saules du parc !",
+      "c3_intro": "Waouh détective ! Dans la brume j'ai vu l'inconnu encapuchonné sillonner la ville !",
+      "c3_ask": "Dans quel ordre s'est-il déplacé ?",
+      "c3_route": "Lanterne au parc à 23:20, billet à la Boulangerie à 23:40, puis coffre du Musée à 23:55 !"
     },
     "florist_fox": {
       "c3_intro": "Attention à la lavande ! Quelqu'un avec une lanterne est passé.",
       "c3_ask": "L'avez-vous reconnu ?",
-      "c3_body": "Il m'a emprunté de l'huile de lavande. Il semblait surtout nerveux.",
-      "default": "Chaque pétale raconte une histoire."
+      "c3_body": "À 23:15 il m'a emprunté de l'huile de lavande, puis a laissé sa lanterne sous le chêne à 23:20.",
+      "default": "Chaque pétale raconte une histoire.",
+      "c1_intro": "À l'aube dans le parc, un bruissement d'ailes a réveillé tous les oiseaux.",
+      "c1_ask": "As-tu vu quelque chose d'anormal ?",
+      "c1_park": "Un encapuchonné a perdu une plume argentée sous le banc, et Pip a filé avec des croissants chauds.",
+      "c2_intro": "Le crépuscule est doux près des saules — dommage qu'on jette des clés dans mes fleurs.",
+      "c2_ask": "Quelqu'un est-il entré au parc ce soir ?",
+      "c2_park": "J'ai vu le maire guetter le Musée à 18:05, puis quelqu'un a caché une clé près des saules !",
+      "c3_order": "Où est-il allé après le parc ?",
+      "c3_order_body": "Après 23:20 il est monté par la Boulangerie (23:40) tout droit vers le Musée !"
     },
     "mayor_pig": {
       "c2_intro": "Foutaises ! Mon monocle est au-dessus de tout soupçon !",
@@ -391,7 +433,13 @@
       "c2_alibi_body": "La caisse est intacte et je n'ai jamais mis les pieds au musée !",
       "c2_confront": "Cette page prouve un retrait cette nuit-là.",
       "c2_confront_body": "Fichtre ! J'ai emprunté l'idole pour le défilé — mais un inconnu a pris le vrai Livre !",
-      "default": "Être maire est simple jusqu'à ce qu'on lise les notes."
+      "default": "Être maire est simple jusqu'à ce qu'on lise les notes.",
+      "c1_intro": "Hmph ! Un vol de croissants sur ma belle place ! Résolvez vite cette affaire !",
+      "c1_ask": "Avez-vous vu la matinée se dérouler ?",
+      "c1_summary": "Boîte vide à 06:30, traces à 06:35 et montre perdue aux Cottages à 06:42 ! Vérifiez l'alibi du facteur !",
+      "c3_intro": "P-pourquoi fixer mon monocle à minuit ?! Je n'ai rien à voir avec un coffre !",
+      "c3_ask": "Cherchez-vous le Grand Livre Doré ?",
+      "c3_panic": "A-absurde ! Même si ce maudit Livre est caché aux Cottages, personne ne m'accusera avant le train !"
     },
     "night_raccoon": {
       "c3_intro": "Hé, bien joué, Canard Détective.",

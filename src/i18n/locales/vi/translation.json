@@ -210,7 +210,7 @@
     },
     "c1_paw_prints": {
       "name": "Dấu chân dính bột",
-      "desc": "Những bước nhảy dài phủ bột mì hướng về phía tây."
+      "desc": "Dấu chân nhảy dài dính đầy bột lúc 06:35, hướng về phía tây Quảng trường."
     },
     "c1_rabbit_watch": {
       "name": "Đồng hồ bỏ túi nứt",
@@ -230,15 +230,15 @@
     },
     "c2_empty_plaque": {
       "name": "Bảng đồng xước nhẹ",
-      "desc": "Tượng Vịt Vàng được nhấc rất khéo — không hề bị cạy."
+      "desc": "Tượng Vịt Vàng được nhấc đi nhẹ nhàng lúc 18:10 — không có dấu cạy phá."
     },
     "c2_velvet_glove": {
       "name": "Găng tay nhung đỏ",
-      "desc": "Cỡ XXL, thơm mùi sáp truffle và mực bút máy."
+      "desc": "Cỡ XXL, rơi ngoài Bảo tàng khoảng 18:22. Thơm mùi sáp tóc nấm truffle và mực."
     },
     "c2_ledger_page": {
       "name": "Trang sổ kho bị xé",
-      "desc": "Ghi khoản rút tiền trái phép đúng đêm xảy ra vụ trộm."
+      "desc": "Rơi gần Đồn Cảnh Sát lúc 18:40. Ghi khoản rút tiền trái phép đúng tối nay."
     },
     "c2_secret_blueprint": {
       "name": "Bản vẽ hầm bí mật",
@@ -254,15 +254,15 @@
     },
     "c3_lantern": {
       "name": "Đèn lồng ám muội",
-      "desc": "Đèn đồng dưới gốc sồi phảng phất dầu hoa oải hương."
+      "desc": "Đèn lồng đồng ấm áp để lại dưới gốc sồi lúc 23:20, còn mùi dầu oải hương."
     },
     "c3_coded_note": {
       "name": "Mảnh giấy mật mã",
-      "desc": "Trước tiệm bánh: 'Trước chuyến tàu sáng — giao Sổ Cái cho công lý.'"
+      "desc": "Nhét ngoài Tiệm Bánh lúc 23:40: 'Trước chuyến tàu rạng sáng — giao Sổ Cái cho công lý.'"
     },
     "c3_vault_key": {
       "name": "Chìa hầm dính muội",
-      "desc": "Bám muội dầu hoa oải hương tươi từ công viên."
+      "desc": "Chìa khóa mở két Bảo tàng lúc 23:55 — dính muội đèn oải hương mới từ công viên."
     },
     "c3_midnight_cup": {
       "name": "Tách trà nguội nửa đêm",
@@ -341,35 +341,63 @@
       "c1_intro": "Ôi Thám tử Vịt! Nguy rồi! Khay bánh croissant quý giá của tôi bay mất tiêu!",
       "c1_q1": "Lần cuối bác thấy khay bánh là lúc nào?",
       "c1_q2": "Về chiếc hộp dính bột này — có ai chạy ngang qua không?",
-      "c1_morning": "Đúng 06:15! Tôi chỉ quay ra lật biển Mở cửa rồi vèo — chỉ còn mùi bơ!",
-      "c1_suspects": "Nghĩ lại thì tôi nghe tiếng nhảy bịch bịch hướng ra quảng trường, đôi tai dài làm rơi đầy bột!",
-      "default": "Chẳng gì bằng ổ bánh nóng — trừ việc phá xong một vụ án."
+      "c1_morning": "06:15 tôi xoay biển 'Mở cửa'. Đến 06:30 hộp bánh đã trống trơn và vụn bánh dẫn thẳng ra Quảng trường!",
+      "c1_suspects": "Nghĩ lại thì khoảng 06:35 tôi nghe tiếng nhảy bịch bịch hướng ra Quảng trường, ai đó tai dài vương đầy bột!",
+      "default": "Chẳng gì bằng ổ bánh nóng — trừ việc phá xong một vụ án.",
+      "c1_q3": "Tôi nên tìm manh mối ở đâu tiếp theo?",
+      "c1_trail": "Bắt đầu từ hộp bánh ấm (06:30), lần theo dấu chân bột hướng tây (06:35), rồi kiểm tra Khu Nhà Thảo Nguyên và Quán Cà Phê!",
+      "c2_intro": "Chuông báo động Bảo tàng vang lên là có kẻ vội vàng chạy ngang qua lò bánh của tôi!",
+      "c2_ask": "Ai đã chạy vội qua Tiệm Bánh lúc hoàng hôn?",
+      "c2_seen": "Thị trưởng Truffle phóng qua lúc 18:20, đeo đôi găng nhung đỏ thẫm thơm mùi sáp truffle — ngay sau vụ trộm lúc 18:10!",
+      "c3_intro": "Ôi thám tử! Gần nửa đêm có người rung chuông cửa và nhét một mảnh giấy lạ!",
+      "c3_ask": "Mảnh giấy mật mã được nhét lúc mấy giờ?",
+      "c3_note": "Đúng 23:40! Mảnh giấy dính bột thơm mùi dầu đèn oải hương từ Công viên Suối Liễu."
     },
     "officer_dog": {
       "c1_intro": "Thám tử! Dáng đi oai quá! Tôi đánh hơi hai vòng mà toàn ngửi thấy quế thơm.",
       "c1_tip": "Có nhân chứng nào quanh Quảng trường không?",
-      "c1_tip_body": "Hãy lần theo lối đá về phía tây — và nhớ hỏi thăm cậu thỏ Pip nhé!",
+      "c1_tip_body": "Dấu chân bột lúc 06:35 chạy về phía tây tới Khu Nhà Thảo Nguyên — có chiếc đồng hồ vỡ rơi lúc 06:42. Nhớ hỏi cả Pip nữa!",
       "c2_intro": "Giáo sư Hoot gọi lúc chập tối. Tượng Vịt Vàng mất mà ổ khóa vẫn nguyên vẹn!",
       "c2_log": "Ai giữ chìa khóa phụ?",
-      "c2_log_body": "Tôi nhặt được trang sổ bị xé trước cửa đồn. Kẻ đeo găng nhung vội lắm đấy.",
-      "default": "Giữ kính lúp thật sáng nhé, thị trấn trông cậy vào anh!"
+      "c2_log_body": "Lúc 18:40 tôi nhặt được trang sổ kho bạc bị xé ngay cửa đồn. Chắc chắn kẻ đeo găng nhung làm rơi khi bỏ chạy!",
+      "default": "Giữ kính lúp thật sáng nhé, thị trấn trông cậy vào anh!",
+      "c1_order": "Anh tóm tắt lại thứ tự buổi sáng được không?",
+      "c1_order_body": "Hộp bánh mở lúc 06:30, dấu chân bột lúc 06:35 và đồng hồ ngừng chạy lúc 06:42. Quá rõ ràng!",
+      "c2_order": "Trình tự buổi chiều tối diễn ra thế nào?",
+      "c2_order_body": "18:10 tượng bị lấy, 18:22 găng tay rơi ngoài bậc thềm, và 18:40 trang sổ rơi trước đồn cảnh sát!",
+      "c3_intro": "Báo cáo ca đêm! Két sắt Bảo tàng vừa khóa lại — không hề có một vết xước.",
+      "c3_ask": "Anh phát hiện gì ở két sắt?",
+      "c3_vault": "Chiếc chìa khóa ám khói lúc 23:55, dính muội oải hương mới giống hệt chiếc đèn lồng ở công viên lúc 23:20!"
     },
     "curator_owl": {
       "c2_intro": "Úi chà thật quá đáng! Trước giờ trà bức tượng vẫn còn đó!",
       "c2_idol": "Chuông báo động bị tắt sao?",
-      "c2_idol_body": "Tắt bằng chìa chủ chính thức! Chỉ tôi và Thị trưởng có bản sao.",
+      "c2_idol_body": "Báo động bị tắt bằng chìa chính lúc 18:10! Chỉ tôi và Thị trưởng có bản sao thôi.",
       "c2_glove": "Chiếc găng nhung đỏ này có phải manh mối?",
-      "c2_glove_body": "Lông tôi dựng đứng cả lên! Mùi sáp đó đích thị của Thị trưởng Truffle!",
-      "default": "Tri thức như đá cẩm thạch, rất ghét dấu chân bùn."
+      "c2_glove_body": "Ôi lông vũ của tôi! Mùi sáp tóc đó đích thị của Thị trưởng Truffle, nhặt được lúc 18:22 ngoài bậc thềm.",
+      "default": "Tri thức như đá cẩm thạch, rất ghét dấu chân bùn.",
+      "c1_intro": "Hú, chào buổi sáng! Đứng ở bậc thềm Bảo tàng tôi còn nghe tiếng nhảy gấp gáp qua Quảng trường.",
+      "c1_ask": "Ông có thấy gì từ trên này không?",
+      "c1_seen": "Ngay sau 06:30 một người đưa thư lông trắng chạy về phía tây (06:35). Đến 06:42 có tiếng đồ kim loại rơi ở khu nhà!",
+      "c2_time": "Thứ tự chính xác là gì?",
+      "c2_time_body": "18:10 tấm biển đồng trống không, 18:22 găng nhung rơi lại, rồi 18:40 tìm thấy trang sổ rách ở đồn cảnh sát!",
+      "c3_intro": "Hú, nguy rồi! Đêm nay có kẻ mở két ngầm mà không phá bất kỳ ổ khóa nào.",
+      "c3_ask": "Thứ gì đã biến mất khỏi két?",
+      "c3_ledger": "Sổ Cái Vàng của thị trấn! Có kẻ mở két lúc 23:55 — nghe đồn cuốn sổ đã được giấu an toàn ở Khu Nhà Thảo Nguyên!"
     },
     "barista_cat": {
       "c1_intro": "Làm ly rang đậm nhé? Sáng nay rộn ràng vì vụ mất bánh bên hàng xóm.",
       "c1_seen": "Pip có thật sự ngồi đây suốt sáng?",
-      "c1_seen_body": "Pip á? 08:05 cậu ta mới thở hổn hển lao vào, dính đầy bột và gọi latte cà rốt!",
+      "c1_seen_body": "Pip à? Anh ta lao vào lúc 08:05 đầy bột và trả tiền latte bằng cúc áo! Hóa đơn vẫn ở ngoài sân đấy!",
       "c3_intro": "Nửa đêm đâu phải giờ mở quán, vậy mà có người bỏ lại nửa tách trà nóng.",
       "c3_cup": "Ai đã gọi tách trà đó?",
-      "c3_cup_body": "Một chú gấu mèo rất lịch sự đội mũ phớt lệch. Anh ta bảo sẽ cứu thị trấn trước bình minh.",
-      "default": "Cà phê lo buổi sáng. Còn bí ẩn để anh lo."
+      "c3_cup_body": "Một chú gấu mèo đội mũ phớt lệch ghé lúc 23:50, để lại muội oải hương trên cốc và thì thầm về két sắt trước bình minh.",
+      "default": "Cà phê lo buổi sáng. Còn bí ẩn để anh lo.",
+      "c2_intro": "Tối nay lạ thật đấy — Thị trưởng bỏ luôn ly espresso quen thuộc.",
+      "c2_ask": "Tối nay Thị trưởng có ghé không?",
+      "c2_seen": "Không hề! Thường ông ấy tới lúc 18:15, nhưng 18:35 lại ôm xấp sổ chạy thẳng về Đồn Cảnh Sát!",
+      "c3_time": "Ông ta rời quán lúc mấy giờ?",
+      "c3_time_body": "23:50 uống hai ngụm trà nóng rồi lẩn lên phía bắc về Bảo tàng — ngay trước khi két mở lúc 23:55!"
     },
     "postman_rabbit": {
       "c1_intro": "Ối thám tử! Em vô tội mà! Thỏ nhanh thế sao lại lấy bánh chứ?",
@@ -377,13 +405,27 @@
       "c1_alibi_body": "Thề trên củ cà rốt may mắn — em ngồi yên ở quán cà phê từ 06:00 tới 08:00!",
       "c1_confront": "Thế sao đồng hồ của cậu dừng lúc 06:42 bên xóm nhà?",
       "c1_confront_body": "Hu hu, thôi em nhận! Đói quá em tiện tay lấy khay bánh… nhưng lúc chạy qua công viên em thấy một người áo choàng đánh rơi chiếc lông bạc!",
-      "default": "Thư chuyển phát luôn đúng giờ — lần sau em sẽ trả tiền bánh!"
+      "default": "Thư chuyển phát luôn đúng giờ — lần sau em sẽ trả tiền bánh!",
+      "c2_intro": "Phù, ca giao thư chiều bận tối mắt! Lần này tôi thề không đụng vào Bảo tàng đâu!",
+      "c2_ask": "Trên đường giao thư có thấy gì lạ không?",
+      "c2_delivery": "Tôi đặt bản thiết kế két sắt trước văn phòng anh, và thấy chìa khóa đồng dự phòng lấp lánh gần bụi liễu trong công viên!",
+      "c3_intro": "Chà thám tử! Trong sương đêm tôi thấy vị khách trùm mũ chạy quanh thị trấn đấy!",
+      "c3_ask": "Hắn đã đi theo thứ tự nào?",
+      "c3_route": "23:20 thắp đèn ở công viên, 23:40 nhét giấy mật mã dưới cửa Tiệm Bánh, rồi 23:55 mới mở két Bảo tàng!"
     },
     "florist_fox": {
       "c3_intro": "Coi chừng luống oải hương nhé! Vừa có người cầm đèn đồng bốc khói đi qua.",
       "c3_ask": "Cô có nhận ra Vị Khách Nửa Đêm không?",
-      "c3_body": "Anh ấy mượn dầu oải hương cho đỡ căng thẳng. Trông hiền hơn là kẻ xấu.",
-      "default": "Mỗi cánh hoa đều kể một câu chuyện nếu bạn chịu dừng lại."
+      "c3_body": "Lúc 23:15 anh ta mượn dầu đèn oải hương cho đỡ sợ bóng tối, rồi để lại đèn lồng dưới gốc sồi lúc 23:20.",
+      "default": "Mỗi cánh hoa đều kể một câu chuyện nếu bạn chịu dừng lại.",
+      "c1_intro": "Ôi thám tử! Sáng sớm tôi tưới hoa trong công viên thì tiếng áo choàng vút qua đánh thức cả đàn chim.",
+      "c1_ask": "Cô có thấy gì bất thường trong công viên không?",
+      "c1_park": "Một bóng người trùm mũ đánh rơi chiếc lông bạc hình đèn trăng dưới ghế đá! Pip cũng chạy vụt qua ôm bánh nóng.",
+      "c2_intro": "Hoàng hôn bên rặng liễu thật đẹp — tiếc là có kẻ làm rơi chìa khóa đồng vào luống hoa tôi.",
+      "c2_ask": "Chiều tối có ai lẻn vào công viên không?",
+      "c2_park": "Tôi thấy Thị trưởng lấp ló trước Bảo tàng lúc 18:05, rồi sau đó ai đó giấu chìa khóa dự phòng cạnh bụi liễu này!",
+      "c3_order": "Rời công viên rồi anh ta đi đâu?",
+      "c3_order_body": "Sau 23:20 ở đây, anh ta đi thẳng lên phía bắc qua Tiệm Bánh (23:40) rồi hướng tới Bảo tàng!"
     },
     "mayor_pig": {
       "c2_intro": "Hừ! Tin đồn nhảm! Kính một mắt và danh tiếng của tôi vô can!",
@@ -391,7 +433,13 @@
       "c2_alibi_body": "Ghi lại đi: Ngân khố không thiếu xu nào — và tôi không vào Bảo tàng lúc hoàng hôn!",
       "c2_confront": "Trang sổ này ghi rõ khoản thiếu hụt đúng đêm đó!",
       "c2_confront_body": "Ôi trời! Được rồi, tôi tạm mượn tượng để bù quỹ diễu hành. Nhưng cuốn sổ thật không phải tôi lấy — người cầm đèn đi trước tôi mất rồi!",
-      "default": "Làm thị trưởng dễ lắm cho đến khi ai đó đọc phần chú thích."
+      "default": "Làm thị trưởng dễ lắm cho đến khi ai đó đọc phần chú thích.",
+      "c1_intro": "Hừm! Mất bánh sáng ngay giữa quảng trường sạch sẽ của ta! Mau phá án đi, Vịt!",
+      "c1_ask": "Ông có thấy chuyện gì sáng nay không?",
+      "c1_summary": "06:30 hộp bánh trống, 06:35 dấu chân băng qua Quảng trường, 06:42 còn rơi đồng hồ ở khu nhà! Nhớ kiểm tra bằng chứng của cậu đưa thư!",
+      "c3_intro": "S-sao nửa đêm lại nhìn chằm chằm kính một mắt của ta?! Ta chẳng liên quan gì đến két sắt cả!",
+      "c3_ask": "Ông đang tìm Sổ Cái Vàng phải không?",
+      "c3_panic": "V-vô lý! Dù cuốn Sổ Cái Vàng chết tiệt đó có giấu ở Khu Nhà Thảo Nguyên đi nữa, trước chuyến tàu sớm cũng chẳng ai buộc tội được ta!"
     },
     "night_raccoon": {
       "c3_intro": "Heh, cuối cùng cũng đuổi kịp rồi à, Thám tử Vịt. Mỏ sắc phết đấy.",

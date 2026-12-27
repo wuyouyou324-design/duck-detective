@@ -210,7 +210,7 @@
     },
     "c1_paw_prints": {
       "name": "Huellas enharinadas",
-      "desc": "Saltos largos con harina rumbo al oeste."
+      "desc": "Huellas largas llenas de harina a las 06:35, yendo al oeste desde la plaza."
     },
     "c1_rabbit_watch": {
       "name": "Reloj de bolsillo roto",
@@ -230,15 +230,15 @@
     },
     "c2_empty_plaque": {
       "name": "Placa de latón rayada",
-      "desc": "El ídolo se levantó con cuidado, sin palancas."
+      "desc": "El ídolo fue retirado con cuidado a las 18:10 — sin marcas de forcejeo."
     },
     "c2_velvet_glove": {
       "name": "Guante de terciopelo",
-      "desc": "Talla XXL, huele a pomada de trufa y tinta."
+      "desc": "Talla XXL, caído fuera del Museo sobre las 18:22. Huele a pomada de trufa y tinta."
     },
     "c2_ledger_page": {
       "name": "Hoja de libro mayor",
-      "desc": "Retiro no autorizado la noche del robo."
+      "desc": "Caído junto a la Comisaría a las 18:40. Registra un retiro ilegal de esta noche."
     },
     "c2_secret_blueprint": {
       "name": "Plano de la bóveda",
@@ -254,15 +254,15 @@
     },
     "c3_lantern": {
       "name": "Farol con hollín",
-      "desc": "Bajo el roble, con aroma a aceite de lavanda."
+      "desc": "Farol de latón bajo el roble a las 23:20 con suave aroma a aceite de lavanda."
     },
     "c3_coded_note": {
       "name": "Nota cifrada",
-      "desc": "En la panadería: 'Antes del tren del alba, entrega el Libro.'"
+      "desc": "Dejada ante la Panadería a las 23:40: 'Antes del tren del alba — entrega el Libro Mayor.'"
     },
     "c3_vault_key": {
       "name": "Llave ennegrecida",
-      "desc": "Manchada de hollín fresco de lavanda del parque."
+      "desc": "Usada en la cámara del Museo a las 23:55 — manchada con hollín de lavanda fresco."
     },
     "c3_midnight_cup": {
       "name": "Taza de té fría",
@@ -341,35 +341,63 @@
       "c1_intro": "¡Ay, Detective! ¡Mis preciados cruasanes desaparecieron de la bandeja!",
       "c1_q1": "¿Cuándo los viste por última vez?",
       "c1_q2": "Sobre esta lata con harina… ¿pasó alguien corriendo?",
-      "c1_morning": "¡A las 06:15! Volteé el cartel y — puff — solo aroma a mantequilla.",
-      "c1_suspects": "Ahora que lo dices, oí saltos rápidos hacia la Plaza y unas orejas largas soltando harina.",
-      "default": "Nada supera un pan recién horneado… salvo resolver un caso."
+      "c1_morning": "A las 06:15 puse el cartel de 'Abierto'. ¡A las 06:30 la lata estaba vacía y el rastro iba hacia la plaza!",
+      "c1_suspects": "Ahora que lo pienso, sobre las 06:35 oí saltos rápidos hacia la plaza; ¡alguien orejudo esparció harina!",
+      "default": "Nada supera un pan recién horneado… salvo resolver un caso.",
+      "c1_q3": "¿Dónde debería buscar ahora?",
+      "c1_trail": "Empieza por la lata tibia (06:30), sigue las huellas hacia el oeste (06:35) y revisa las Cabañas y el Café.",
+      "c2_intro": "¡Al sonar la alarma del Museo alguien pasó corriendo frente a mi horno!",
+      "c2_ask": "¿Quién corrió frente a la Panadería al anochecer?",
+      "c2_seen": "El alcalde Trufa pasó volando a las 18:20 con guantes rojos de terciopelo — justo tras el robo de las 18:10.",
+      "c3_intro": "¡Vaya, detective! Casi a medianoche sonó mi campana y apareció una nota extraña.",
+      "c3_ask": "¿A qué hora dejaron la nota cifrada?",
+      "c3_note": "¡A las 23:40 en punto! Estaba bajo la puerta con olor a aceite de lavanda del parque."
     },
     "officer_dog": {
       "c1_intro": "¡Buen paso, Detective! Olfateé todo dos veces, solo huele a canela.",
       "c1_tip": "¿Algún testigo en la Plaza?",
-      "c1_tip_body": "Revisa el camino al oeste y pregunta a Pip el cartero.",
+      "c1_tip_body": "A las 06:35 las huellas de harina iban al oeste hacia las Cabañas; a las 06:42 cayó un reloj roto. ¡Interroga a Pip!",
       "c2_intro": "Hoot llamó al anochecer. ¡Falta el ídolo sin un rasguño!",
       "c2_log": "¿Quién tenía llave extra?",
-      "c2_log_body": "Hallé una hoja del libro junto a la puerta. Alguien con guantes de terciopelo corría mucho.",
-      "default": "Mantén esa lupa brillante. ¡El pueblo cuenta contigo!"
+      "c2_log_body": "A las 18:40 encontré una hoja arrancada del libro de cuentas ante la Comisaría. ¡La perdió al huir!",
+      "default": "Mantén esa lupa brillante. ¡El pueblo cuenta contigo!",
+      "c1_order": "¿Puedes resumir el orden de la mañana?",
+      "c1_order_body": "Lata abierta a las 06:30, huellas en la plaza a las 06:35 y reloj parado a las 06:42. ¡Clarísimo!",
+      "c2_order": "¿Cómo encajan las horas del anochecer?",
+      "c2_order_body": "Ídolo robado a las 18:10, guante carmesí a las 18:22 y hoja del libro caída aquí a las 18:40.",
+      "c3_intro": "¡Informe nocturno! La cámara acorazada del Museo se cerró sin un solo rasguño.",
+      "c3_ask": "¿Qué encontraste en la cámara?",
+      "c3_vault": "Una llave ennegrecida a las 23:55 con hollín de lavanda fresco — idéntico al farol del parque de las 23:20."
     },
     "curator_owl": {
       "c2_intro": "¡Uhu, qué atrevimiento! El ídolo estaba ahí antes del té.",
       "c2_idol": "¿Desactivaron la alarma?",
-      "c2_idol_body": "¡Con la llave maestra oficial! Solo el alcalde y yo tenemos copia.",
+      "c2_idol_body": "¡La alarma se desactivó con la llave maestra a las 18:10! Solo el alcalde y yo tenemos copia.",
       "c2_glove": "¿Este guante rojo es una pista?",
-      "c2_glove_body": "¡Por mis plumas! Ese aroma es exclusivo del alcalde Trufa.",
-      "default": "El saber, como el mármol, detesta las pisadas con barro."
+      "c2_glove_body": "¡Por mis plumas! Ese aroma a pomada es del alcalde Trufa. El guante cayó a las 18:22.",
+      "default": "El saber, como el mármol, detesta las pisadas con barro.",
+      "c1_intro": "¡Uhu, buenos días! Desde el Museo oí saltos apresurados cruzando la plaza.",
+      "c1_ask": "¿Viste algo desde aquí?",
+      "c1_seen": "Pasadas las 06:30 un cartero blanco corrió al oeste dejando harina (06:35) y a las 06:42 algo metálico cayó.",
+      "c2_time": "¿En qué orden exacto ocurrió todo?",
+      "c2_time_body": "Placa vacía a las 18:10, guante a las 18:22 y libro rasgado en la Comisaría a las 18:40.",
+      "c3_intro": "¡Uhu, qué desastre! Abrieron la cámara subterránea sin forzar la cerradura.",
+      "c3_ask": "¿Qué falta en la cámara?",
+      "c3_ledger": "¡El Libro Mayor Dorado! Salió a las 23:55 y dicen que lo escondieron en las Cabañas del Prado."
     },
     "barista_cat": {
       "c1_intro": "¿Un espresso doble? Qué mañana tan movida con el robo.",
       "c1_seen": "¿Pip estuvo aquí toda la mañana?",
-      "c1_seen_body": "¿Pip? ¡Llegó sudando harina a las 08:05 y pidió un latte de zanahoria!",
+      "c1_seen_body": "¿Pip? ¡Entró a las 08:05 lleno de harina y pagó su latte con botones! Revisa el recibo en la terraza.",
       "c3_intro": "A medianoche no sirvo café, pero dejaron medio té caliente en la terraza.",
       "c3_cup": "¿Quién pidió esa taza?",
-      "c3_cup_body": "Un mapache educado con sombrero chueco. Susurró que salvaría al pueblo.",
-      "default": "El café arregla mañanas. Tú arreglas misterios."
+      "c3_cup_body": "Un mapache educado vino a las 23:50, dejó hollín de lavanda en la taza y susurró algo de la cámara.",
+      "default": "El café arregla mañanas. Tú arreglas misterios.",
+      "c2_intro": "Noche rara: el alcalde se saltó su espresso sagrado.",
+      "c2_ask": "¿Pasó el alcalde esta noche?",
+      "c2_seen": "¡Ni un sorbo! Siempre viene a las 18:15, pero a las 18:35 corrió con hojas sueltas hacia la Comisaría.",
+      "c3_time": "¿A qué hora se marchó?",
+      "c3_time_body": "Dio dos sorbos al té a las 23:50 y subió hacia el Museo — justo antes de las 23:55."
     },
     "postman_rabbit": {
       "c1_intro": "¡Eh, Detective! ¡Soy inocente! ¿Para qué querría cruasanes?",
@@ -377,13 +405,27 @@
       "c1_alibi_body": "¡Juro por mi zanahoria de la suerte que estuve quieto en el café!",
       "c1_confront": "¿Entonces por qué tu reloj marcó 06:42 junto a las cabañas?",
       "c1_confront_body": "¡Ay! ¡Vale, los tomé por hambre! ¡Pero en el parque vi caer una pluma plateada de un encapuchado!",
-      "default": "¡Prometo pagar el desayuno la próxima vez!"
+      "default": "¡Prometo pagar el desayuno la próxima vez!",
+      "c2_intro": "¡Uf, qué tarde más ocupada! ¡Esta vez juro que ni toqué el Museo!",
+      "c2_ask": "¿Viste algo raro en tu ruta?",
+      "c2_delivery": "Dejé un plano de la cámara en tu oficina y vi una llave de latón brillando junto a los sauces del parque.",
+      "c3_intro": "¡Vaya, detective! En la niebla vi a un encapuchado recorriendo el pueblo.",
+      "c3_ask": "¿Qué lugares visitó primero?",
+      "c3_route": "Encendió el farol en el parque (23:20), dejó la nota en la Panadería (23:40) y abrió la cámara (23:55)."
     },
     "florist_fox": {
       "c3_intro": "¡Cuidado con la lavanda! Pasó alguien con un farol humeante.",
       "c3_ask": "¿Reconociste al visitante?",
-      "c3_body": "Me pidió aceite de lavanda para calmarse. Parecía más nervioso que villano.",
-      "default": "Cada pétalo guarda una historia si te detienes a oler."
+      "c3_body": "A las 23:15 me pidió aceite de lavanda y a las 23:20 dejó su farol bajo el roble.",
+      "default": "Cada pétalo guarda una historia si te detienes a oler.",
+      "c1_intro": "Al regar el parque al alba, un batir de alas despertó a todos los pájaros.",
+      "c1_ask": "¿Viste algo inusual en el parque?",
+      "c1_park": "Una figura encapuchada perdió una pluma plateada bajo el banco; además Pip pasó corriendo con cruasanes.",
+      "c2_intro": "El atardecer entre los sauces es precioso, salvo por quien tira llaves en mis flores.",
+      "c2_ask": "¿Alguien entró al parque al anochecer?",
+      "c2_park": "Vi al alcalde espiando el Museo a las 18:05 y luego escondieron una llave junto al seto de sauces.",
+      "c3_order": "¿A dónde fue tras dejar el parque?",
+      "c3_order_body": "Tras salir a las 23:20 subió por la Panadería (23:40) directo hacia el Museo."
     },
     "mayor_pig": {
       "c2_intro": "¡Pamplinas! ¡Mi reputación impecable no tiene nada que ver!",
@@ -391,7 +433,13 @@
       "c2_alibi_body": "Anota esto: ¡No falta una moneda y jamás entré al museo!",
       "c2_confront": "Esta página prueba un retiro esa misma noche.",
       "c2_confront_body": "¡Cielos! Tomé el ídolo para cubrir el desfile… ¡pero el Libro real se lo llevó el tipo del farol!",
-      "default": "Ser alcalde es fácil hasta que alguien lee las notas al pie."
+      "default": "Ser alcalde es fácil hasta que alguien lee las notas al pie.",
+      "c1_intro": "¡Hmph! ¡Un robo de desayunos en mi impecable plaza! ¡Resuélvelo pronto!",
+      "c1_ask": "¿Viste cómo transcurrió la mañana?",
+      "c1_summary": "Lata vacía a las 06:30, huellas en la plaza a las 06:35 y reloj caído a las 06:42. ¡Revisa la coartada de Pip!",
+      "c3_intro": "¿P-por qué miras mi monóculo a medianoche? ¡No sé nada de ninguna cámara!",
+      "c3_ask": "¿Buscas el Libro Mayor Dorado?",
+      "c3_panic": "¡T-tonterías! Aunque ese maldito Libro esté en las Cabañas, ¡nadie podrá culparme antes del tren!"
     },
     "night_raccoon": {
       "c3_intro": "Je. Al fin me alcanzas, Pato Detective.",

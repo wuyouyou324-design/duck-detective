@@ -210,7 +210,7 @@
     },
     "c1_paw_prints": {
       "name": "Mehlpuren",
-      "desc": "Lange Hoppelspuren Richtung Westen."
+      "desc": "Lange Hüpfspuren voller Mehl um 06:35, westwärts vom Platz weg."
     },
     "c1_rabbit_watch": {
       "name": "Kaputte Taschenuhr",
@@ -230,15 +230,15 @@
     },
     "c2_empty_plaque": {
       "name": "Zerkratzte Plakette",
-      "desc": "Behutsam angehoben — keine Hebelspuren."
+      "desc": "Das Idol wurde um 18:10 behutsam entfernt — keine Aufbruchspuren."
     },
     "c2_velvet_glove": {
       "name": "Samthandschuh",
-      "desc": "Größe XXL, duftet nach Trüffelpomade und Tinte."
+      "desc": "Größe XXL, gegen 18:22 vor dem Museum verloren. Riecht nach Trüffelpomade und Tinte."
     },
     "c2_ledger_page": {
       "name": "Buchseite",
-      "desc": "Unbefugte Abhebung genau in der Tatnacht."
+      "desc": "Um 18:40 vor der Wache gefunden. Verzeichnet eine unbefugte Abhebung heute Abend."
     },
     "c2_secret_blueprint": {
       "name": "Tresor-Bauplan",
@@ -254,15 +254,15 @@
     },
     "c3_lantern": {
       "name": "Rußige Laterne",
-      "desc": "Unter der Eiche mit Lavendelöl-Duft."
+      "desc": "Warme Messinglaterne unter der Eiche um 23:20 mit feinem Lavendelöl-Duft."
     },
     "c3_coded_note": {
       "name": "Verschlüsselter Zettel",
-      "desc": "'Vor dem Frühzug — Buch der Gerechtigkeit übergeben.'"
+      "desc": "Um 23:40 an der Bäckerei: 'Vor dem Morgenzug — bringt das Hauptbuch zur Gerechtigkeit.'"
     },
     "c3_vault_key": {
       "name": "Geschwärzter Schlüssel",
-      "desc": "Frischer Lavendelruß aus dem Park."
+      "desc": "Um 23:55 am Museumstresor genutzt — verschmiert mit frischem Lavendelruß."
     },
     "c3_midnight_cup": {
       "name": "Kalte Teetasse",
@@ -341,35 +341,63 @@
       "c1_intro": "Detektiv! Alle Trüffel-Croissants sind weg!",
       "c1_q1": "Wann sahst du sie zuletzt?",
       "c1_q2": "Rannnte jemand vorbei?",
-      "c1_morning": "Punkt 06:15! Schild umgedreht und weg waren sie!",
-      "c1_suspects": "Schnelles Hoppeln Richtung Platz und lange Ohren!",
-      "default": "Nichts schlägt frisches Brot — außer gelösten Fällen."
+      "c1_morning": "Um 06:15 drehte ich das Schild um. Um 06:30 war die Dose leer und Krümel führten direkt zum Platz!",
+      "c1_suspects": "Gegen 06:35 hörte ich schnelles Hüpfen zum Platz; jemand mit langen Ohren verteilte überall Mehl!",
+      "default": "Nichts schlägt frisches Brot — außer gelösten Fällen.",
+      "c1_q3": "Wo soll ich als Nächstes suchen?",
+      "c1_trail": "Starte bei der warmen Dose (06:30), folge den Mehlspuren nach Westen (06:35) und prüfe Hütten und Café!",
+      "c2_intro": "Kaum heulte der Museumsalarm, rannte jemand panisch an meinem Ofen vorbei!",
+      "c2_ask": "Wer eilte abends an der Bäckerei vorbei?",
+      "c2_seen": "Bürgermeister Trüffel sprintete um 18:20 mit roten Samthandschuhen vorbei — kurz nach dem Diebstahl um 18:10!",
+      "c3_intro": "Huch, Detektiv! Kurz vor Mitternacht klingelte meine Tür und ein seltsamer Zettel lag da!",
+      "c3_ask": "Wann wurde die Geheimnotiz hinterlegt?",
+      "c3_note": "Punkt 23:40! Mehlbestäubt unter meiner Tür, duftend nach Lavendelöl aus dem Park."
     },
     "officer_dog": {
       "c1_intro": "Zweimal geschnuppert — nur Zimtduft!",
       "c1_tip": "Gibt es Zeugen?",
-      "c1_tip_body": "Schau nach Westen und frag Pip den Postboten!",
+      "c1_tip_body": "Die Mehlspuren um 06:35 laufen zu den Hütten; um 06:42 fiel dort eine Uhr herunter. Befrag auch Pip!",
       "c2_intro": "Das Idol fehlt ohne Kratzer am Schloss!",
       "c2_log": "Wer hatte den Schlüssel?",
-      "c2_log_body": "Eine zerrissene Seite lag vor der Wache.",
-      "default": "Halte die Lupe blank, Detektiv!"
+      "c2_log_body": "Um 18:40 fand ich eine zerrissene Hauptbuchseite vor der Wache. Auf der Flucht verloren!",
+      "default": "Halte die Lupe blank, Detektiv!",
+      "c1_order": "Kannst du die Morgen-Reihenfolge zusammenfassen?",
+      "c1_order_body": "Dose um 06:30 geöffnet, Spuren um 06:35 auf dem Platz, Uhr um 06:42 stehengeblieben. Glasklar!",
+      "c2_order": "Wie passt der Abend zeitlich zusammen?",
+      "c2_order_body": "Idol um 18:10 weg, Samthandschuh um 18:22 gefunden und Buchseite um 18:40 hier verloren!",
+      "c3_intro": "Nachtbericht! Der Museumstresor schnappte gerade ohne einen Kratzer wieder zu.",
+      "c3_ask": "Was hast du am Tresor gefunden?",
+      "c3_vault": "Einen rußigen Schlüssel um 23:55 — derselbe frische Lavendelruß wie an der Laterne von 23:20!"
     },
     "curator_owl": {
       "c2_intro": "Uhu, unerhört! Nur noch die Plakette!",
       "c2_idol": "Alarm aus?",
-      "c2_idol_body": "Mit dem Hauptschlüssel! Nur ich und der Bürgermeister haben ihn.",
+      "c2_idol_body": "Um 18:10 mit dem Hauptschlüssel abgeschaltet! Nur der Bürgermeister und ich haben eine Kopie.",
       "c2_glove": "Ist der Samthandschuh eine Spur?",
-      "c2_glove_body": "Dieser Duft gehört einzig dem Bürgermeister!",
-      "default": "Wissen mag keinen Matsch."
+      "c2_glove_body": "Bei meinen Federn! Diese Pomade gehört dem Bürgermeister. Gefunden um 18:22!",
+      "default": "Wissen mag keinen Matsch.",
+      "c1_intro": "Huhu, guten Morgen! Selbst hier oben hörte ich eilige Sprünge über den Platz.",
+      "c1_ask": "Hast du etwas von hier beobachtet?",
+      "c1_seen": "Kurz nach 06:30 rannte ein weißer Bote mit Mehl westwärts (06:35), um 06:42 klimperte etwas Metallisches!",
+      "c2_time": "Wie lautet die genaue Reihenfolge?",
+      "c2_time_body": "Leere Plakette um 18:10, Handschuh um 18:22 und Buchseite vor der Wache um 18:40!",
+      "c3_intro": "Huhu, ein Desaster! Jemand öffnete den Kellertresor ganz ohne Gewalt.",
+      "c3_ask": "Was fehlt aus dem Tresor?",
+      "c3_ledger": "Das Goldene Hauptbuch! Um 23:55 geholt — es soll sicher bei den Wiesenhütten liegen!"
     },
     "barista_cat": {
       "c1_intro": "Espresso? Was für ein Morgen!",
       "c1_seen": "War Pip die ganze Zeit hier?",
-      "c1_seen_body": "Er platzte erst um 08:05 voller Mehl herein!",
+      "c1_seen_body": "Pip? Der stürmte um 08:05 voller Mehl herein und zahlte mit Knöpfen! Schau auf die Quittung draußen.",
       "c3_intro": "Jemand ließ um Mitternacht Tee stehen.",
       "c3_cup": "Wer war das?",
-      "c3_cup_body": "Ein höflicher Waschbär mit schiefem Hut.",
-      "default": "Kaffee rettet Morgen, du rettest Fälle."
+      "c3_cup_body": "Ein höflicher Waschbär war um 23:50 da, hinterließ Lavendelruß und murmelte vom Tresor vor Morgengrauen.",
+      "default": "Kaffee rettet Morgen, du rettest Fälle.",
+      "c2_intro": "Komischer Abend: Der Bürgermeister ließ seinen heiligen Espresso aus.",
+      "c2_ask": "War der Bürgermeister heute da?",
+      "c2_seen": "Kein Schluck! Sonst kommt er um 18:15, doch um 18:35 rannte er mit losen Seiten zur Wache!",
+      "c3_time": "Wann ist der Besucher gegangen?",
+      "c3_time_body": "Zwei Schlucke Tee um 23:50, dann hoch zum Museum — kurz bevor der Tresor um 23:55 aufging!"
     },
     "postman_rabbit": {
       "c1_intro": "Ich bin unschuldig!",
@@ -377,13 +405,27 @@
       "c1_alibi_body": "Ganz brav still im Café!",
       "c1_confront": "Warum stoppte deine Uhr um 06:42?",
       "c1_confront_body": "Okay, ich hatte Hunger! Aber im Park fiel eine silberne Feder!",
-      "default": "Nächstes Mal zahle ich!"
+      "default": "Nächstes Mal zahle ich!",
+      "c2_intro": "Uff, stressige Abendtour! Diesmal schwöre ich, das Museum nicht angerührt zu haben!",
+      "c2_ask": "Hast du etwas Verdächtiges gesehen?",
+      "c2_delivery": "Ich legte einen Tresorplan vor dein Büro und sah einen Messingschlüssel an den Weiden im Park!",
+      "c3_intro": "Whoa, Detektiv! Im Nebel sah ich den Vermummten durch die Stadt eilen!",
+      "c3_ask": "In welcher Reihenfolge war er unterwegs?",
+      "c3_route": "Laterne im Park um 23:20, Zettel an der Bäckerei um 23:40 und Tresor im Museum um 23:55!"
     },
     "florist_fox": {
       "c3_intro": "Vorsicht, Lavendel! Ein Laternenträger war hier.",
       "c3_ask": "Erkannt?",
-      "c3_body": "Er lieh Öl zur Beruhigung — eher nervös als böse.",
-      "default": "Jedes Blatt erzählt Geschichten."
+      "c3_body": "Um 23:15 lieh er sich Lavendelöl und ließ um 23:20 die Laterne unter der Eiche stehen.",
+      "default": "Jedes Blatt erzählt Geschichten.",
+      "c1_intro": "Beim Morgengießen im Park weckte ein seltsames Flattern alle Vögel.",
+      "c1_ask": "War etwas Ungewöhnliches im Park?",
+      "c1_park": "Ein Vermummter verlor eine Silberfeder unter der Bank, und Pip sauste mit Croissants vorbei.",
+      "c2_intro": "Die Dämmerung ist herrlich — schade nur, wenn Schlüssel in meinen Beeten landen.",
+      "c2_ask": "Kam abends jemand in den Park?",
+      "c2_park": "Um 18:05 spähte der Bürgermeister ins Museum, später wurde ein Ersatzschlüssel an den Weiden versteckt!",
+      "c3_order": "Wohin ging er nach dem Park?",
+      "c3_order_body": "Nach 23:20 ging es direkt zur Bäckerei (23:40) und weiter zum Museum!"
     },
     "mayor_pig": {
       "c2_intro": "Unverschämtheit! Mein Monokel ist rein!",
@@ -391,7 +433,13 @@
       "c2_alibi_body": "Die Kasse ist voll — ich war nie im Museum!",
       "c2_confront": "Diese Seite beweist eine Abhebung!",
       "c2_confront_body": "Ich wollte die Parade retten — aber jemand nahm das echte Buch!",
-      "default": "Bürgermeister sein ist leicht ohne Fußnoten."
+      "default": "Bürgermeister sein ist leicht ohne Fußnoten.",
+      "c1_intro": "Hmpf! Ein Frühstücksraub auf meinem makellosen Platz! Kläre das flott auf!",
+      "c1_ask": "Haben Sie den Morgen beobachtet?",
+      "c1_summary": "Dose um 06:30 leer, Spuren um 06:35 und Uhr um 06:42 bei den Hütten! Prüf das Alibi des Postboten!",
+      "c3_intro": "W-warum starrst du um Mitternacht auf mein Monokel?! Ich kenne keinen Tresor!",
+      "c3_ask": "Suchen Sie das Goldene Hauptbuch?",
+      "c3_panic": "U-unsinn! Selbst wenn es in den Wiesenhütten liegt — vor dem Morgenzug belastet mich niemand!"
     },
     "night_raccoon": {
       "c3_intro": "Na endlich, Enten-Detektiv.",

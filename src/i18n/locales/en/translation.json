@@ -210,7 +210,7 @@
     },
     "c1_paw_prints": {
       "name": "Floury Paw Prints",
-      "desc": "Long, hopping prints dusted with pastry flour heading west from the Square."
+      "desc": "Long, hopping prints dusted with pastry flour at 06:35, heading west from the Square."
     },
     "c1_rabbit_watch": {
       "name": "Cracked Pocket Watch",
@@ -230,15 +230,15 @@
     },
     "c2_empty_plaque": {
       "name": "Scratched Brass Plaque",
-      "desc": "The Golden Duck Idol was lifted carefully — zero forced pry marks."
+      "desc": "The Golden Duck Idol was lifted gently at 18:10 — zero forced pry marks."
     },
     "c2_velvet_glove": {
       "name": "Crimson Velvet Glove",
-      "desc": "Size XXL, smelling faintly of truffle pomade and fountain ink."
+      "desc": "Size XXL, dropped outside the Museum around 18:22. Smells of truffle pomade and ink."
     },
     "c2_ledger_page": {
       "name": "Torn Treasury Ledger",
-      "desc": "Lists an unauthorized withdrawal dated the exact evening of the museum break-in."
+      "desc": "Dropped near the Police Station at 18:40. Lists an unauthorized withdrawal dated tonight."
     },
     "c2_secret_blueprint": {
       "name": "Vault Blueprint",
@@ -254,15 +254,15 @@
     },
     "c3_lantern": {
       "name": "Sooty Midnight Lantern",
-      "desc": "Warm brass lantern left beneath the oak tree with faint lavender oil."
+      "desc": "Warm brass lantern left beneath the oak tree at 23:20 with faint lavender oil."
     },
     "c3_coded_note": {
       "name": "Flour-Dusted Cipher Note",
-      "desc": "Tucked outside the Bakery: 'Before dawn train — deliver the Ledger to Justice.'"
+      "desc": "Tucked outside the Bakery at 23:40: 'Before dawn train — deliver the Ledger to Justice.'"
     },
     "c3_vault_key": {
       "name": "Blackened Vault Key",
-      "desc": "Smudged with fresh lavender lantern soot from Willowbrook Park."
+      "desc": "Used on the Museum vault at 23:55 — smudged with fresh lavender lantern soot."
     },
     "c3_midnight_cup": {
       "name": "Cold Midnight Tea Cup",
@@ -341,35 +341,63 @@
       "c1_intro": "Oh, Detective Duck! Disaster! My prized truffle croissants vanished straight off the cooling rack!",
       "c1_q1": "When did you last see the tray?",
       "c1_q2": "About this floury tin — did anyone hurry past?",
-      "c1_morning": "At 06:15 sharp! I stepped out to flip the 'Open' sign and — POOF — nothing but butter scent left.",
-      "c1_suspects": "Come to think of it, I heard rapid hopping outside toward the Square. Someone with very big ears dropped a flourish of flour!",
-      "default": "Nothing beats a crisp morning loaf — well, except solving a felony on an empty stomach."
+      "c1_morning": "At 06:15 sharp I flipped the 'Open' sign. By 06:30 the tin was empty and butter crumbs led straight to Town Square!",
+      "c1_suspects": "Come to think of it, around 06:35 I heard rapid hopping toward the Square. Someone with very big ears scattered flour everywhere!",
+      "default": "Nothing beats a crisp morning loaf — well, except solving a felony on an empty stomach.",
+      "c1_q3": "Where should I look next?",
+      "c1_trail": "Start with the warm croissant tin right outside my shop (06:30), follow the floury prints west across the Square (06:35), then check Meadow Cottages and Cat's Whisker Café!",
+      "c2_intro": "The museum alarm echoed right past my oven! I stepped outside just in time to catch someone rushing by.",
+      "c2_ask": "Who hurried past the Bakery at dusk?",
+      "c2_seen": "Mayor Truffle bolted past around 18:20 wearing huge crimson velvet gloves scented with truffle pomade — right after the 18:10 museum theft!",
+      "c3_intro": "Whoa, Detective! Somebody rattled my shop bell close to midnight and left a strange note!",
+      "c3_ask": "What time was the coded note left?",
+      "c3_note": "At 23:40 sharp! A flour-dusted note was tucked under my door smelling of lavender lamp oil from Willowbrook Park."
     },
     "officer_dog": {
       "c1_intro": "Detective! Good waddle. I've sniffed the perimeter twice, but all I smell is delicious cinnamon.",
       "c1_tip": "Any witnesses near the Square?",
-      "c1_tip_body": "Check the cobblestone trail heading west toward Meadow Cottages — and don't forget to quiz Pip the postman!",
+      "c1_tip_body": "Around 06:35 fresh flour prints hopped west toward Meadow Cottages — I heard a cracked watch dropped near there around 06:42. Also quiz Pip the postman!",
       "c2_intro": "Curator Hoot called at dusk. The Golden Duck Idol is gone without a single scratched lock!",
       "c2_log": "Who signed out the spare keys?",
-      "c2_log_body": "I found a torn ledger page pinned near the station door. Somebody in velvet gloves was in a big hurry.",
-      "default": "Keep that magnifying glass shiny, Detective. Animal Town counts on you!"
+      "c2_log_body": "At 18:40 I found a torn treasury ledger page right outside the Police Station door. Someone in velvet gloves dropped it fleeing the Museum!",
+      "default": "Keep that magnifying glass shiny, Detective. Animal Town counts on you!",
+      "c1_order": "Can you sum up the morning timeline?",
+      "c1_order_body": "Bakery tin opened at 06:30, flour prints crossed the Square at 06:35, and that cracked watch stopped at 06:42. Classic sprint!",
+      "c2_order": "How do the dusk times line up?",
+      "c2_order_body": "Idol lifted cleanly at 18:10, crimson glove dropped around 18:22, and the torn ledger page fell out here at 18:40!",
+      "c3_intro": "Night shift report, Detective! The Museum vault lock just clicked shut — not a scratch on it.",
+      "c3_ask": "What did you find at the vault?",
+      "c3_vault": "A blackened vault key left at 23:55, coated in fresh lavender soot — identical to the brass lantern found under the park oak tree at 23:20!"
     },
     "curator_owl": {
       "c2_intro": "Hoo-dreadful! The Golden Duck Idol was here before tea, and now only an empty brass plaque remains.",
       "c2_idol": "Was the alarm disabled?",
-      "c2_idol_body": "Deactivated with the official master key! Only I — and the Mayor — hold a copy.",
+      "c2_idol_body": "Deactivated with the official master key at 18:10! Only I — and Mayor Truffle — hold a copy.",
       "c2_glove": "Could this crimson velvet glove be a clue?",
-      "c2_glove_body": "Oh my feathers! That pomade scent belongs solely to Mayor Truffle!",
-      "default": "Knowledge, like polished marble, dislikes muddy footprints."
+      "c2_glove_body": "Oh my feathers! That pomade scent belongs solely to Mayor Truffle! We found this glove at 18:22 outside the steps.",
+      "default": "Knowledge, like polished marble, dislikes muddy footprints.",
+      "c1_intro": "Hoo-morning! Even from the Museum steps I could hear frantic hopping across the Square.",
+      "c1_ask": "Did you see anything from up here?",
+      "c1_seen": "Right after 06:30, a white-furred courier dashed west leaving flour prints (06:35). Something shiny clinked near Meadow Cottages around 06:42!",
+      "c2_time": "What exact order did things happen?",
+      "c2_time_body": "First the brass plaque was left empty at 18:10, then the crimson glove appeared at 18:22, and finally Constable Biscuit found the torn ledger at 18:40!",
+      "c3_intro": "Hoo-heavens! Someone unlocked the basement vault tonight without breaking a single bolt.",
+      "c3_ask": "What is missing from the vault?",
+      "c3_ledger": "The town's Golden Ledger! Someone used a key at 23:55 — rumor says the book was carried safely west toward Meadow Cottages!"
     },
     "barista_cat": {
       "c1_intro": "Care for a triple pond-roast? Morning rush got wildly dramatic after the bakery heist.",
       "c1_seen": "Did Pip really stay here all morning?",
-      "c1_seen_body": "Pip? Honey, he practically burst in at 08:05 sweating flour and ordered a carrot latte with both ears twitching!",
+      "c1_seen_body": "Pip? Honey, he burst in at 08:05 sweating flour and paid for a double carrot-latte in loose buttons! Check the receipt on my patio!",
       "c3_intro": "Midnight isn't normally coffee hour, Detective — yet somebody left a half-finished spiced tea on my patio.",
       "c3_cup": "Who ordered this midnight cup?",
-      "c3_cup_body": "A polite raccoon wearing a very crooked fedora. He whispered something about saving the town before sunrise.",
-      "default": "Espresso solves mornings. You solve the rest."
+      "c3_cup_body": "A polite raccoon in a crooked fedora stopped by at 23:50, left lavender soot on the cup, and murmured about reaching the vault before dawn.",
+      "default": "Espresso solves mornings. You solve the rest.",
+      "c2_intro": "Funny evening at the café — Mayor Truffle broke his sacred espresso routine tonight.",
+      "c2_ask": "Did the Mayor stop by tonight?",
+      "c2_seen": "Not a sip! Normally he orders at 18:15, yet around 18:35 he darted past straight toward the Police Station clutching loose ledger pages!",
+      "c3_time": "When did you see the visitor leave?",
+      "c3_time_body": "He took two sips of spiced tea at 23:50 and slipped north toward the Museum — right before the vault opened at 23:55!"
     },
     "postman_rabbit": {
       "c1_intro": "Whoa, hey, Detective! I'm totally innocent! Why would a fast rabbit ever need warm croissants?",
@@ -377,13 +405,27 @@
       "c1_alibi_body": "I swear on my lucky carrot — I sat quietly at the café from 06:00 until 08:00 without moving a muscle!",
       "c1_confront": "Then why is your pocket watch stopped at 06:42 by the cottages?",
       "c1_confront_body": "Gah! Okay, okay! I smelled those buttery croissants during my route and snapped up the tray — I was starving! Wait... while running through the park, I saw a hooded stranger drop a shiny silver feather!",
-      "default": "Express mail never stops — though I promise to pay for breakfast next time!"
+      "default": "Express mail never stops — though I promise to pay for breakfast next time!",
+      "c2_intro": "Oof, busy evening route! I didn't touch the Museum this time — swear on my mailbag!",
+      "c2_ask": "Did you spot anything weird on your route?",
+      "c2_delivery": "I dropped a rolled Vault Blueprint by your office door, and saw a spare brass key glinting near the willow bushes in Willowbrook Park!",
+      "c3_intro": "Whoa, Detective — tonight's fog is thick, and I spotted the hooded visitor racing around town!",
+      "c3_ask": "Which places did the visitor hit first?",
+      "c3_route": "He lit his brass lantern in Willowbrook Park at 23:20, slipped a coded note under the Bakery door at 23:40, and hit the Museum vault at 23:55!"
     },
     "florist_fox": {
       "c3_intro": "Careful of the lavender beds, Detective! Someone wandered through here carrying a smoky brass lantern.",
       "c3_ask": "Did you recognize the Midnight Visitor?",
-      "c3_body": "He borrowed my lavender lamp oil to stay calm in the dark. Honestly? He looked more nervous than villainous.",
-      "default": "Every petal tells a story if you stop running long enough to smell it."
+      "c3_body": "Around 23:15 he borrowed my lavender lamp oil to calm his nerves in the dark. He left his brass lantern under the oak tree at 23:20.",
+      "default": "Every petal tells a story if you stop running long enough to smell it.",
+      "c1_intro": "Oh, Detective! I was watering the dawn beds in Willowbrook Park when a flurry of feathers woke the birds.",
+      "c1_ask": "Did you spot anything unusual in the park?",
+      "c1_park": "A hooded figure dropped a tiny silver moon-lantern feather beneath the park bench! Also, Pip dashed past clutching warm croissants.",
+      "c2_intro": "Dusk is lovely by the willows — except for sneaky folks dropping brass keys in my flowerbeds.",
+      "c2_ask": "Did anyone head toward the park at dusk?",
+      "c2_park": "I saw Mayor Truffle peeking into the Museum right at 18:05, and later someone hid a spare brass key beside the willow hedge here!",
+      "c3_order": "Where did he go after leaving the park?",
+      "c3_order_body": "After lighting up here at 23:20, he hurried straight north past the Bakery (23:40) on his way toward the Museum!"
     },
     "mayor_pig": {
       "c2_intro": "Hmph! Scandalous rumors! My shiny monocle and spotless reputation have nothing to do with museum burglaries!",
@@ -391,7 +433,13 @@
       "c2_alibi_body": "Write this down, Duck: Not a single coin is missing from the treasury — and I never set a hoof inside the Museum at dusk!",
       "c2_confront": "This torn ledger proves otherwise — same date, missing deposit!",
       "c2_confront_body": "Blast and buttered biscuits! Fine — I borrowed the idol to plug a hole in the town parade budget. Wait... the real ledger wasn't taken by me! Someone with a lantern beat me to the secret vault!",
-      "default": "Being Mayor is easy until somebody checks the footnotes in the ledger."
+      "default": "Being Mayor is easy until somebody checks the footnotes in the ledger.",
+      "c1_intro": "Hmph! A missing breakfast scandal right in my pristine Town Square! Solve this briskly, Duck!",
+      "c1_ask": "Did you see how the morning unfolded?",
+      "c1_summary": "The Bakery tin was emptied at 06:30, flour prints cut across my Square at 06:35, and somebody even dropped a watch in Meadow Cottages at 06:42! Check the postman's alibi too!",
+      "c3_intro": "W-why are you staring at my monocle at midnight?! I have zero business with any vault!",
+      "c3_ask": "Are you looking for the Golden Ledger?",
+      "c3_panic": "N-nonsense! Even if that blasted Golden Ledger IS hidden over in Meadow Cottages, nobody can pin it on me before the dawn train!"
     },
     "night_raccoon": {
       "c3_intro": "Heh. You finally caught up to me, Duck Detective. Sharp beak for such a bright yellow coat.",

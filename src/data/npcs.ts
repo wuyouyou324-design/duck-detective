@@ -24,6 +24,7 @@ export const NPCS: NpcDefinition[] = [
           choices: [
             { labelKey: 'dialogue.baker_bear.c1_q1', nextNodeId: 'morning' },
             { labelKey: 'dialogue.baker_bear.c1_q2', nextNodeId: 'suspects', requiresClueId: 'c1_crumb_tin' },
+            { labelKey: 'dialogue.baker_bear.c1_q3', nextNodeId: 'trail' },
             { labelKey: 'dialogue.common.bye', close: true },
           ],
         },
@@ -32,12 +33,48 @@ export const NPCS: NpcDefinition[] = [
           textKey: 'dialogue.baker_bear.c1_morning',
           choices: [
             { labelKey: 'dialogue.baker_bear.c1_q2', nextNodeId: 'suspects', requiresClueId: 'c1_crumb_tin' },
+            { labelKey: 'dialogue.baker_bear.c1_q3', nextNodeId: 'trail' },
             { labelKey: 'dialogue.common.bye', close: true },
           ],
         },
         {
           id: 'suspects',
           textKey: 'dialogue.baker_bear.c1_suspects',
+          choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
+        },
+        {
+          id: 'trail',
+          textKey: 'dialogue.baker_bear.c1_trail',
+          choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
+        },
+      ],
+      case_002: [
+        {
+          id: 'start',
+          textKey: 'dialogue.baker_bear.c2_intro',
+          choices: [
+            { labelKey: 'dialogue.baker_bear.c2_ask', nextNodeId: 'seen' },
+            { labelKey: 'dialogue.common.bye', close: true },
+          ],
+        },
+        {
+          id: 'seen',
+          textKey: 'dialogue.baker_bear.c2_seen',
+          choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
+        },
+      ],
+      case_003: [
+        {
+          id: 'start',
+          textKey: 'dialogue.baker_bear.c3_intro',
+          choices: [
+            { labelKey: 'dialogue.baker_bear.c3_ask', nextNodeId: 'note' },
+            { labelKey: 'dialogue.common.bye', close: true },
+          ],
+        },
+        {
+          id: 'note',
+          textKey: 'dialogue.baker_bear.c3_note',
           choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
         },
       ],
@@ -72,12 +109,18 @@ export const NPCS: NpcDefinition[] = [
           textKey: 'dialogue.officer_dog.c1_intro',
           choices: [
             { labelKey: 'dialogue.officer_dog.c1_tip', nextNodeId: 'tip' },
+            { labelKey: 'dialogue.officer_dog.c1_order', nextNodeId: 'order' },
             { labelKey: 'dialogue.common.bye', close: true },
           ],
         },
         {
           id: 'tip',
           textKey: 'dialogue.officer_dog.c1_tip_body',
+          choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
+        },
+        {
+          id: 'order',
+          textKey: 'dialogue.officer_dog.c1_order_body',
           choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
         },
       ],
@@ -87,12 +130,33 @@ export const NPCS: NpcDefinition[] = [
           textKey: 'dialogue.officer_dog.c2_intro',
           choices: [
             { labelKey: 'dialogue.officer_dog.c2_log', nextNodeId: 'log' },
+            { labelKey: 'dialogue.officer_dog.c2_order', nextNodeId: 'order' },
             { labelKey: 'dialogue.common.bye', close: true },
           ],
         },
         {
           id: 'log',
           textKey: 'dialogue.officer_dog.c2_log_body',
+          choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
+        },
+        {
+          id: 'order',
+          textKey: 'dialogue.officer_dog.c2_order_body',
+          choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
+        },
+      ],
+      case_003: [
+        {
+          id: 'start',
+          textKey: 'dialogue.officer_dog.c3_intro',
+          choices: [
+            { labelKey: 'dialogue.officer_dog.c3_ask', nextNodeId: 'vault' },
+            { labelKey: 'dialogue.common.bye', close: true },
+          ],
+        },
+        {
+          id: 'vault',
+          textKey: 'dialogue.officer_dog.c3_vault',
           choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
         },
       ],
@@ -121,6 +185,21 @@ export const NPCS: NpcDefinition[] = [
     voicePitch: 0.8,
     speed: 1.3,
     dialoguesByCase: {
+      case_001: [
+        {
+          id: 'start',
+          textKey: 'dialogue.curator_owl.c1_intro',
+          choices: [
+            { labelKey: 'dialogue.curator_owl.c1_ask', nextNodeId: 'seen' },
+            { labelKey: 'dialogue.common.bye', close: true },
+          ],
+        },
+        {
+          id: 'seen',
+          textKey: 'dialogue.curator_owl.c1_seen',
+          choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
+        },
+      ],
       case_002: [
         {
           id: 'start',
@@ -128,6 +207,7 @@ export const NPCS: NpcDefinition[] = [
           choices: [
             { labelKey: 'dialogue.curator_owl.c2_idol', nextNodeId: 'idol' },
             { labelKey: 'dialogue.curator_owl.c2_glove', nextNodeId: 'glove', requiresClueId: 'c2_velvet_glove' },
+            { labelKey: 'dialogue.curator_owl.c2_time', nextNodeId: 'time' },
             { labelKey: 'dialogue.common.bye', close: true },
           ],
         },
@@ -139,6 +219,26 @@ export const NPCS: NpcDefinition[] = [
         {
           id: 'glove',
           textKey: 'dialogue.curator_owl.c2_glove_body',
+          choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
+        },
+        {
+          id: 'time',
+          textKey: 'dialogue.curator_owl.c2_time_body',
+          choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
+        },
+      ],
+      case_003: [
+        {
+          id: 'start',
+          textKey: 'dialogue.curator_owl.c3_intro',
+          choices: [
+            { labelKey: 'dialogue.curator_owl.c3_ask', nextNodeId: 'ledger' },
+            { labelKey: 'dialogue.common.bye', close: true },
+          ],
+        },
+        {
+          id: 'ledger',
+          textKey: 'dialogue.curator_owl.c3_ledger',
           choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
         },
       ],
@@ -182,18 +282,39 @@ export const NPCS: NpcDefinition[] = [
           choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
         },
       ],
+      case_002: [
+        {
+          id: 'start',
+          textKey: 'dialogue.barista_cat.c2_intro',
+          choices: [
+            { labelKey: 'dialogue.barista_cat.c2_ask', nextNodeId: 'seen' },
+            { labelKey: 'dialogue.common.bye', close: true },
+          ],
+        },
+        {
+          id: 'seen',
+          textKey: 'dialogue.barista_cat.c2_seen',
+          choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
+        },
+      ],
       case_003: [
         {
           id: 'start',
           textKey: 'dialogue.barista_cat.c3_intro',
           choices: [
             { labelKey: 'dialogue.barista_cat.c3_cup', nextNodeId: 'cup', requiresClueId: 'c3_midnight_cup' },
+            { labelKey: 'dialogue.barista_cat.c3_time', nextNodeId: 'time' },
             { labelKey: 'dialogue.common.bye', close: true },
           ],
         },
         {
           id: 'cup',
           textKey: 'dialogue.barista_cat.c3_cup_body',
+          choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
+        },
+        {
+          id: 'time',
+          textKey: 'dialogue.barista_cat.c3_time_body',
           choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
         },
       ],
@@ -243,6 +364,36 @@ export const NPCS: NpcDefinition[] = [
           choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
         },
       ],
+      case_002: [
+        {
+          id: 'start',
+          textKey: 'dialogue.postman_rabbit.c2_intro',
+          choices: [
+            { labelKey: 'dialogue.postman_rabbit.c2_ask', nextNodeId: 'delivery' },
+            { labelKey: 'dialogue.common.bye', close: true },
+          ],
+        },
+        {
+          id: 'delivery',
+          textKey: 'dialogue.postman_rabbit.c2_delivery',
+          choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
+        },
+      ],
+      case_003: [
+        {
+          id: 'start',
+          textKey: 'dialogue.postman_rabbit.c3_intro',
+          choices: [
+            { labelKey: 'dialogue.postman_rabbit.c3_ask', nextNodeId: 'route' },
+            { labelKey: 'dialogue.common.bye', close: true },
+          ],
+        },
+        {
+          id: 'route',
+          textKey: 'dialogue.postman_rabbit.c3_route',
+          choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
+        },
+      ],
     },
     defaultDialogue: [
       {
@@ -268,18 +419,54 @@ export const NPCS: NpcDefinition[] = [
     voicePitch: 1.15,
     speed: 1.8,
     dialoguesByCase: {
+      case_001: [
+        {
+          id: 'start',
+          textKey: 'dialogue.florist_fox.c1_intro',
+          choices: [
+            { labelKey: 'dialogue.florist_fox.c1_ask', nextNodeId: 'park' },
+            { labelKey: 'dialogue.common.bye', close: true },
+          ],
+        },
+        {
+          id: 'park',
+          textKey: 'dialogue.florist_fox.c1_park',
+          choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
+        },
+      ],
+      case_002: [
+        {
+          id: 'start',
+          textKey: 'dialogue.florist_fox.c2_intro',
+          choices: [
+            { labelKey: 'dialogue.florist_fox.c2_ask', nextNodeId: 'park' },
+            { labelKey: 'dialogue.common.bye', close: true },
+          ],
+        },
+        {
+          id: 'park',
+          textKey: 'dialogue.florist_fox.c2_park',
+          choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
+        },
+      ],
       case_003: [
         {
           id: 'start',
           textKey: 'dialogue.florist_fox.c3_intro',
           choices: [
             { labelKey: 'dialogue.florist_fox.c3_ask', nextNodeId: 'body' },
+            { labelKey: 'dialogue.florist_fox.c3_order', nextNodeId: 'order' },
             { labelKey: 'dialogue.common.bye', close: true },
           ],
         },
         {
           id: 'body',
           textKey: 'dialogue.florist_fox.c3_body',
+          choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
+        },
+        {
+          id: 'order',
+          textKey: 'dialogue.florist_fox.c3_order_body',
           choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
         },
       ],
@@ -308,6 +495,21 @@ export const NPCS: NpcDefinition[] = [
     voicePitch: 0.78,
     speed: 1.2,
     dialoguesByCase: {
+      case_001: [
+        {
+          id: 'start',
+          textKey: 'dialogue.mayor_pig.c1_intro',
+          choices: [
+            { labelKey: 'dialogue.mayor_pig.c1_ask', nextNodeId: 'summary' },
+            { labelKey: 'dialogue.common.bye', close: true },
+          ],
+        },
+        {
+          id: 'summary',
+          textKey: 'dialogue.mayor_pig.c1_summary',
+          choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
+        },
+      ],
       case_002: [
         {
           id: 'start',
@@ -326,6 +528,21 @@ export const NPCS: NpcDefinition[] = [
         {
           id: 'confront',
           textKey: 'dialogue.mayor_pig.c2_confront_body',
+          choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
+        },
+      ],
+      case_003: [
+        {
+          id: 'start',
+          textKey: 'dialogue.mayor_pig.c3_intro',
+          choices: [
+            { labelKey: 'dialogue.mayor_pig.c3_ask', nextNodeId: 'panic' },
+            { labelKey: 'dialogue.common.bye', close: true },
+          ],
+        },
+        {
+          id: 'panic',
+          textKey: 'dialogue.mayor_pig.c3_panic',
           choices: [{ labelKey: 'dialogue.common.thanks', close: true }],
         },
       ],
