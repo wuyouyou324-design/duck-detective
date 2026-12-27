@@ -1,0 +1,6 @@
+{
+  "name": "Duck Detective",
+  "description": "A cozy 3D multilingual mystery adventure where you play a rubber duck detective solving three interconnected cases in Animal Town.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

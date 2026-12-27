@@ -1,0 +1,262 @@
+{
+  "app": {
+    "title": "Duck Detective",
+    "subtitle": "Season 1 · Animal Town Mysteries",
+    "controlHint": "WASD Move · Mouse Drag Camera · Shift Run · Space Jump · E Interact · Tab Board · Esc Pause"
+  },
+  "menu": {
+    "newGame": "New Game",
+    "continue": "Continue",
+    "caseSelect": "Cases",
+    "language": "Language",
+    "settings": "Settings",
+    "resume": "Resume",
+    "saveLoad": "Save / Load",
+    "backToTitle": "Title Screen",
+    "close": "Close",
+    "playCase": "Investigate",
+    "replayCase": "Replay Case",
+    "nextCase": "Next Case",
+    "locked": "Solve previous case to unlock"
+  },
+  "hud": {
+    "caseLabel": "Case {{num}}",
+    "clues": "Clues",
+    "objective": "Find clues, question suspects, then open the Deduction Board.",
+    "objectiveReady": "Enough evidence gathered — open the Deduction Board!",
+    "interactTalk": "Talk to {{name}}",
+    "interactClue": "Inspect {{name}}",
+    "journal": "Journal",
+    "board": "Board",
+    "pause": "Pause",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "clueCollected": "Clue found: {{name}}",
+    "saved": "Progress saved to slot {{slot}}",
+    "loaded": "Loaded slot {{slot}}",
+    "noSave": "No saved game found in this slot."
+  },
+  "settings": {
+    "title": "Settings",
+    "quality": "Graphics Quality",
+    "qualityLow": "Low",
+    "qualityMedium": "Medium",
+    "qualityHigh": "High",
+    "masterVolume": "Master Volume",
+    "musicVolume": "Music Volume",
+    "sfxVolume": "Effects Volume",
+    "sensitivity": "Camera Sensitivity",
+    "invertY": "Invert Vertical Look",
+    "language": "Language"
+  },
+  "save": {
+    "title": "Save & Load",
+    "auto": "Auto-Save",
+    "slot": "Slot {{num}}",
+    "saveBtn": "Save",
+    "loadBtn": "Load",
+    "empty": "Empty"
+  },
+  "journal": {
+    "title": "Detective's Journal",
+    "tabEvidence": "Evidence",
+    "tabSuspects": "Suspects",
+    "tabOverview": "Case File",
+    "noCluesYet": "No clues gathered yet. Walk around Animal Town and press E near glowing evidence crates or talk to residents.",
+    "kindPhysical": "Physical",
+    "kindDocument": "Document",
+    "kindTestimony": "Testimony",
+    "alibi": "Alibi",
+    "motive": "Possible Motive",
+    "overarching": "Season Thread"
+  },
+  "board": {
+    "title": "Deduction Board",
+    "instructions": "Drag clue cards to arrange them. Click two cards to tie or remove a red string. Spot the contradiction, order the timeline, pick the culprit, and submit!",
+    "selectModeHint": "Selected: {{name}} — click another card to link or unlink",
+    "clearLinks": "Clear Strings",
+    "timelineTitle": "Timeline Order (Earliest → Latest)",
+    "culpritTitle": "Prime Suspect",
+    "selectCulprit": "Choose a suspect...",
+    "submit": "Submit Deduction",
+    "contradictionFound": "Contradiction uncovered!",
+    "needMoreClues": "Collect at least 2 clues before linking evidence.",
+    "moveLeft": "Move earlier",
+    "moveRight": "Move later",
+    "linkedCount": "{{count}} links",
+    "validLink": "Strong connection!",
+    "weakLink": "Interesting link — keep checking."
+  },
+  "ending": {
+    "solvedTitle": "Case Closed!",
+    "partialTitle": "Case Filed — Needs Polish",
+    "accuracy": "Deduction Accuracy",
+    "cluesFound": "Clues Found",
+    "linksMatched": "Key Links",
+    "timeElapsed": "Time",
+    "contradiction": "Contradiction",
+    "yes": "Found",
+    "no": "Missed",
+    "culprit": "Culprit",
+    "correct": "Correct",
+    "incorrect": "Wrong",
+    "timeline": "Timeline"
+  },
+  "locations": {
+    "square": { "name": "Town Square", "desc": "Golden Duck Fountain at the heart of Animal Town." },
+    "bakery": { "name": "Golden Crust Bakery", "desc": "Fresh croissants, butter fumes, and one suspiciously empty tray." },
+    "police": { "name": "Police Station", "desc": "Brass badges, cold coffee, and municipal files." },
+    "office": { "name": "Duck Detective Office", "desc": "A modest agency smelling vaguely of wet feathers and justice." },
+    "cafe": { "name": "Whisker & Bean Café", "desc": "Cozy patio umbrellas and prime gossip headquarters." },
+    "museum": { "name": "Animal Town Museum", "desc": "A domed marble hall guarding priceless local relics." },
+    "residential": { "name": "Meadow Cottages", "desc": "Quiet shingled homes where hurried feet leave muddy prints." },
+    "park": { "name": "Willowbrook Park", "desc": "Shady oak benches and lantern-lit paths after dark." }
+  },
+  "npcs": {
+    "baker_bear": { "name": "Barnaby Bear", "title": "Head Baker" },
+    "officer_dog": { "name": "Sergeant Biscuit", "title": "Town Constable" },
+    "curator_owl": { "name": "Professor Hoot", "title": "Museum Curator" },
+    "barista_cat": { "name": "Cleo Whiskers", "title": "Head Barista" },
+    "postman_rabbit": { "name": "Pip Clover", "title": "Express Postman" },
+    "florist_fox": { "name": "Ruby Briar", "title": "Town Florist" },
+    "mayor_pig": { "name": "Mayor Truffle", "title": "Town Mayor" },
+    "night_raccoon": { "name": "Vesper", "title": "The Midnight Visitor" }
+  },
+  "cases": {
+    "case_001": {
+      "title": "The Missing Breakfast",
+      "subtitle": "Golden Crust Bakery Heist",
+      "intro": "At dawn, every prized truffle croissant vanished from Barnaby's oven tray. Crumbs trail straight toward Town Square. Time to waddle into action!",
+      "endingTrue": "Caught bread-handed! Pip Clover swiped the warm croissants to fuel his double-shift express route — and stumbled upon a strange hooded figure dropping a mysterious silver feather in the park!",
+      "endingPartial": "You pointed fingers in the right neighborhood, though a key contradiction slipped past your beak. Check Pip's pocket watch against his alibi next time!",
+      "contradictionNote": "Pip claimed he never left the café until 08:00, yet his stopped pocket watch shows 06:42 beside the floury paw prints!",
+      "overarching": "The silver feather found in the park doesn't belong to any town bird — someone else is watching Animal Town."
+    },
+    "case_002": {
+      "title": "The Museum Mystery",
+      "subtitle": "The Vanished Golden Duck Idol",
+      "intro": "As dusk settles, alarms echo from the Museum. The priceless Golden Duck Idol is gone without a single broken lock. Someone inside had keys — and a secret debt.",
+      "endingTrue": "Case cracked! Mayor Truffle borrowed the idol using a spare brass key to cover a secret municipal ledger gap. But his forged blueprint reveals a hidden vault beneath the park!",
+      "endingPartial": "The museum case is logged, yet the ledger contradiction wasn't fully tied together. Follow the money before accusing the mayor.",
+      "contradictionNote": "Mayor Truffle swore the town treasury was spotless, yet the ink-stained ledger page shows a massive missing deposit matching the museum night!",
+      "overarching": "The vault blueprint in your office bears the same raven emblem stamped on the Case 001 feather."
+    },
+    "case_003": {
+      "title": "The Midnight Visitor",
+      "subtitle": "Shadows of Willowbrook Park",
+      "intro": "Midnight fog drapes Animal Town. A masked figure with a swaying lantern moves between the Bakery, Café, and Museum. Uncover who pulls the strings in Season 1's finale!",
+      "endingTrue": "Mystery solved! Vesper the Night Raccoon wasn't a thief at all — he was returning the original Golden Ledger to expose Mayor Truffle's cover-up before the dawn express train left town!",
+      "endingPartial": "You confronted the Midnight Visitor, though the link between the vault key and his confession remains fuzzy. Every clue fits together like a well-buttered scone!",
+      "contradictionNote": "Vesper claimed he only watched from the park benches, yet the vault key bears fresh lantern soot matching his midnight rounds!",
+      "overarching": "Season 1 Complete! With the Golden Ledger safe at the Police Station, peace returns to Animal Town — until the next quack-worthy case arrives."
+    }
+  },
+  "clues": {
+    "c1_crumb_tin": { "name": "Empty Croissant Tin", "desc": "Still warm! Flour smudges line the latch — opened at 06:30 sharp." },
+    "c1_paw_prints": { "name": "Floury Paw Prints", "desc": "Long, hopping prints dusted with pastry flour heading west from the Square." },
+    "c1_rabbit_watch": { "name": "Cracked Pocket Watch", "desc": "Stopped at 06:42 near Meadow Cottages. Engraved with initials 'P.C.'." },
+    "c1_cafe_receipt": { "name": "Café Espresso Receipt", "desc": "Timestamped 08:05 — one double carrot-latte, paid in loose buttons." },
+    "c1_rabbit_testimony": { "name": "Pip's Morning Alibi", "desc": "Pip insists: 'I sat quietly at the café from 06:00 until 08:00 without moving!'" },
+    "c1_odd_feather": { "name": "Silver Emblem Feather", "desc": "Tucked beside a park bench. Marked with a tiny stamped crescent lantern." },
+    "c2_empty_plaque": { "name": "Scratched Brass Plaque", "desc": "The Golden Duck Idol was lifted carefully — zero forced pry marks." },
+    "c2_velvet_glove": { "name": "Crimson Velvet Glove", "desc": "Size XXL, smelling faintly of truffle pomade and fountain ink." },
+    "c2_ledger_page": { "name": "Torn Treasury Ledger", "desc": "Lists an unauthorized withdrawal dated the exact evening of the museum break-in." },
+    "c2_secret_blueprint": { "name": "Vault Blueprint", "desc": "Old town map showing a hidden passage connecting the Museum to Willowbrook Park." },
+    "c2_mayor_testimony": { "name": "Mayor's Press Statement", "desc": "Mayor Truffle claims: 'Not a single coin is missing — I never enter the Museum at dusk!'" },
+    "c2_dropped_key": { "name": "Spare Brass Key", "desc": "Museum side-door key dropped near the park willow hedge." },
+    "c3_lantern": { "name": "Sooty Midnight Lantern", "desc": "Warm brass lantern left beneath the oak tree with faint lavender oil." },
+    "c3_coded_note": { "name": "Flour-Dusted Cipher Note", "desc": "Tucked outside the Bakery: 'Before dawn train — deliver the Ledger to Justice.'" },
+    "c3_vault_key": { "name": "Blackened Vault Key", "desc": "Smudged with fresh lavender lantern soot from Willowbrook Park." },
+    "c3_midnight_cup": { "name": "Cold Midnight Tea Cup", "desc": "Two sips gone from a spiced tea left on the Café patio at 23:50." },
+    "c3_raccoon_confession": { "name": "Vesper's Statement", "desc": "Vesper claims: 'I never touched the Museum vault — I just like late-night park walks!'" },
+    "c3_golden_ledger": { "name": "The Golden Ledger", "desc": "The complete book of Animal Town accounts proving who orchestrated the cover-up." }
+  },
+  "links": {
+    "c1_trail": "Breadcrumbs lead directly to hopping prints",
+    "c1_time": "Prints match Pip's dropped watch at 06:42",
+    "c1_contra": "CONTRADICTION: Watch breaks Pip's 06:00–08:00 alibi!",
+    "c2_inside": "No pry marks — velvet glove lifted the idol",
+    "c2_debt": "Glove ink matches the torn treasury ledger",
+    "c2_contra": "CONTRADICTION: Ledger disproves Mayor's claim!",
+    "c3_signal": "Lantern oil matches the coded bakery message",
+    "c3_plan": "Cipher points straight to the blackened vault key",
+    "c3_contra": "CONTRADICTION: Soot proves Vesper opened the vault!"
+  },
+  "suspects": {
+    "baker_bear": { "role": "Head Baker", "alibi1": "Kneading rye dough in the back oven room since 05:30.", "motive1": "Could be publicity — though he adores his croissants too much to steal them." },
+    "postman_rabbit": { "role": "Express Postman", "alibi1": "Claims he rested at the café from 06:00 to 08:00.", "motive1": "Famished after pulling an overnight mail sorting shift." },
+    "barista_cat": { "role": "Head Barista", "alibi1": "Polishing espresso spoons since sunrise.", "motive1": "Wants the bakery's morning crowd next door.", "alibi3": "Closed the patio at midnight after wiping the last table.", "motive3": "Saw someone sip spiced tea after closing." },
+    "curator_owl": { "role": "Museum Curator", "alibi2": "Cataloguing moth sketches in the north wing.", "motive2": "Rare antiques are expensive to insure." },
+    "mayor_pig": { "role": "Town Mayor", "alibi2": "Claims he stayed home admiring his monocle all evening.", "motive2": "Rumors swirl about an empty town treasury account." },
+    "officer_dog": { "role": "Town Constable", "alibi2": "Patrolling the east fence with a squeaky flashlight.", "motive2": "None obvious — though he guards the spare keys." },
+    "night_raccoon": { "role": "Midnight Visitor", "alibi3": "Says he was only enjoying cool park breezes.", "motive3": "Carries a satchel stamped with the secret crescent lantern." },
+    "florist_fox": { "role": "Town Florist", "alibi3": "Watering night-blooming lavender by the pergola.", "motive3": "The lantern oil smells just like her flower shop." }
+  },
+  "dialogue": {
+    "common": { "bye": "See you around.", "thanks": "Useful lead — thank you!" },
+    "baker_bear": {
+      "c1_intro": "Oh, Detective Duck! Disaster! My prized truffle croissants vanished straight off the cooling rack!",
+      "c1_q1": "When did you last see the tray?",
+      "c1_q2": "About this floury tin — did anyone hurry past?",
+      "c1_morning": "At 06:15 sharp! I stepped out to flip the 'Open' sign and — POOF — nothing but butter scent left.",
+      "c1_suspects": "Come to think of it, I heard rapid hopping outside toward the Square. Someone with very big ears dropped a flourish of flour!",
+      "default": "Nothing beats a crisp morning loaf — well, except solving a felony on an empty stomach."
+    },
+    "officer_dog": {
+      "c1_intro": "Detective! Good waddle. I've sniffed the perimeter twice, but all I smell is delicious cinnamon.",
+      "c1_tip": "Any witnesses near the Square?",
+      "c1_tip_body": "Check the cobblestone trail heading west toward Meadow Cottages — and don't forget to quiz Pip the postman!",
+      "c2_intro": "Curator Hoot called at dusk. The Golden Duck Idol is gone without a single scratched lock!",
+      "c2_log": "Who signed out the spare keys?",
+      "c2_log_body": "I found a torn ledger page pinned near the station door. Somebody in velvet gloves was in a big hurry.",
+      "default": "Keep that magnifying glass shiny, Detective. Animal Town counts on you!"
+    },
+    "curator_owl": {
+      "c2_intro": "Hoo-dreadful! The Golden Duck Idol was here before tea, and now only an empty brass plaque remains.",
+      "c2_idol": "Was the alarm disabled?",
+      "c2_idol_body": "Deactivated with the official master key! Only I — and the Mayor — hold a copy.",
+      "c2_glove": "Could this crimson velvet glove be a clue?",
+      "c2_glove_body": "Oh my feathers! That pomade scent belongs solely to Mayor Truffle!",
+      "default": "Knowledge, like polished marble, dislikes muddy footprints."
+    },
+    "barista_cat": {
+      "c1_intro": "Care for a triple pond-roast? Morning rush got wildly dramatic after the bakery heist.",
+      "c1_seen": "Did Pip really stay here all morning?",
+      "c1_seen_body": "Pip? Honey, he practically burst in at 08:05 sweating flour and ordered a carrot latte with both ears twitching!",
+      "c3_intro": "Midnight isn't normally coffee hour, Detective — yet somebody left a half-finished spiced tea on my patio.",
+      "c3_cup": "Who ordered this midnight cup?",
+      "c3_cup_body": "A polite raccoon wearing a very crooked fedora. He whispered something about saving the town before sunrise.",
+      "default": "Espresso solves mornings. You solve the rest."
+    },
+    "postman_rabbit": {
+      "c1_intro": "Whoa, hey, Detective! I'm totally innocent! Why would a fast rabbit ever need warm croissants?",
+      "c1_alibi": "Where were you between 06:00 and 08:00?",
+      "c1_alibi_body": "I swear on my lucky carrot — I sat quietly at the café from 06:00 until 08:00 without moving a muscle!",
+      "c1_confront": "Then why is your pocket watch stopped at 06:42 by the cottages?",
+      "c1_confront_body": "Gah! Okay, okay! I smelled those buttery croissants during my route and snapped up the tray — I was starving! Wait... while running through the park, I saw a hooded stranger drop a shiny silver feather!",
+      "default": "Express mail never stops — though I promise to pay for breakfast next time!"
+    },
+    "florist_fox": {
+      "c3_intro": "Careful of the lavender beds, Detective! Someone wandered through here carrying a smoky brass lantern.",
+      "c3_ask": "Did you recognize the Midnight Visitor?",
+      "c3_body": "He borrowed my lavender lamp oil to stay calm in the dark. Honestly? He looked more nervous than villainous.",
+      "default": "Every petal tells a story if you stop running long enough to smell it."
+    },
+    "mayor_pig": {
+      "c2_intro": "Hmph! Scandalous rumors! My shiny monocle and spotless reputation have nothing to do with museum burglaries!",
+      "c2_alibi": "What is your official statement for tonight?",
+      "c2_alibi_body": "Write this down, Duck: Not a single coin is missing from the treasury — and I never set a hoof inside the Museum at dusk!",
+      "c2_confront": "This torn ledger proves otherwise — same date, missing deposit!",
+      "c2_confront_body": "Blast and buttered biscuits! Fine — I borrowed the idol to plug a hole in the town parade budget. Wait... the real ledger wasn't taken by me! Someone with a lantern beat me to the secret vault!",
+      "default": "Being Mayor is easy until somebody checks the footnotes in the ledger."
+    },
+    "night_raccoon": {
+      "c3_intro": "Heh. You finally caught up to me, Duck Detective. Sharp beak for such a bright yellow coat.",
+      "c3_why": "Why sneak around Animal Town after midnight?",
+      "c3_why_body": "Me? Break into a vault? Please! I never touched the Museum vault — I just love brisk midnight walks in the park!",
+      "c3_ledger": "The Golden Ledger says you saved the town's records.",
+      "c3_ledger_body": "Alright, detective... you win. I slipped in with a lantern to rescue the Golden Ledger before Mayor Truffle's courier shredded it at dawn. Take it to Sergeant Biscuit — Animal Town deserves the truth!",
+      "default": "Even shadows keep secrets worth protecting."
+    }
+  }
+}

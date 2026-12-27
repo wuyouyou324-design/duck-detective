@@ -1,0 +1,262 @@
+{
+  "app": {
+    "title": "Canard Détective",
+    "subtitle": "Saison 1 · Mystères de Bourg-Animal",
+    "controlHint": "WASD Bouger · Glisser souris caméra · Shift Courir · Space Sauter · E Interagir · Tab Tableau · Esc Pause"
+  },
+  "menu": {
+    "newGame": "Nouvelle partie",
+    "continue": "Continuer",
+    "caseSelect": "Affaires",
+    "language": "Langue",
+    "settings": "Paramètres",
+    "resume": "Reprendre",
+    "saveLoad": "Sauvegarder / Charger",
+    "backToTitle": "Écran titre",
+    "close": "Fermer",
+    "playCase": "Enquêter",
+    "replayCase": "Rejouer",
+    "nextCase": "Affaire suivante",
+    "locked": "Résolvez l'affaire précédente"
+  },
+  "hud": {
+    "caseLabel": "Affaire {{num}}",
+    "clues": "Indices",
+    "objective": "Trouvez des indices, interrogez les suspects et ouvrez le Tableau de Déduction.",
+    "objectiveReady": "Assez de preuves ! Ouvrez le Tableau de Déduction.",
+    "interactTalk": "Parler à {{name}}",
+    "interactClue": "Examiner {{name}}",
+    "journal": "Carnet",
+    "board": "Tableau",
+    "pause": "Pause",
+    "mute": "Muet",
+    "unmute": "Son actif",
+    "clueCollected": "Indice trouvé : {{name}}",
+    "saved": "Sauvegardé dans l'emplacement {{slot}}",
+    "loaded": "Emplacement {{slot}} chargé",
+    "noSave": "Aucune sauvegarde ici."
+  },
+  "settings": {
+    "title": "Paramètres",
+    "quality": "Qualité graphique",
+    "qualityLow": "Basse",
+    "qualityMedium": "Moyenne",
+    "qualityHigh": "Haute",
+    "masterVolume": "Volume général",
+    "musicVolume": "Musique",
+    "sfxVolume": "Effets",
+    "sensitivity": "Sensibilité caméra",
+    "invertY": "Inverser l'axe vertical",
+    "language": "Langue"
+  },
+  "save": {
+    "title": "Sauvegarde et chargement",
+    "auto": "Auto",
+    "slot": "Emplacement {{num}}",
+    "saveBtn": "Sauver",
+    "loadBtn": "Charger",
+    "empty": "Vide"
+  },
+  "journal": {
+    "title": "Carnet d'Enquête",
+    "tabEvidence": "Preuves",
+    "tabSuspects": "Suspects",
+    "tabOverview": "Dossier",
+    "noCluesYet": "Aucun indice pour l'instant. Explorez le bourg et appuyez sur E près des caisses lumineuses.",
+    "kindPhysical": "Objet",
+    "kindDocument": "Document",
+    "kindTestimony": "Témoignage",
+    "alibi": "Alibi",
+    "motive": "Mobile possible",
+    "overarching": "Fil rouge"
+  },
+  "board": {
+    "title": "Tableau de Déduction",
+    "instructions": "Déplacez les cartes. Cliquez sur deux cartes pour tendre un fil rouge. Décelez la contradiction, ordonnez la chronologie et accusez !",
+    "selectModeHint": "Sélectionné : {{name}} — cliquez sur une autre carte",
+    "clearLinks": "Effacer les fils",
+    "timelineTitle": "Chronologie (Plus tôt → Plus tard)",
+    "culpritTitle": "Suspect principal",
+    "selectCulprit": "Choisir un suspect...",
+    "submit": "Soumettre",
+    "contradictionFound": "Contradiction dévoilée !",
+    "needMoreClues": "Collectez au moins 2 indices avant de relier.",
+    "moveLeft": "Avant",
+    "moveRight": "Après",
+    "linkedCount": "{{count}} liens",
+    "validLink": "Lien brillant !",
+    "weakLink": "Piste intéressante — vérifiez encore."
+  },
+  "ending": {
+    "solvedTitle": "Affaire Classée !",
+    "partialTitle": "Dossier Clos — À Affiner",
+    "accuracy": "Précision",
+    "cluesFound": "Indices",
+    "linksMatched": "Liens clés",
+    "timeElapsed": "Temps",
+    "contradiction": "Contradiction",
+    "yes": "Trouvée",
+    "no": "Manquée",
+    "culprit": "Culpable",
+    "correct": "Exact",
+    "incorrect": "Faux",
+    "timeline": "Chronologie"
+  },
+  "locations": {
+    "square": { "name": "Place du Bourg", "desc": "La Fontaine du Canard d'Or au cœur du village." },
+    "bakery": { "name": "Boulangerie Croûte d'Or", "desc": "Parfum de croissant chaud et plateau vide." },
+    "police": { "name": "Commissariat", "desc": "Badges dorés, café tiède et archives." },
+    "office": { "name": "Agence Canard Détective", "desc": "Un bureau sentant la plume humide et la justice." },
+    "cafe": { "name": "Café Moustache & Grain", "desc": "Parasols douillets et quartier général des potins." },
+    "museum": { "name": "Musée de Bourg-Animal", "desc": "Salle en marbre à dôme abritant les reliques." },
+    "residential": { "name": "Cottages du Pré", "desc": "Maisons calmes où la hâte laisse des traces." },
+    "park": { "name": "Parc des Saules", "desc": "Bancs de chêne et lanternes à la nuit tombée." }
+  },
+  "npcs": {
+    "baker_bear": { "name": "Barnabé l'Ours", "title": "Boulanger" },
+    "officer_dog": { "name": "Sergent Biscuit", "title": "Constable" },
+    "curator_owl": { "name": "Professeur Hoot", "title": "Conservateur" },
+    "barista_cat": { "name": "Cléo Moustache", "title": "Barista" },
+    "postman_rabbit": { "name": "Pip Trèfle", "title": "Facteur express" },
+    "florist_fox": { "name": "Rubis Ronce", "title": "Fleuriste" },
+    "mayor_pig": { "name": "Maire Truffe", "title": "Maire" },
+    "night_raccoon": { "name": "Vesper", "title": "Visiteur de Minuit" }
+  },
+  "cases": {
+    "case_001": {
+      "title": "Le Petit-Déjeuner Disparu",
+      "subtitle": "Vol à la Croûte d'Or",
+      "intro": "À l'aube, tous les croissants à la truffe ont disparu ! Les miettes mènent à la Place. En route !",
+      "endingTrue": "Pris sur le fait ! Pip a chapardé les croissants après sa tournée nocturne… et vu tomber une plume argentée au parc !",
+      "endingPartial": "Bonne piste, mais une contradiction majeure vous a échappé. Comparez la montre de Pip et son alibi !",
+      "contradictionNote": "Pip jure être resté au café de 06:00 à 08:00, mais sa montre s'est arrêtée à 06:42 près des traces !",
+      "overarching": "La plume argentée n'appartient à aucun oiseau local — quelqu'un surveille le bourg."
+    },
+    "case_002": {
+      "title": "Le Mystère du Musée",
+      "subtitle": "L'Idole du Canard d'Or",
+      "intro": "Au crépuscule, l'alarme retentit. L'idole a disparu sans effraction. Quelqu'un possédait une clé et un secret.",
+      "endingTrue": "Résolu ! Le maire Truffe a emprunté l'idole pour masquer un trou budgétaire. Un plan révèle une chambre forte sous le parc !",
+      "endingPartial": "L'affaire est notée, mais le registre n'a pas révélé sa contradiction. Suivez l'argent !",
+      "contradictionNote": "Le maire affirmait que la caisse était pleine, mais la page déchirée montre un retrait le soir même !",
+      "overarching": "L'emblème du plan correspond à la plume de l'Affaire 001."
+    },
+    "case_003": {
+      "title": "Le Visiteur de Minuit",
+      "subtitle": "Ombres du Parc des Saules",
+      "intro": "Le brouillard tombe sur le village. Une silhouette masquée passe de la boulangerie au musée. Dévoilez la vérité finale !",
+      "endingTrue": "Magistral ! Vesper sauvait le Grand Livre d'Or avant sa destruction à l'aube !",
+      "endingPartial": "Vous avez confronté le visiteur, mais le lien entre clé et aveu reste flou.",
+      "contradictionNote": "Vesper prétendait se promener, mais la clé porte la suie de lavande de sa lanterne !",
+      "overarching": "Saison 1 terminée ! Le Livre d'Or est en sécurité au commissariat."
+    }
+  },
+  "clues": {
+    "c1_crumb_tin": { "name": "Boîte à croissants vide", "desc": "Encore tiède ! Farine sur le loquet, ouverte à 06:30." },
+    "c1_paw_prints": { "name": "Traces farineuses", "desc": "Longues empreintes bondissantes filant vers l'ouest." },
+    "c1_rabbit_watch": { "name": "Montre cassée", "desc": "Arrêtée à 06:42. Gravée 'P.C.'." },
+    "c1_cafe_receipt": { "name": "Ticket du café", "desc": "08:05 — Un latte carotte payé en boutons." },
+    "c1_rabbit_testimony": { "name": "Alibi de Pip", "desc": "'Je suis resté sage au café de 06:00 à 08:00 !'" },
+    "c1_odd_feather": { "name": "Plume argentée", "desc": "Marquée d'une petite lanterne en croissant." },
+    "c2_empty_plaque": { "name": "Plaque rayée", "desc": "Soulevée avec soin — aucune trace d'effraction." },
+    "c2_velvet_glove": { "name": "Gant de velours", "desc": "Taille XXL, parfumé à la truffe et à l'encre." },
+    "c2_ledger_page": { "name": "Page du registre", "desc": "Retrait suspect le soir du vol au musée." },
+    "c2_secret_blueprint": { "name": "Plan de la voûte", "desc": "Un tunnel relie le Musée au Parc des Saules." },
+    "c2_mayor_testimony": { "name": "Déclaration du maire", "desc": "'Il ne manque rien et je n'entre jamais au musée !'" },
+    "c2_dropped_key": { "name": "Double en laiton", "desc": "Clé latérale trouvée près du saule." },
+    "c3_lantern": { "name": "Lanterne fumeuse", "desc": "Sous le chêne, parfumée à l'huile de lavande." },
+    "c3_coded_note": { "name": "Mot codé", "desc": "'Avant le train de l'aube — rends le Livre à la justice.'" },
+    "c3_vault_key": { "name": "Clé noircie", "desc": "Suie fraîche de lavande provenant du parc." },
+    "c3_midnight_cup": { "name": "Tasse de thé froide", "desc": "Laissée sur la terrasse à 23:50." },
+    "c3_raccoon_confession": { "name": "Déclaration de Vesper", "desc": "'Je n'ai jamais touché la voûte, j'aime la nuit !'" },
+    "c3_golden_ledger": { "name": "Le Livre d'Or", "desc": "Comptabilité complète prouvant la dissimulation." }
+  },
+  "links": {
+    "c1_trail": "Les miettes mènent aux traces de bond",
+    "c1_time": "Traces liées à la montre de 06:42",
+    "c1_contra": "CONTRADICTION : La montre brise l'alibi de Pip !",
+    "c2_inside": "Sans effraction — gant de velours utilisé",
+    "c2_debt": "Encre identique à la page déchirée",
+    "c2_contra": "CONTRADICTION : Le registre dément le maire !",
+    "c3_signal": "L'huile correspond au mot codé",
+    "c3_plan": "Le code mène à la clé noircie",
+    "c3_contra": "CONTRADICTION : La suie prouve l'ouverture !"
+  },
+  "suspects": {
+    "baker_bear": { "role": "Boulanger", "alibi1": "Pétrissait du seigle depuis 05:30.", "motive1": "Il aime trop ses croissants pour les voler." },
+    "postman_rabbit": { "role": "Facteur", "alibi1": "Prétend être resté au café 06:00–08:00.", "motive1": "Affamé après sa garde de nuit." },
+    "barista_cat": { "role": "Barista", "alibi1": "Polissait des cuillères dès l'aube.", "motive1": "Convoitait la clientèle matinale.", "alibi3": "A fermé à minuit.", "motive3": "A vu un client tardif." },
+    "curator_owl": { "role": "Conservateur", "alibi2": "Cataloguait des papillons de nuit.", "motive2": "Assurance très élevée." },
+    "mayor_pig": { "role": "Maire", "alibi2": "Prétend avoir poli son monocle.", "motive2": "Rumeurs de déficit municipal." },
+    "officer_dog": { "role": "Constable", "alibi2": "Patrouillait la clôture est.", "motive2": "Garde les doubles des clés." },
+    "night_raccoon": { "role": "Visiteur", "alibi3": "Prenait simplement l'air.", "motive3": "Porte le sceau de la lanterne." },
+    "florist_fox": { "role": "Fleuriste", "alibi3": "Arrosait la lavande nocturne.", "motive3": "L'huile sent sa boutique." }
+  },
+  "dialogue": {
+    "common": { "bye": "À bientôt.", "thanks": "Indice précieux, merci !" },
+    "baker_bear": {
+      "c1_intro": "Détective ! Catastrophe ! Tous mes croissants ont disparu !",
+      "c1_q1": "Quand avez-vous vu le plateau ?",
+      "c1_q2": "Une silhouette pressée est-elle passée ?",
+      "c1_morning": "À 06:15 pile ! Un battement de cils et pouf, plus rien !",
+      "c1_suspects": "J'ai entendu des bonds rapides vers la Place avec un nuage de farine !",
+      "default": "Rien ne vaut un pain chaud — sauf résoudre une enquête."
+    },
+    "officer_dog": {
+      "c1_intro": "J'ai flairé deux fois : seulement de la cannelle !",
+      "c1_tip": "Des témoins près de la Place ?",
+      "c1_tip_body": "Suivez le chemin ouest et interrogez Pip !",
+      "c2_intro": "L'idole a disparu sans trace d'effraction !",
+      "c2_log": "Qui a le double ?",
+      "c2_log_body": "J'ai trouvé une page déchirée devant le commissariat.",
+      "default": "Gardez la loupe propre, Détective !"
+    },
+    "curator_owl": {
+      "c2_intro": "Hou, quelle audace ! Plus que la plaque en laiton.",
+      "c2_idol": "Alarme coupée ?",
+      "c2_idol_body": "Avec la clé principale ! Seuls le maire et moi l'avons.",
+      "c2_glove": "Ce gant rouge vous dit quelque chose ?",
+      "c2_glove_body": "Par mes plumes ! Ce parfum est celui du maire Truffe !",
+      "default": "Le savoir déteste la boue."
+    },
+    "barista_cat": {
+      "c1_intro": "Un espresso ? Quel matin agité !",
+      "c1_seen": "Pip était-il ici toute la matinée ?",
+      "c1_seen_body": "Pip ? Il a déboulé à 08:05 couvert de farine !",
+      "c3_intro": "Quelqu'un a laissé un thé épicé à minuit.",
+      "c3_cup": "Qui était-ce ?",
+      "c3_cup_body": "Un raton-laveur poli au chapeau incliné. Il voulait sauver le bourg.",
+      "default": "Le café gère l'aube, vous gérez le mystère."
+    },
+    "postman_rabbit": {
+      "c1_intro": "Je suis innocent ! Pourquoi volerais-je des croissants ?",
+      "c1_alibi": "Où étiez-vous entre 06:00 et 08:00 ?",
+      "c1_alibi_body": "Je suis resté immobile au café de 06:00 à 08:00 !",
+      "c1_confront": "Et votre montre arrêtée à 06:42 ?",
+      "c1_confront_body": "D'accord, j'avais trop faim… Mais j'ai vu une plume argentée tomber au parc !",
+      "default": "Promis, je paierai mon petit-déjeuner !"
+    },
+    "florist_fox": {
+      "c3_intro": "Attention à la lavande ! Quelqu'un avec une lanterne est passé.",
+      "c3_ask": "L'avez-vous reconnu ?",
+      "c3_body": "Il m'a emprunté de l'huile de lavande. Il semblait surtout nerveux.",
+      "default": "Chaque pétale raconte une histoire."
+    },
+    "mayor_pig": {
+      "c2_intro": "Foutaises ! Mon monocle est au-dessus de tout soupçon !",
+      "c2_alibi": "Votre alibi officiel ?",
+      "c2_alibi_body": "La caisse est intacte et je n'ai jamais mis les pieds au musée !",
+      "c2_confront": "Cette page prouve un retrait cette nuit-là.",
+      "c2_confront_body": "Fichtre ! J'ai emprunté l'idole pour le défilé — mais un inconnu a pris le vrai Livre !",
+      "default": "Être maire est simple jusqu'à ce qu'on lise les notes."
+    },
+    "night_raccoon": {
+      "c3_intro": "Hé, bien joué, Canard Détective.",
+      "c3_why": "Pourquoi rôder à minuit ?",
+      "c3_why_body": "Moi, la voûte ? Jamais ! J'aime juste l'air frais.",
+      "c3_ledger": "Le Livre d'Or prouve que vous sauviez le village.",
+      "c3_ledger_body": "Vous avez gagné. J'ai sauvé le Livre avant qu'il ne brûle. Remettez-le au sergent Biscuit !",
+      "default": "Même l'ombre garde de beaux secrets."
+    }
+  }
+}

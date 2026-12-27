@@ -1,0 +1,262 @@
+{
+  "app": {
+    "title": "Pato Detective",
+    "subtitle": "Temporada 1 · Misterios de Villa Animal",
+    "controlHint": "WASD Mover · Arrastrar cámara · Shift Correr · Space Saltar · E Interactuar · Tab Pizarra · Esc Pausa"
+  },
+  "menu": {
+    "newGame": "Nueva partida",
+    "continue": "Continuar",
+    "caseSelect": "Casos",
+    "language": "Idioma",
+    "settings": "Ajustes",
+    "resume": "Reanudar",
+    "saveLoad": "Guardar / Cargar",
+    "backToTitle": "Menú principal",
+    "close": "Cerrar",
+    "playCase": "Investigar",
+    "replayCase": "Repetir caso",
+    "nextCase": "Siguiente caso",
+    "locked": "Resuelve el caso anterior"
+  },
+  "hud": {
+    "caseLabel": "Caso {{num}}",
+    "clues": "Pistas",
+    "objective": "Busca pistas, interroga sospechosos y abre la Pizarra de Deducción.",
+    "objectiveReady": "¡Suficientes pruebas! Abre la Pizarra de Deducción.",
+    "interactTalk": "Hablar con {{name}}",
+    "interactClue": "Inspeccionar {{name}}",
+    "journal": "Diario",
+    "board": "Pizarra",
+    "pause": "Pausa",
+    "mute": "Silenciar",
+    "unmute": "Activar sonido",
+    "clueCollected": "Pista hallada: {{name}}",
+    "saved": "Guardado en ranura {{slot}}",
+    "loaded": "Cargada ranura {{slot}}",
+    "noSave": "No hay partida guardada en esta ranura."
+  },
+  "settings": {
+    "title": "Ajustes",
+    "quality": "Calidad gráfica",
+    "qualityLow": "Baja",
+    "qualityMedium": "Media",
+    "qualityHigh": "Alta",
+    "masterVolume": "Volumen general",
+    "musicVolume": "Música",
+    "sfxVolume": "Efectos",
+    "sensitivity": "Sensibilidad de cámara",
+    "invertY": "Invertir eje vertical",
+    "language": "Idioma"
+  },
+  "save": {
+    "title": "Guardar y cargar",
+    "auto": "Autoguardado",
+    "slot": "Ranura {{num}}",
+    "saveBtn": "Guardar",
+    "loadBtn": "Cargar",
+    "empty": "Vacía"
+  },
+  "journal": {
+    "title": "Diario del Detective",
+    "tabEvidence": "Pruebas",
+    "tabSuspects": "Sospechosos",
+    "tabOverview": "Expediente",
+    "noCluesYet": "Aún no tienes pistas. Recorre el pueblo y pulsa E junto a cajas brillantes o vecinos.",
+    "kindPhysical": "Física",
+    "kindDocument": "Documento",
+    "kindTestimony": "Testimonio",
+    "alibi": "Coartada",
+    "motive": "Posible móvil",
+    "overarching": "Hilo de temporada"
+  },
+  "board": {
+    "title": "Pizarra de Deducción",
+    "instructions": "Arrastra las tarjetas. Pulsa dos tarjetas para unirlas o soltar el hilo rojo. Detecta la contradicción, ordena la línea temporal y señala al culpable.",
+    "selectModeHint": "Seleccionado: {{name}} — pulsa otra tarjeta para enlazar",
+    "clearLinks": "Quitar hilos",
+    "timelineTitle": "Línea temporal (Antes → Después)",
+    "culpritTitle": "Sospechoso principal",
+    "selectCulprit": "Elige un sospechoso...",
+    "submit": "Enviar deducción",
+    "contradictionFound": "¡Contradicción descubierta!",
+    "needMoreClues": "Reúne al menos 2 pistas antes de enlazar.",
+    "moveLeft": "Antes",
+    "moveRight": "Después",
+    "linkedCount": "{{count}} hilos",
+    "validLink": "¡Conexión sólida!",
+    "weakLink": "Curiosa conexión — sigue revisando."
+  },
+  "ending": {
+    "solvedTitle": "¡Caso Cerrado!",
+    "partialTitle": "Archivado — Falta Pulir",
+    "accuracy": "Precisión",
+    "cluesFound": "Pistas",
+    "linksMatched": "Vínculos clave",
+    "timeElapsed": "Tiempo",
+    "contradiction": "Contradicción",
+    "yes": "Hallada",
+    "no": "Perdida",
+    "culprit": "Culpable",
+    "correct": "Correcto",
+    "incorrect": "Error",
+    "timeline": "Línea temporal"
+  },
+  "locations": {
+    "square": { "name": "Plaza del Pueblo", "desc": "La Fuente del Pato Dorado en el corazón del pueblo." },
+    "bakery": { "name": "Panadería Corteza Dorada", "desc": "Aroma a cruasán y una bandeja sospechosamente vacía." },
+    "police": { "name": "Comisaría", "desc": "Insignias, café frío y archivos municipales." },
+    "office": { "name": "Oficina de Pato Detective", "desc": "Un modesto despacho con aroma a plumas húmedas y justicia." },
+    "cafe": { "name": "Café Bigote y Grano", "desc": "Sombrillas acogedoras y cuartel general del chisme." },
+    "museum": { "name": "Museo de Villa Animal", "desc": "Un salón de mármol con cúpula que custodia reliquias." },
+    "residential": { "name": "Cabañas del Prado", "desc": "Casitas tranquilas donde las prisas dejan barro." },
+    "park": { "name": "Parque del Sauce", "desc": "Bancos de roble y faroles al anochecer." }
+  },
+  "npcs": {
+    "baker_bear": { "name": "Oso Barnaby", "title": "Panadero jefe" },
+    "officer_dog": { "name": "Sargento Biscuit", "title": "Agente local" },
+    "curator_owl": { "name": "Profesor Hoot", "title": "Director del museo" },
+    "barista_cat": { "name": "Cleo Bigotes", "title": "Barista jefe" },
+    "postman_rabbit": { "name": "Pip Trébol", "title": "Cartero exprés" },
+    "florist_fox": { "name": "Ruby Zarza", "title": "Florista" },
+    "mayor_pig": { "name": "Alcalde Trufa", "title": "Alcalde" },
+    "night_raccoon": { "name": "Vesper", "title": "Visitante de Medianoche" }
+  },
+  "cases": {
+    "case_001": {
+      "title": "El Desayuno Perdido",
+      "subtitle": "Robo en Corteza Dorada",
+      "intro": "Al alba desaparecieron todos los cruasanes de trufa. Las migas van directo a la Plaza. ¡A investigar con paso firme!",
+      "endingTrue": "¡Pillado con las patas en la masa! Pip se llevó los cruasanes por pura hambre tras el turno nocturno… ¡y vio caer una pluma plateada en el parque!",
+      "endingPartial": "Apuntaste bien, pero se escapó una contradicción clave. ¡Compara el reloj de Pip con su coartada!",
+      "contradictionNote": "Pip juró no moverse del café de 06:00 a 08:00, ¡pero su reloj parado marca las 06:42 junto a las huellas!",
+      "overarching": "La pluma plateada no pertenece a ninguna ave local: alguien vigila Villa Animal."
+    },
+    "case_002": {
+      "title": "El Misterio del Museo",
+      "subtitle": "El Ídolo del Pato Dorado",
+      "intro": "Al atardecer suena la alarma del Museo. El ídolo desapareció sin forzar la cerradura. Alguien tenía llave y secretos.",
+      "endingTrue": "¡Resuelto! El alcalde Trufa usó la llave maestra para tapar un vacío en las cuentas. ¡El plano secreto revela una bóveda bajo el parque!",
+      "endingPartial": "Caso registrado, pero faltó unir la contradicción del libro mayor. Sigue el rastro del dinero.",
+      "contradictionNote": "El alcalde afirmó que la tesorería estaba intacta, ¡pero la página arrancada prueba un retiro esa misma noche!",
+      "overarching": "El emblema del plano coincide con la pluma del Caso 001."
+    },
+    "case_003": {
+      "title": "El Visitante de Medianoche",
+      "subtitle": "Sombras en el Parque del Sauce",
+      "intro": "La niebla cubre el pueblo. Una figura con farol cruza entre la panadería, el café y el museo. ¡Descubre la verdad final!",
+      "endingTrue": "¡Caso maestro! Vesper no era un ladrón: rescató el Libro Dorado antes de que lo destruyeran al amanecer.",
+      "endingPartial": "Atrapaste al visitante, pero falta afinar la conexión entre la llave y su relato. ¡Revisa tus hilos!",
+      "contradictionNote": "Vesper dijo que solo paseaba, ¡pero la llave de la bóveda tiene hollín de lavanda de su propio farol!",
+      "overarching": "¡Temporada 1 completa! El Libro Dorado descansa en comisaría y la paz vuelve al pueblo."
+    }
+  },
+  "clues": {
+    "c1_crumb_tin": { "name": "Lata vacía de cruasanes", "desc": "¡Aún tibia! Harina en el cierre, abierta a las 06:30." },
+    "c1_paw_prints": { "name": "Huellas enharinadas", "desc": "Saltos largos con harina rumbo al oeste." },
+    "c1_rabbit_watch": { "name": "Reloj de bolsillo roto", "desc": "Parado a las 06:42. Grabado con 'P.C.'." },
+    "c1_cafe_receipt": { "name": "Recibo del café", "desc": "08:05 — Un latte de zanahoria pagado con botones." },
+    "c1_rabbit_testimony": { "name": "Coartada de Pip", "desc": "'¡Estuve quieto en el café de 06:00 a 08:00 sin moverme!'" },
+    "c1_odd_feather": { "name": "Pluma con emblema", "desc": "Junto al banco del parque, con marca de farol lunar." },
+    "c2_empty_plaque": { "name": "Placa de latón rayada", "desc": "El ídolo se levantó con cuidado, sin palancas." },
+    "c2_velvet_glove": { "name": "Guante de terciopelo", "desc": "Talla XXL, huele a pomada de trufa y tinta." },
+    "c2_ledger_page": { "name": "Hoja de libro mayor", "desc": "Retiro no autorizado la noche del robo." },
+    "c2_secret_blueprint": { "name": "Plano de la bóveda", "desc": "Un pasadizo oculto conecta el Museo y el Parque." },
+    "c2_mayor_testimony": { "name": "Declaración del alcalde", "desc": "'¡No falta ni una moneda y jamás entro al museo de noche!'" },
+    "c2_dropped_key": { "name": "Llave maestra extra", "desc": "Llave lateral del museo hallada junto al sauce." },
+    "c3_lantern": { "name": "Farol con hollín", "desc": "Bajo el roble, con aroma a aceite de lavanda." },
+    "c3_coded_note": { "name": "Nota cifrada", "desc": "En la panadería: 'Antes del tren del alba, entrega el Libro.'" },
+    "c3_vault_key": { "name": "Llave ennegrecida", "desc": "Manchada de hollín fresco de lavanda del parque." },
+    "c3_midnight_cup": { "name": "Taza de té fría", "desc": "Dejada en la terraza del café a las 23:50." },
+    "c3_raccoon_confession": { "name": "Testimonio de Vesper", "desc": "'Nunca toqué la bóveda, ¡solo amo los paseos nocturnos!'" },
+    "c3_golden_ledger": { "name": "El Libro Dorado", "desc": "Registro completo que prueba el encubrimiento." }
+  },
+  "links": {
+    "c1_trail": "Las migas llevan a las huellas de salto",
+    "c1_time": "Las huellas coinciden con el reloj a las 06:42",
+    "c1_contra": "CONTRADICCIÓN: ¡El reloj rompe la coartada de Pip!",
+    "c2_inside": "Sin palanca: el guante levantó el ídolo",
+    "c2_debt": "La tinta coincide con el libro rasgado",
+    "c2_contra": "CONTRADICCIÓN: ¡El libro desmiente al alcalde!",
+    "c3_signal": "El aceite coincide con la nota cifrada",
+    "c3_plan": "El cifrado apunta a la llave tiznada",
+    "c3_contra": "CONTRADICCIÓN: ¡El hollín prueba que abrió la bóveda!"
+  },
+  "suspects": {
+    "baker_bear": { "role": "Panadero", "alibi1": "Amasando centeno desde las 05:30.", "motive1": "Adora sus cruasanes demasiado para robarlos." },
+    "postman_rabbit": { "role": "Cartero exprés", "alibi1": "Dice que descansó en el café de 06:00 a 08:00.", "motive1": "Muerto de hambre tras clasificar correo." },
+    "barista_cat": { "role": "Barista jefe", "alibi1": "Puliendo cucharas desde el alba.", "motive1": "Quiere la clientela matutina.", "alibi3": "Cerró la terraza a medianoche.", "motive3": "Vio a alguien beber té tarde." },
+    "curator_owl": { "role": "Director", "alibi2": "Catalogando polillas en el ala norte.", "motive2": "El seguro de antigüedades es altísimo." },
+    "mayor_pig": { "role": "Alcalde", "alibi2": "Dice haber pulido su monóculo en casa.", "motive2": "Rumores sobre fondos faltantes." },
+    "officer_dog": { "role": "Agente local", "alibi2": "Patrullando la valla este.", "motive2": "Custodia las llaves de repuesto." },
+    "night_raccoon": { "role": "Visitante", "alibi3": "Solo tomaba aire fresco.", "motive3": "Lleva el sello del farol lunar." },
+    "florist_fox": { "role": "Florista", "alibi3": "Regando lavanda nocturna.", "motive3": "El aceite huele como su tienda." }
+  },
+  "dialogue": {
+    "common": { "bye": "Nos vemos.", "thanks": "¡Buena pista, gracias!" },
+    "baker_bear": {
+      "c1_intro": "¡Ay, Detective! ¡Mis preciados cruasanes desaparecieron de la bandeja!",
+      "c1_q1": "¿Cuándo los viste por última vez?",
+      "c1_q2": "Sobre esta lata con harina… ¿pasó alguien corriendo?",
+      "c1_morning": "¡A las 06:15! Volteé el cartel y — puff — solo aroma a mantequilla.",
+      "c1_suspects": "Ahora que lo dices, oí saltos rápidos hacia la Plaza y unas orejas largas soltando harina.",
+      "default": "Nada supera un pan recién horneado… salvo resolver un caso."
+    },
+    "officer_dog": {
+      "c1_intro": "¡Buen paso, Detective! Olfateé todo dos veces, solo huele a canela.",
+      "c1_tip": "¿Algún testigo en la Plaza?",
+      "c1_tip_body": "Revisa el camino al oeste y pregunta a Pip el cartero.",
+      "c2_intro": "Hoot llamó al anochecer. ¡Falta el ídolo sin un rasguño!",
+      "c2_log": "¿Quién tenía llave extra?",
+      "c2_log_body": "Hallé una hoja del libro junto a la puerta. Alguien con guantes de terciopelo corría mucho.",
+      "default": "Mantén esa lupa brillante. ¡El pueblo cuenta contigo!"
+    },
+    "curator_owl": {
+      "c2_intro": "¡Uhu, qué atrevimiento! El ídolo estaba ahí antes del té.",
+      "c2_idol": "¿Desactivaron la alarma?",
+      "c2_idol_body": "¡Con la llave maestra oficial! Solo el alcalde y yo tenemos copia.",
+      "c2_glove": "¿Este guante rojo es una pista?",
+      "c2_glove_body": "¡Por mis plumas! Ese aroma es exclusivo del alcalde Trufa.",
+      "default": "El saber, como el mármol, detesta las pisadas con barro."
+    },
+    "barista_cat": {
+      "c1_intro": "¿Un espresso doble? Qué mañana tan movida con el robo.",
+      "c1_seen": "¿Pip estuvo aquí toda la mañana?",
+      "c1_seen_body": "¿Pip? ¡Llegó sudando harina a las 08:05 y pidió un latte de zanahoria!",
+      "c3_intro": "A medianoche no sirvo café, pero dejaron medio té caliente en la terraza.",
+      "c3_cup": "¿Quién pidió esa taza?",
+      "c3_cup_body": "Un mapache educado con sombrero chueco. Susurró que salvaría al pueblo.",
+      "default": "El café arregla mañanas. Tú arreglas misterios."
+    },
+    "postman_rabbit": {
+      "c1_intro": "¡Eh, Detective! ¡Soy inocente! ¿Para qué querría cruasanes?",
+      "c1_alibi": "¿Dónde estabas de 06:00 a 08:00?",
+      "c1_alibi_body": "¡Juro por mi zanahoria de la suerte que estuve quieto en el café!",
+      "c1_confront": "¿Entonces por qué tu reloj marcó 06:42 junto a las cabañas?",
+      "c1_confront_body": "¡Ay! ¡Vale, los tomé por hambre! ¡Pero en el parque vi caer una pluma plateada de un encapuchado!",
+      "default": "¡Prometo pagar el desayuno la próxima vez!"
+    },
+    "florist_fox": {
+      "c3_intro": "¡Cuidado con la lavanda! Pasó alguien con un farol humeante.",
+      "c3_ask": "¿Reconociste al visitante?",
+      "c3_body": "Me pidió aceite de lavanda para calmarse. Parecía más nervioso que villano.",
+      "default": "Cada pétalo guarda una historia si te detienes a oler."
+    },
+    "mayor_pig": {
+      "c2_intro": "¡Pamplinas! ¡Mi reputación impecable no tiene nada que ver!",
+      "c2_alibi": "¿Cuál es tu coartada oficial?",
+      "c2_alibi_body": "Anota esto: ¡No falta una moneda y jamás entré al museo!",
+      "c2_confront": "Esta página prueba un retiro esa misma noche.",
+      "c2_confront_body": "¡Cielos! Tomé el ídolo para cubrir el desfile… ¡pero el Libro real se lo llevó el tipo del farol!",
+      "default": "Ser alcalde es fácil hasta que alguien lee las notas al pie."
+    },
+    "night_raccoon": {
+      "c3_intro": "Je. Al fin me alcanzas, Pato Detective.",
+      "c3_why": "¿Por qué rondas el pueblo de noche?",
+      "c3_why_body": "¿Yo en la bóveda? ¡Nunca! Solo disfruto la brisa nocturna.",
+      "c3_ledger": "El Libro Dorado prueba que protegiste el pueblo.",
+      "c3_ledger_body": "Ganaste, detective. Rescaté el Libro antes de que lo destruyeran. Llévalo a comisaría: ¡la verdad merece salir a la luz!",
+      "default": "Hasta las sombras guardan secretos valiosos."
+    }
+  }
+}

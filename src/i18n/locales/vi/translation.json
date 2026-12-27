@@ -1,0 +1,262 @@
+{
+  "app": {
+    "title": "Thám Tử Vịt",
+    "subtitle": "Mùa 1 · Bí Ẩn Thị Trấn Thú",
+    "controlHint": "WASD Di chuyển · Kéo chuột xoay · Shift Chạy · Space Nhảy · E Tương tác · Tab Bảng suy luận · Esc Tạm dừng"
+  },
+  "menu": {
+    "newGame": "Trò chơi mới",
+    "continue": "Tiếp tục",
+    "caseSelect": "Chọn vụ án",
+    "language": "Ngôn ngữ",
+    "settings": "Cài đặt",
+    "resume": "Chơi tiếp",
+    "saveLoad": "Lưu / Tải",
+    "backToTitle": "Màn hình chính",
+    "close": "Đóng",
+    "playCase": "Điều tra",
+    "replayCase": "Chơi lại",
+    "nextCase": "Vụ tiếp theo",
+    "locked": "Hãy giải vụ trước để mở khóa"
+  },
+  "hud": {
+    "caseLabel": "Vụ án {{num}}",
+    "clues": "Manh mối",
+    "objective": "Tìm manh mối, hỏi nghi phạm rồi mở Bảng suy luận.",
+    "objectiveReady": "Đủ bằng chứng rồi — mở Bảng suy luận ngay!",
+    "interactTalk": "Nói chuyện với {{name}}",
+    "interactClue": "Kiểm tra {{name}}",
+    "journal": "Sổ tay",
+    "board": "Bảng",
+    "pause": "Tạm dừng",
+    "mute": "Tắt tiếng",
+    "unmute": "Bật tiếng",
+    "clueCollected": "Tìm thấy manh mối: {{name}}",
+    "saved": "Đã lưu vào ô {{slot}}",
+    "loaded": "Đã tải ô {{slot}}",
+    "noSave": "Chưa có dữ liệu lưu trong ô này."
+  },
+  "settings": {
+    "title": "Cài đặt",
+    "quality": "Chất lượng đồ họa",
+    "qualityLow": "Thấp",
+    "qualityMedium": "Trung bình",
+    "qualityHigh": "Cao",
+    "masterVolume": "Âm lượng tổng",
+    "musicVolume": "Nhạc nền",
+    "sfxVolume": "Hiệu ứng",
+    "sensitivity": "Độ nhạy camera",
+    "invertY": "Đảo ngược trục dọc",
+    "language": "Ngôn ngữ"
+  },
+  "save": {
+    "title": "Lưu & Tải",
+    "auto": "Tự động lưu",
+    "slot": "Ô {{num}}",
+    "saveBtn": "Lưu",
+    "loadBtn": "Tải",
+    "empty": "Trống"
+  },
+  "journal": {
+    "title": "Sổ Tay Thám Tử",
+    "tabEvidence": "Bằng chứng",
+    "tabSuspects": "Nghi phạm",
+    "tabOverview": "Hồ sơ vụ án",
+    "noCluesYet": "Chưa có manh mối nào. Hãy đi quanh thị trấn và nhấn E gần thùng bằng chứng phát sáng hoặc cư dân.",
+    "kindPhysical": "Vật chứng",
+    "kindDocument": "Tài liệu",
+    "kindTestimony": "Lời khai",
+    "alibi": "Chứng cứ ngoại phạm",
+    "motive": "Động cơ khả nghi",
+    "overarching": "Mạch truyện chính"
+  },
+  "board": {
+    "title": "Bảng Suy Luận",
+    "instructions": "Kéo thẻ để sắp xếp. Nhấn hai thẻ để nối hoặc gỡ dây đỏ. Tìm mâu thuẫn, xếp dòng thời gian, chọn thủ phạm và gửi kết luận!",
+    "selectModeHint": "Đang chọn: {{name}} — nhấn thẻ khác để nối hoặc gỡ",
+    "clearLinks": "Xóa dây nối",
+    "timelineTitle": "Dòng thời gian (Sớm → Muộn)",
+    "culpritTitle": "Nghi phạm chính",
+    "selectCulprit": "Chọn nghi phạm...",
+    "submit": "Gửi suy luận",
+    "contradictionFound": "Đã phát hiện mâu thuẫn!",
+    "needMoreClues": "Cần thu thập ít nhất 2 manh mối để nối dây.",
+    "moveLeft": "Lên trước",
+    "moveRight": "Ra sau",
+    "linkedCount": "{{count}} liên kết",
+    "validLink": "Liên kết rất sắc bén!",
+    "weakLink": "Ý tưởng hay — hãy thử đối chiếu thêm."
+  },
+  "ending": {
+    "solvedTitle": "Phá Án Thành Công!",
+    "partialTitle": "Đã Lưu Hồ Sơ — Cần Xem Lại",
+    "accuracy": "Độ chính xác",
+    "cluesFound": "Manh mối",
+    "linksMatched": "Liên kết đúng",
+    "timeElapsed": "Thời gian",
+    "contradiction": "Mâu thuẫn",
+    "yes": "Đã tìm thấy",
+    "no": "Bỏ sót",
+    "culprit": "Thủ phạm",
+    "correct": "Đúng",
+    "incorrect": "Sai",
+    "timeline": "Dòng thời gian"
+  },
+  "locations": {
+    "square": { "name": "Quảng Trường Thị Trấn", "desc": "Đài phun nước Vịt Vàng giữa trung tâm." },
+    "bakery": { "name": "Tiệm Bánh Vỏ Vàng", "desc": "Mùi croissant bơ thơm và chiếc khay trống trơn." },
+    "police": { "name": "Đồn Cảnh Sát", "desc": "Huy hiệu đồng, cà phê nguội và hồ sơ thị trấn." },
+    "office": { "name": "Văn Phòng Thám Tử Vịt", "desc": "Nơi phảng phất mùi lông ướt và công lý." },
+    "cafe": { "name": "Quán Cà Phê Râu Mèo", "desc": "Ô dù sân hiên và trung tâm tin đồn." },
+    "museum": { "name": "Bảo Tàng Thị Trấn Thú", "desc": "Mái vòm đá cẩm thạch bảo vệ cổ vật quý giá." },
+    "residential": { "name": "Khu Nhà Thảo Nguyên", "desc": "Xóm nhà yên tĩnh nơi bước chân vội để lại dấu bùn." },
+    "park": { "name": "Công Viên Suối Liễu", "desc": "Ghế đá dưới tán sồi và lối đèn lồng ban đêm." }
+  },
+  "npcs": {
+    "baker_bear": { "name": "Gấu Barnaby", "title": "Thợ làm bánh" },
+    "officer_dog": { "name": "Cảnh sát Biscuit", "title": "Cảnh sát thị trấn" },
+    "curator_owl": { "name": "Giáo sư Hoot", "title": "Giám đốc bảo tàng" },
+    "barista_cat": { "name": "Mèo Cleo", "title": "Nhân viên pha chế" },
+    "postman_rabbit": { "name": "Thỏ Pip", "title": "Nhân viên bưu điện" },
+    "florist_fox": { "name": "Cáo Ruby", "title": "Chủ tiệm hoa" },
+    "mayor_pig": { "name": "Thị trưởng Truffle", "title": "Thị trưởng" },
+    "night_raccoon": { "name": "Vesper", "title": "Vị Khách Nửa Đêm" }
+  },
+  "cases": {
+    "case_001": {
+      "title": "Bữa Sáng Biến Mất",
+      "subtitle": "Vụ mất bánh ở Tiệm Vỏ Vàng",
+      "intro": "Rạng sáng, toàn bộ bánh croissant nấm truffle biến mất khỏi khay. Vụn bánh dẫn thẳng ra Quảng Trường. Bắt đầu điều tra thôi!",
+      "endingTrue": "Bắt quả tang! Thỏ Pip lỡ ăn mất khay bánh nóng sau ca trực đêm — nhưng cậu ấy còn thấy bóng người mặc áo choàng đánh rơi chiếc lông bạc trong công viên!",
+      "endingPartial": "Bạn đã đoán gần đúng nhưng bỏ lỡ một mâu thuẫn lớn. Lần tới hãy so sánh đồng hồ bỏ túi của Pip với lời khai nhé!",
+      "contradictionNote": "Pip khai ngồi yên ở quán cà phê từ 06:00 đến 08:00, nhưng chiếc đồng hồ rơi bên dấu chân bột lại dừng lúc 06:42!",
+      "overarching": "Chiếc lông bạc ở công viên không thuộc về loài chim nào trong thị trấn — có kẻ đang theo dõi nơi này."
+    },
+    "case_002": {
+      "title": "Bí Ẩn Bảo Tàng",
+      "subtitle": "Tượng Vịt Vàng mất tích",
+      "intro": "Hoàng hôn buông xuống, chuông báo động vang lên. Tượng Vịt Vàng biến mất không dấu vết cạy khóa. Kẻ gian phải có chìa khóa và bí mật.",
+      "endingTrue": "Phá án hoàn hảo! Thị trưởng Truffle dùng chìa phụ mượn tượng để che lấp khoản thâm hụt. Bản thiết kế cũ còn hé lộ căn hầm bí mật dưới công viên!",
+      "endingPartial": "Hồ sơ đã ghi nhận nhưng mâu thuẫn sổ sách chưa được nối rõ. Hãy lần theo dấu vết tài chính.",
+      "contradictionNote": "Thị trưởng thề ngân khố không thiếu xu nào, nhưng trang sổ bị xé lại ghi khoản rút tiền bất thường đúng đêm đó!",
+      "overarching": "Huy hiệu trên bản thiết kế hầm trùng khớp hoàn toàn với chiếc lông bạc ở Vụ 001."
+    },
+    "case_003": {
+      "title": "Vị Khách Nửa Đêm",
+      "subtitle": "Bóng tối Công viên Suối Liễu",
+      "intro": "Sương đêm phủ kín thị trấn. Bóng người đeo mặt nạ cầm đèn lồng đi qua Tiệm bánh, Quán cà phê và Bảo tàng. Hãy khép lại bí mật Mùa 1!",
+      "endingTrue": "Sự thật sáng tỏ! Vesper không hề trộm đồ — anh ta cứu cuốn Sổ Cái Vàng trước khi nó bị tiêu hủy vào rạng sáng!",
+      "endingPartial": "Bạn đã gặp được Vị Khách Nửa Đêm, nhưng mối liên hệ giữa chìa khóa hầm và lời khai vẫn còn mờ. Hãy xếp lại nhé!",
+      "contradictionNote": "Vesper nói chỉ đi dạo công viên, nhưng chìa khóa hầm lại dính đúng muội dầu hoa oải hương từ đèn của anh ta!",
+      "overarching": "Hết Mùa 1! Sổ Cái Vàng đã về tay cảnh sát, thị trấn lại yên bình — cho đến vụ án tiếp theo."
+    }
+  },
+  "clues": {
+    "c1_crumb_tin": { "name": "Hộp bánh trống", "desc": "Vẫn còn ấm! Dấu tay đầy bột quanh khóa, mở đúng 06:30." },
+    "c1_paw_prints": { "name": "Dấu chân dính bột", "desc": "Những bước nhảy dài phủ bột mì hướng về phía tây." },
+    "c1_rabbit_watch": { "name": "Đồng hồ bỏ túi nứt", "desc": "Dừng lúc 06:42 gần khu nhà. Khắc chữ 'P.C.'." },
+    "c1_cafe_receipt": { "name": "Hóa đơn cà phê", "desc": "In lúc 08:05 — một ly carrot latte trả bằng cúc áo." },
+    "c1_rabbit_testimony": { "name": "Lời khai của Pip", "desc": "'Tôi ngồi yên ở quán cà phê từ 06:00 đến 08:00 không nhúc nhích!'" },
+    "c1_odd_feather": { "name": "Chiếc lông huy hiệu bạc", "desc": "Nằm cạnh ghế công viên, có đóng dấu đèn lồng trăng khuyết." },
+    "c2_empty_plaque": { "name": "Bảng đồng xước nhẹ", "desc": "Tượng Vịt Vàng được nhấc rất khéo — không hề bị cạy." },
+    "c2_velvet_glove": { "name": "Găng tay nhung đỏ", "desc": "Cỡ XXL, thơm mùi sáp truffle và mực bút máy." },
+    "c2_ledger_page": { "name": "Trang sổ kho bị xé", "desc": "Ghi khoản rút tiền trái phép đúng đêm xảy ra vụ trộm." },
+    "c2_secret_blueprint": { "name": "Bản vẽ hầm bí mật", "desc": "Đường hầm nối liền Bảo tàng với Công viên Suối Liễu." },
+    "c2_mayor_testimony": { "name": "Tuyên bố của Thị trưởng", "desc": "'Ngân khố hoàn toàn sạch sẽ — tôi không vào Bảo tàng buổi tối!'" },
+    "c2_dropped_key": { "name": "Chìa đồng dự phòng", "desc": "Chìa cửa phụ bảo tàng rơi gần bụi liễu công viên." },
+    "c3_lantern": { "name": "Đèn lồng ám muội", "desc": "Đèn đồng dưới gốc sồi phảng phất dầu hoa oải hương." },
+    "c3_coded_note": { "name": "Mảnh giấy mật mã", "desc": "Trước tiệm bánh: 'Trước chuyến tàu sáng — giao Sổ Cái cho công lý.'" },
+    "c3_vault_key": { "name": "Chìa hầm dính muội", "desc": "Bám muội dầu hoa oải hương tươi từ công viên." },
+    "c3_midnight_cup": { "name": "Tách trà nguội nửa đêm", "desc": "Trà gia vị để lại trên sân hiên lúc 23:50." },
+    "c3_raccoon_confession": { "name": "Lời khai của Vesper", "desc": "'Tôi chưa hề chạm vào hầm bảo tàng — chỉ thích dạo đêm thôi!'" },
+    "c3_golden_ledger": { "name": "Sổ Cái Vàng", "desc": "Toàn bộ sổ sách chứng minh ai đứng sau vụ che đậy." }
+  },
+  "links": {
+    "c1_trail": "Vụn bánh dẫn thẳng tới dấu chân nhảy",
+    "c1_time": "Dấu chân trùng chiếc đồng hồ lúc 06:42",
+    "c1_contra": "MÂU THUẪN: Đồng hồ phá vỡ lời khai của Pip!",
+    "c2_inside": "Không có dấu cạy — găng nhung đã nhấc tượng",
+    "c2_debt": "Mực trên găng khớp với trang sổ bị xé",
+    "c2_contra": "MÂU THUẪN: Sổ sách bác bỏ lời Thị trưởng!",
+    "c3_signal": "Mùi dầu đèn khớp với mảnh giấy tiệm bánh",
+    "c3_plan": "Mật mã chỉ thẳng tới chìa khóa hầm dính muội",
+    "c3_contra": "MÂU THUẪN: Muội đèn chứng minh Vesper mở hầm!"
+  },
+  "suspects": {
+    "baker_bear": { "role": "Thợ làm bánh", "alibi1": "Nhào bột lúa mạch ở bếp sau từ 05:30.", "motive1": "Khó có thể tự trộm bánh mình cưng nhất." },
+    "postman_rabbit": { "role": "Nhân viên bưu điện", "alibi1": "Khai nghỉ ở quán cà phê 06:00–08:00.", "motive1": "Quá đói sau ca phân loại thư thâu đêm." },
+    "barista_cat": { "role": "Pha chế trưởng", "alibi1": "Đánh bóng thìa từ lúc bình minh.", "motive1": "Muốn hút khách sáng từ tiệm bánh.", "alibi3": "Dọn bàn cuối rồi đóng quán lúc nửa đêm.", "motive3": "Thấy có người uống trà sau giờ đóng cửa." },
+    "curator_owl": { "role": "Giám đốc bảo tàng", "alibi2": "Phân loại tranh bướm đêm ở cánh bắc.", "motive2": "Phí bảo hiểm cổ vật khá đắt đỏ." },
+    "mayor_pig": { "role": "Thị trưởng", "alibi2": "Khai ở nhà lau kính một mắt cả tối.", "motive2": "Có tin đồn ngân khố bị hụt tiền." },
+    "officer_dog": { "role": "Cảnh sát", "alibi2": "Tuần tra hàng rào đông với đèn pin kêu chít.", "motive2": "Là người giữ chìa phụ." },
+    "night_raccoon": { "role": "Vị Khách Nửa Đêm", "alibi3": "Nói chỉ hóng gió công viên.", "motive3": "Túi có dấu trăng khuyết bí ẩn." },
+    "florist_fox": { "role": "Chủ tiệm hoa", "alibi3": "Tưới hoa oải hương cạnh giàn gỗ.", "motive3": "Mùi dầu đèn giống hệt tiệm của cô." }
+  },
+  "dialogue": {
+    "common": { "bye": "Hẹn gặp lại.", "thanks": "Manh mối quý giá, cảm ơn!" },
+    "baker_bear": {
+      "c1_intro": "Ôi Thám tử Vịt! Nguy rồi! Khay bánh croissant quý giá của tôi bay mất tiêu!",
+      "c1_q1": "Lần cuối bác thấy khay bánh là lúc nào?",
+      "c1_q2": "Về chiếc hộp dính bột này — có ai chạy ngang qua không?",
+      "c1_morning": "Đúng 06:15! Tôi chỉ quay ra lật biển Mở cửa rồi vèo — chỉ còn mùi bơ!",
+      "c1_suspects": "Nghĩ lại thì tôi nghe tiếng nhảy bịch bịch hướng ra quảng trường, đôi tai dài làm rơi đầy bột!",
+      "default": "Chẳng gì bằng ổ bánh nóng — trừ việc phá xong một vụ án."
+    },
+    "officer_dog": {
+      "c1_intro": "Thám tử! Dáng đi oai quá! Tôi đánh hơi hai vòng mà toàn ngửi thấy quế thơm.",
+      "c1_tip": "Có nhân chứng nào quanh Quảng trường không?",
+      "c1_tip_body": "Hãy lần theo lối đá về phía tây — và nhớ hỏi thăm cậu thỏ Pip nhé!",
+      "c2_intro": "Giáo sư Hoot gọi lúc chập tối. Tượng Vịt Vàng mất mà ổ khóa vẫn nguyên vẹn!",
+      "c2_log": "Ai giữ chìa khóa phụ?",
+      "c2_log_body": "Tôi nhặt được trang sổ bị xé trước cửa đồn. Kẻ đeo găng nhung vội lắm đấy.",
+      "default": "Giữ kính lúp thật sáng nhé, thị trấn trông cậy vào anh!"
+    },
+    "curator_owl": {
+      "c2_intro": "Úi chà thật quá đáng! Trước giờ trà bức tượng vẫn còn đó!",
+      "c2_idol": "Chuông báo động bị tắt sao?",
+      "c2_idol_body": "Tắt bằng chìa chủ chính thức! Chỉ tôi và Thị trưởng có bản sao.",
+      "c2_glove": "Chiếc găng nhung đỏ này có phải manh mối?",
+      "c2_glove_body": "Lông tôi dựng đứng cả lên! Mùi sáp đó đích thị của Thị trưởng Truffle!",
+      "default": "Tri thức như đá cẩm thạch, rất ghét dấu chân bùn."
+    },
+    "barista_cat": {
+      "c1_intro": "Làm ly rang đậm nhé? Sáng nay rộn ràng vì vụ mất bánh bên hàng xóm.",
+      "c1_seen": "Pip có thật sự ngồi đây suốt sáng?",
+      "c1_seen_body": "Pip á? 08:05 cậu ta mới thở hổn hển lao vào, dính đầy bột và gọi latte cà rốt!",
+      "c3_intro": "Nửa đêm đâu phải giờ mở quán, vậy mà có người bỏ lại nửa tách trà nóng.",
+      "c3_cup": "Ai đã gọi tách trà đó?",
+      "c3_cup_body": "Một chú gấu mèo rất lịch sự đội mũ phớt lệch. Anh ta bảo sẽ cứu thị trấn trước bình minh.",
+      "default": "Cà phê lo buổi sáng. Còn bí ẩn để anh lo."
+    },
+    "postman_rabbit": {
+      "c1_intro": "Ối thám tử! Em vô tội mà! Thỏ nhanh thế sao lại lấy bánh chứ?",
+      "c1_alibi": "Từ 06:00 đến 08:00 cậu ở đâu?",
+      "c1_alibi_body": "Thề trên củ cà rốt may mắn — em ngồi yên ở quán cà phê từ 06:00 tới 08:00!",
+      "c1_confront": "Thế sao đồng hồ của cậu dừng lúc 06:42 bên xóm nhà?",
+      "c1_confront_body": "Hu hu, thôi em nhận! Đói quá em tiện tay lấy khay bánh… nhưng lúc chạy qua công viên em thấy một người áo choàng đánh rơi chiếc lông bạc!",
+      "default": "Thư chuyển phát luôn đúng giờ — lần sau em sẽ trả tiền bánh!"
+    },
+    "florist_fox": {
+      "c3_intro": "Coi chừng luống oải hương nhé! Vừa có người cầm đèn đồng bốc khói đi qua.",
+      "c3_ask": "Cô có nhận ra Vị Khách Nửa Đêm không?",
+      "c3_body": "Anh ấy mượn dầu oải hương cho đỡ căng thẳng. Trông hiền hơn là kẻ xấu.",
+      "default": "Mỗi cánh hoa đều kể một câu chuyện nếu bạn chịu dừng lại."
+    },
+    "mayor_pig": {
+      "c2_intro": "Hừ! Tin đồn nhảm! Kính một mắt và danh tiếng của tôi vô can!",
+      "c2_alibi": "Lời khai chính thức của ông tối nay?",
+      "c2_alibi_body": "Ghi lại đi: Ngân khố không thiếu xu nào — và tôi không vào Bảo tàng lúc hoàng hôn!",
+      "c2_confront": "Trang sổ này ghi rõ khoản thiếu hụt đúng đêm đó!",
+      "c2_confront_body": "Ôi trời! Được rồi, tôi tạm mượn tượng để bù quỹ diễu hành. Nhưng cuốn sổ thật không phải tôi lấy — người cầm đèn đi trước tôi mất rồi!",
+      "default": "Làm thị trưởng dễ lắm cho đến khi ai đó đọc phần chú thích."
+    },
+    "night_raccoon": {
+      "c3_intro": "Heh, cuối cùng cũng đuổi kịp rồi à, Thám tử Vịt. Mỏ sắc phết đấy.",
+      "c3_why": "Sao anh lén lút ra ngoài lúc nửa đêm?",
+      "c3_why_body": "Tôi phá hầm á? Đừng đùa! Tôi không đụng vào hầm bảo tàng — chỉ thích dạo đêm thôi.",
+      "c3_ledger": "Sổ Cái Vàng chứng minh anh muốn bảo vệ thị trấn.",
+      "c3_ledger_body": "Được rồi, anh thắng. Tôi lấy Sổ Cái trước khi nó bị tiêu hủy vào rạng sáng. Đưa cho Cảnh sát Biscuit nhé — thị trấn xứng đáng biết sự thật!",
+      "default": "Ngay cả bóng tối cũng giữ những bí mật đáng bảo vệ."
+    }
+  }
+}

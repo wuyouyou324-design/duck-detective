@@ -1,0 +1,262 @@
+{
+  "app": {
+    "title": "Enten-Detektiv",
+    "subtitle": "Staffel 1 · Geheimnisse aus Tierstadt",
+    "controlHint": "WASD Bewegen · Maus ziehen Kamera · Shift Rennen · Space Springen · E Interagieren · Tab Tafel · Esc Pause"
+  },
+  "menu": {
+    "newGame": "Neues Spiel",
+    "continue": "Fortsetzen",
+    "caseSelect": "Fälle",
+    "language": "Sprache",
+    "settings": "Einstellungen",
+    "resume": "Weiterspielen",
+    "saveLoad": "Speichern / Laden",
+    "backToTitle": "Hauptmenü",
+    "close": "Schließen",
+    "playCase": "Ermitteln",
+    "replayCase": "Erneut spielen",
+    "nextCase": "Nächster Fall",
+    "locked": "Löse zuerst den vorherigen Fall"
+  },
+  "hud": {
+    "caseLabel": "Fall {{num}}",
+    "clues": "Hinweise",
+    "objective": "Sammle Hinweise, befrage Verdächtige und öffne die Ermittlungstafel.",
+    "objectiveReady": "Genug Beweise! Öffne jetzt die Ermittlungstafel.",
+    "interactTalk": "Mit {{name}} sprechen",
+    "interactClue": "{{name}} untersuchen",
+    "journal": "Notizbuch",
+    "board": "Tafel",
+    "pause": "Pause",
+    "mute": "Stumm",
+    "unmute": "Ton an",
+    "clueCollected": "Hinweis gefunden: {{name}}",
+    "saved": "In Platz {{slot}} gespeichert",
+    "loaded": "Platz {{slot}} geladen",
+    "noSave": "Kein Spielstand in diesem Platz."
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "quality": "Grafikqualität",
+    "qualityLow": "Niedrig",
+    "qualityMedium": "Mittel",
+    "qualityHigh": "Hoch",
+    "masterVolume": "Gesamtlautstärke",
+    "musicVolume": "Musik",
+    "sfxVolume": "Effekte",
+    "sensitivity": "Kamerasensitivität",
+    "invertY": "Vertikal umkehren",
+    "language": "Sprache"
+  },
+  "save": {
+    "title": "Speichern & Laden",
+    "auto": "Auto-Speicher",
+    "slot": "Platz {{num}}",
+    "saveBtn": "Speichern",
+    "loadBtn": "Laden",
+    "empty": "Leer"
+  },
+  "journal": {
+    "title": "Detektiv-Notizbuch",
+    "tabEvidence": "Beweise",
+    "tabSuspects": "Verdächtige",
+    "tabOverview": "Fallakte",
+    "noCluesYet": "Noch keine Hinweise. Erkunde Tierstadt und drücke E an leuchtenden Kisten oder bei Bewohnern.",
+    "kindPhysical": "Fundstück",
+    "kindDocument": "Dokument",
+    "kindTestimony": "Aussage",
+    "alibi": "Alibi",
+    "motive": "Mögliches Motiv",
+    "overarching": "Staffel-Spur"
+  },
+  "board": {
+    "title": "Ermittlungstafel",
+    "instructions": "Ziehe Karten frei umher. Klicke zwei Karten an, um einen roten Faden zu spannen. Finde den Widerspruch, ordne die Zeitlinie und wähle den Täter!",
+    "selectModeHint": "Gewählt: {{name}} — wähle eine zweite Karte zum Verbinden",
+    "clearLinks": "Fäden lösen",
+    "timelineTitle": "Zeitlinie (Früh → Spät)",
+    "culpritTitle": "Hauptverdächtiger",
+    "selectCulprit": "Verdächtigen wählen...",
+    "submit": "Urteil abgeben",
+    "contradictionFound": "Widerspruch aufgedeckt!",
+    "needMoreClues": "Sammle mindestens 2 Hinweise zum Verbinden.",
+    "moveLeft": "Früher",
+    "moveRight": "Später",
+    "linkedCount": "{{count}} Verbindungen",
+    "validLink": "Starke Spur!",
+    "weakLink": "Interessant — prüfe weiter."
+  },
+  "ending": {
+    "solvedTitle": "Fall Gelöst!",
+    "partialTitle": "Abgelegt — Noch Lücken",
+    "accuracy": "Genauigkeit",
+    "cluesFound": "Hinweise",
+    "linksMatched": "Schlüssel-Links",
+    "timeElapsed": "Zeit",
+    "contradiction": "Widerspruch",
+    "yes": "Gefunden",
+    "no": "Verpasst",
+    "culprit": "Täter",
+    "correct": "Richtig",
+    "incorrect": "Falsch",
+    "timeline": "Zeitlinie"
+  },
+  "locations": {
+    "square": { "name": "Marktplatz", "desc": "Der Goldene-Enten-Brunnen im Herzen der Stadt." },
+    "bakery": { "name": "Bäckerei Goldkruste", "desc": "Butterduft und ein verdächtig leeres Blech." },
+    "police": { "name": "Polizeiwache", "desc": "Messingmarken, kalter Kaffee und Akten." },
+    "office": { "name": "Detektei Ente", "desc": "Ein kleines Büro mit Duft nach nassen Federn." },
+    "cafe": { "name": "Café Schnurr & Bohne", "desc": "Sonnenschirme und Zentrum des Stadtklatschs." },
+    "museum": { "name": "Museum von Tierstadt", "desc": "Marmorhalle mit Kuppel voller Schätze." },
+    "residential": { "name": "Wiesenhäuser", "desc": "Ruhige Hütten mit schlammigen Spuren." },
+    "park": { "name": "Weidenbachpark", "desc": "Eichenbänke und Laternenpfade bei Nacht." }
+  },
+  "npcs": {
+    "baker_bear": { "name": "Barnaby Bär", "title": "Bäckermeister" },
+    "officer_dog": { "name": "Wachtmeister Biscuit", "title": "Polizist" },
+    "curator_owl": { "name": "Professor Hoot", "title": "Kurator" },
+    "barista_cat": { "name": "Cleo Schnurr", "title": "Barista" },
+    "postman_rabbit": { "name": "Pip Klee", "title": "Postbote" },
+    "florist_fox": { "name": "Ruby Dorn", "title": "Floristin" },
+    "mayor_pig": { "name": "Bürgermeister Trüffel", "title": "Bürgermeister" },
+    "night_raccoon": { "name": "Vesper", "title": "Mitternachtsgast" }
+  },
+  "cases": {
+    "case_001": {
+      "title": "Das verschwundene Frühstück",
+      "subtitle": "Raub in der Bäckerei Goldkruste",
+      "intro": "Im Morgengrauen verschwanden alle Trüffel-Croissants. Krümel führen zum Marktplatz. Los geht's!",
+      "endingTrue": "Auf frischer Pfote ertappt! Pip schnappte sich die Croissants vor Hunger — und sah im Park eine silberne Feder fallen!",
+      "endingPartial": "Gute Richtung, doch ein Widerspruch blieb unentdeckt. Vergleiche Pips Uhr mit seinem Alibi!",
+      "contradictionNote": "Pip behauptete, 06:00–08:00 im Café gewesen zu sein — seine Uhr stoppte aber um 06:42!",
+      "overarching": "Die silberne Feder stammt von keinem Vogel der Stadt."
+    },
+    "case_002": {
+      "title": "Das Museumsrätsel",
+      "subtitle": "Das verschwundene Enten-Idol",
+      "intro": "Bei Dämmerung heult der Alarm. Das goldene Idol fehlt ohne Einbruchsspuren. Jemand hatte einen Schlüssel.",
+      "endingTrue": "Gelöst! Bürgermeister Trüffel lieh das Idol aus, um ein Kassenloch zu stopfen. Der Bauplan zeigt einen geheimen Tresor!",
+      "endingPartial": "Fall vermerkt, doch der Buchungs-Widerspruch blieb offen. Folge dem Geld!",
+      "contradictionNote": "Der Bürgermeister schwor, die Kasse sei voll — die ausgerissene Seite beweist das Gegenteil!",
+      "overarching": "Das Symbol auf dem Bauplan gleicht der Feder aus Fall 001."
+    },
+    "case_003": {
+      "title": "Der Mitternachtsgast",
+      "subtitle": "Schatten im Weidenbachpark",
+      "intro": "Nebel zieht durch Tierstadt. Eine maskierte Gestalt trägt eine Laterne durch die Nacht. Enthülle das Finale!",
+      "endingTrue": "Meisterhaft! Vesper war kein Dieb — er rettete das Goldene Hauptbuch vor der Vernichtung!",
+      "endingPartial": "Du hast den Gast gestellt, aber die Verbindung zwischen Schlüssel und Aussage wackelt noch.",
+      "contradictionNote": "Vesper sprach nur vom Spaziergang — doch der Tresorschlüssel trägt Lavendelruß seiner Laterne!",
+      "overarching": "Staffel 1 abgeschlossen! Tierstadt schläft wieder ruhig."
+    }
+  },
+  "clues": {
+    "c1_crumb_tin": { "name": "Leere Croissant-Dose", "desc": "Noch warm! Mehlspuren am Verschluss, 06:30." },
+    "c1_paw_prints": { "name": "Mehlpuren", "desc": "Lange Hoppelspuren Richtung Westen." },
+    "c1_rabbit_watch": { "name": "Kaputte Taschenuhr", "desc": "Gestoppt um 06:42. Gravur: 'P.C.'." },
+    "c1_cafe_receipt": { "name": "Café-Quittung", "desc": "08:05 — Karotten-Latte mit Knöpfen bezahlt." },
+    "c1_rabbit_testimony": { "name": "Pips Alibi", "desc": "'Ich saß von 06:00 bis 08:00 still im Café!'" },
+    "c1_odd_feather": { "name": "Silberne Feder", "desc": "Mit kleinem Halbmond-Laternen-Stempel." },
+    "c2_empty_plaque": { "name": "Zerkratzte Plakette", "desc": "Behutsam angehoben — keine Hebelspuren." },
+    "c2_velvet_glove": { "name": "Samthandschuh", "desc": "Größe XXL, duftet nach Trüffelpomade und Tinte." },
+    "c2_ledger_page": { "name": "Buchseite", "desc": "Unbefugte Abhebung genau in der Tatnacht." },
+    "c2_secret_blueprint": { "name": "Tresor-Bauplan", "desc": "Geheimgang zwischen Museum und Park." },
+    "c2_mayor_testimony": { "name": "Erklärung des Bürgermeisters", "desc": "'Kein Pfennig fehlt — ich meide das Museum abends!'" },
+    "c2_dropped_key": { "name": "Messing-Zweitschlüssel", "desc": "Neben der Weide im Park gefunden." },
+    "c3_lantern": { "name": "Rußige Laterne", "desc": "Unter der Eiche mit Lavendelöl-Duft." },
+    "c3_coded_note": { "name": "Verschlüsselter Zettel", "desc": "'Vor dem Frühzug — Buch der Gerechtigkeit übergeben.'" },
+    "c3_vault_key": { "name": "Geschwärzter Schlüssel", "desc": "Frischer Lavendelruß aus dem Park." },
+    "c3_midnight_cup": { "name": "Kalte Teetasse", "desc": "Um 23:50 auf der Terrasse zurückgelassen." },
+    "c3_raccoon_confession": { "name": "Vespers Aussage", "desc": "'Ich habe den Tresor nie berührt!'" },
+    "c3_golden_ledger": { "name": "Goldenes Hauptbuch", "desc": "Vollständiger Beweis der Vertuschung." }
+  },
+  "links": {
+    "c1_trail": "Krümel führen zu den Hoppelspuren",
+    "c1_time": "Spuren passen zur Uhr um 06:42",
+    "c1_contra": "WIDERSPRUCH: Uhr widerlegt Pips Alibi!",
+    "c2_inside": "Keine Gewalt — Samthandschuh hob das Idol",
+    "c2_debt": "Tinte passt zur Buchseite",
+    "c2_contra": "WIDERSPRUCH: Buch widerlegt Bürgermeister!",
+    "c3_signal": "Ölduft passt zum Zettel",
+    "c3_plan": "Hinweis führt zum Tresorschlüssel",
+    "c3_contra": "WIDERSPRUCH: Ruß beweist Tresoröffnung!"
+  },
+  "suspects": {
+    "baker_bear": { "role": "Bäcker", "alibi1": "Seit 05:30 beim Kneten.", "motive1": "Liebt seine Croissants zu sehr." },
+    "postman_rabbit": { "role": "Postbote", "alibi1": "Will 06:00–08:00 im Café gewesen sein.", "motive1": "Ausgehungert nach Nachtschicht." },
+    "barista_cat": { "role": "Barista", "alibi1": "Polierte Löffel seit Sonnenaufgang.", "motive1": "Will die Morgenkundschaft.", "alibi3": "Schloss um Mitternacht.", "motive3": "Sah späten Teegast." },
+    "curator_owl": { "role": "Kurator", "alibi2": "Katalogisierte Nachtfalter.", "motive2": "Hohe Versicherung." },
+    "mayor_pig": { "role": "Bürgermeister", "alibi2": "Polierte daheim sein Monokel.", "motive2": "Gerüchte über leere Kasse." },
+    "officer_dog": { "role": "Polizist", "alibi2": "Streife am Ostzaun.", "motive2": "Verwaltet Ersatzschlüssel." },
+    "night_raccoon": { "role": "Gast", "alibi3": "Nur frische Luft.", "motive3": "Trägt das Laternen-Siegel." },
+    "florist_fox": { "role": "Floristin", "alibi3": "Goss Nachtlavendel.", "motive3": "Ölduft wie ihr Laden." }
+  },
+  "dialogue": {
+    "common": { "bye": "Bis bald.", "thanks": "Starker Hinweis, danke!" },
+    "baker_bear": {
+      "c1_intro": "Detektiv! Alle Trüffel-Croissants sind weg!",
+      "c1_q1": "Wann sahst du sie zuletzt?",
+      "c1_q2": "Rannnte jemand vorbei?",
+      "c1_morning": "Punkt 06:15! Schild umgedreht und weg waren sie!",
+      "c1_suspects": "Schnelles Hoppeln Richtung Platz und lange Ohren!",
+      "default": "Nichts schlägt frisches Brot — außer gelösten Fällen."
+    },
+    "officer_dog": {
+      "c1_intro": "Zweimal geschnuppert — nur Zimtduft!",
+      "c1_tip": "Gibt es Zeugen?",
+      "c1_tip_body": "Schau nach Westen und frag Pip den Postboten!",
+      "c2_intro": "Das Idol fehlt ohne Kratzer am Schloss!",
+      "c2_log": "Wer hatte den Schlüssel?",
+      "c2_log_body": "Eine zerrissene Seite lag vor der Wache.",
+      "default": "Halte die Lupe blank, Detektiv!"
+    },
+    "curator_owl": {
+      "c2_intro": "Uhu, unerhört! Nur noch die Plakette!",
+      "c2_idol": "Alarm aus?",
+      "c2_idol_body": "Mit dem Hauptschlüssel! Nur ich und der Bürgermeister haben ihn.",
+      "c2_glove": "Ist der Samthandschuh eine Spur?",
+      "c2_glove_body": "Dieser Duft gehört einzig dem Bürgermeister!",
+      "default": "Wissen mag keinen Matsch."
+    },
+    "barista_cat": {
+      "c1_intro": "Espresso? Was für ein Morgen!",
+      "c1_seen": "War Pip die ganze Zeit hier?",
+      "c1_seen_body": "Er platzte erst um 08:05 voller Mehl herein!",
+      "c3_intro": "Jemand ließ um Mitternacht Tee stehen.",
+      "c3_cup": "Wer war das?",
+      "c3_cup_body": "Ein höflicher Waschbär mit schiefem Hut.",
+      "default": "Kaffee rettet Morgen, du rettest Fälle."
+    },
+    "postman_rabbit": {
+      "c1_intro": "Ich bin unschuldig!",
+      "c1_alibi": "Wo warst du 06:00–08:00?",
+      "c1_alibi_body": "Ganz brav still im Café!",
+      "c1_confront": "Warum stoppte deine Uhr um 06:42?",
+      "c1_confront_body": "Okay, ich hatte Hunger! Aber im Park fiel eine silberne Feder!",
+      "default": "Nächstes Mal zahle ich!"
+    },
+    "florist_fox": {
+      "c3_intro": "Vorsicht, Lavendel! Ein Laternenträger war hier.",
+      "c3_ask": "Erkannt?",
+      "c3_body": "Er lieh Öl zur Beruhigung — eher nervös als böse.",
+      "default": "Jedes Blatt erzählt Geschichten."
+    },
+    "mayor_pig": {
+      "c2_intro": "Unverschämtheit! Mein Monokel ist rein!",
+      "c2_alibi": "Dein Alibi?",
+      "c2_alibi_body": "Die Kasse ist voll — ich war nie im Museum!",
+      "c2_confront": "Diese Seite beweist eine Abhebung!",
+      "c2_confront_body": "Ich wollte die Parade retten — aber jemand nahm das echte Buch!",
+      "default": "Bürgermeister sein ist leicht ohne Fußnoten."
+    },
+    "night_raccoon": {
+      "c3_intro": "Na endlich, Enten-Detektiv.",
+      "c3_why": "Warum nachts unterwegs?",
+      "c3_why_body": "Tresor? Nie! Nur frische Nachtluft!",
+      "c3_ledger": "Du hast das Buch gerettet.",
+      "c3_ledger_body": "Stimmt. Bring es zu Biscuit — die Stadt verdient die Wahrheit!",
+      "default": "Auch Schatten hüten Geheimnisse."
+    }
+  }
+}
