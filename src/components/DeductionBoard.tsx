@@ -115,7 +115,8 @@ export function DeductionBoard() {
     // Quadratic bezier midpoint at t = 0.5
     const mx = 0.25 * a.x + 0.5 * cx + 0.25 * b.x;
     const my = 0.25 * a.y + 0.5 * cy + 0.25 * b.y;
-    const clampedMx = Math.max(96, Math.min(boardSize.w - 96, mx));
+    const badgePadX = boardSize.w < 640 ? 78 : 96;
+    const clampedMx = Math.max(badgePadX, Math.min(boardSize.w - badgePadX, mx));
     const clampedMy = Math.max(22, Math.min(boardSize.h - 22, my));
     const contra = isContradictionLink(caseDef, link.a, link.b);
     const req = isRequiredLink(caseDef, link.a, link.b);
@@ -136,31 +137,31 @@ export function DeductionBoard() {
   }
 
   return (
-    <div className="fixed inset-0 z-40 flex items-center justify-center bg-black/65 p-3 sm:p-5">
+    <div className="fixed inset-0 z-40 flex items-center justify-center bg-black/65 p-2 sm:p-5">
       <div
         role="dialog"
         aria-label={t('board.title')}
-        className="paper-panel animate-panel flex h-[92vh] w-full max-w-6xl flex-col overflow-hidden rounded-xl"
+        className="paper-panel animate-panel flex h-[92dvh] max-h-[92dvh] w-full max-w-6xl flex-col overflow-hidden rounded-xl"
       >
-        {/* Header */}
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b-2 border-[#6b4c30] bg-[#efe3c8] px-5 py-3">
-          <div>
-            <h2 className="font-display text-2xl font-bold text-[#231811]">{t('board.title')}</h2>
-            <p className="text-xs text-[#5d4a3a]">
+        {/* Header (pinned at top so Close & Clear remain reachable) */}
+        <div className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-b-2 border-[#6b4c30] bg-[#efe3c8] px-3 py-2 sm:gap-3 sm:px-5 sm:py-3">
+          <div className="min-w-0 flex-1">
+            <h2 className="font-display text-lg font-bold text-[#231811] sm:text-2xl">{t('board.title')}</h2>
+            <p className="text-[11px] leading-snug text-[#5d4a3a] sm:text-xs">
               {selectedClue
                 ? t('board.selectModeHint', { name: t(selectedClue.nameKey) })
                 : t('board.instructions')}
             </p>
           </div>
 
-          <div className="flex items-center gap-2">
-            <span className="font-mono-num text-xs font-semibold text-[#5d4a3a]">
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+            <span className="font-mono-num text-[11px] font-semibold text-[#5d4a3a] sm:text-xs">
               {t('board.linkedCount', { count: board.links.length })}
             </span>
             <button
               type="button"
               onClick={clearBoardLinks}
-              className="flex cursor-pointer items-center gap-1.5 rounded-lg border border-[#8a653f]/50 bg-[#fff9ec] px-3 py-1.5 text-xs font-semibold text-[#3b281a] hover:bg-[#f2e2c2]"
+              className="flex cursor-pointer items-center gap-1 rounded-lg border border-[#8a653f]/50 bg-[#fff9ec] px-2 py-1 text-[11px] font-semibold text-[#3b281a] hover:bg-[#f2e2c2] sm:gap-1.5 sm:px-3 sm:py-1.5 sm:text-xs"
             >
               <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
               {t('board.clearLinks')}
@@ -169,21 +170,23 @@ export function DeductionBoard() {
               type="button"
               onClick={() => setModal('none')}
               aria-label={t('menu.close')}
-              className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-lg border border-[#8a653f]/50 bg-[#fff9ec] text-[#3b281a] hover:bg-[#f2e2c2]"
+              className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-lg border border-[#8a653f]/50 bg-[#fff9ec] text-[#3b281a] hover:bg-[#f2e2c2] sm:h-9 sm:w-9"
             >
               <X className="h-4 w-4" aria-hidden="true" />
             </button>
           </div>
         </div>
 
-        {/* Corkboard Drag & Red-String Area */}
-        <div
-          ref={canvasRef}
-          onPointerMove={handlePointerMove}
-          onPointerUp={() => setDraggingId(null)}
-          onPointerLeave={() => setDraggingId(null)}
-          className="corkboard-bg relative min-h-[300px] flex-1 overflow-hidden border-b-2 border-[#6b4c30]"
-        >
+        {/* Scrollable body on mobile/short viewports; fixed split on desktop (lg+) */}
+        <div className="flex min-h-0 flex-1 flex-col overflow-y-auto overscroll-contain lg:overflow-hidden">
+          {/* Corkboard Drag & Red-String Area */}
+          <div
+            ref={canvasRef}
+            onPointerMove={handlePointerMove}
+            onPointerUp={() => setDraggingId(null)}
+            onPointerLeave={() => setDraggingId(null)}
+            className="corkboard-bg relative h-[320px] shrink-0 overflow-hidden border-b-2 border-[#6b4c30] sm:h-[380px] lg:h-auto lg:min-h-[280px] lg:flex-1 lg:shrink"
+          >
           {collectedClues.length === 0 ? (
             <div className="flex h-full items-center justify-center p-6">
               <div className="paper-panel max-w-md rounded-xl p-5 text-center text-sm font-medium text-[#3b281a]">
@@ -212,7 +215,7 @@ export function DeductionBoard() {
                     top: `${pos.y}%`,
                     transform: 'translate(-50%, -50%)',
                   }}
-                  className={`absolute w-40 cursor-grab select-none rounded-lg border-2 p-2 text-left shadow-lg transition active:cursor-grabbing sm:w-44 sm:p-2.5 ${
+                  className={`absolute w-[116px] touch-none cursor-grab select-none rounded-lg border-2 p-1.5 text-left shadow-lg transition active:cursor-grabbing sm:w-44 sm:p-2.5 ${
                     isSelected
                       ? 'z-[18] border-[#d92626] bg-[#fff3cf] ring-2 ring-[#f4cb66]'
                       : tone === 'contra'
@@ -231,7 +234,7 @@ export function DeductionBoard() {
                     }`}
                     aria-hidden="true"
                   />
-                  <div className="text-[11px] font-semibold uppercase tracking-wide text-[#7c5838]">
+                  <div className="text-[10px] font-semibold uppercase tracking-wide text-[#7c5838] sm:text-[11px]">
                     {t(
                       clue.kind === 'physical'
                         ? 'journal.kindPhysical'
@@ -240,10 +243,10 @@ export function DeductionBoard() {
                           : 'journal.kindTestimony',
                     )}
                   </div>
-                  <div className="mt-0.5 text-xs font-bold leading-snug text-[#231811]">
+                  <div className="mt-0.5 text-[11px] font-bold leading-snug text-[#231811] sm:text-xs">
                     {t(clue.nameKey)}
                   </div>
-                  <p className="mt-1 line-clamp-2 text-[11px] leading-snug text-[#5d4a3a]">
+                  <p className="mt-0.5 line-clamp-2 text-[10px] leading-snug text-[#5d4a3a] sm:mt-1 sm:text-[11px]">
                     {t(clue.descKey)}
                   </p>
                 </button>
@@ -314,7 +317,7 @@ export function DeductionBoard() {
                   top: `${clampedMy}px`,
                   transform: 'translate(-50%, -50%)',
                 }}
-                className={`pointer-events-none absolute z-30 max-w-[230px] rounded-md border px-2.5 py-1 text-center text-[11px] font-bold leading-tight text-[#fff8e8] shadow-md ${
+                className={`pointer-events-none absolute z-30 hidden max-w-[230px] rounded-md border px-2.5 py-1 text-center text-[11px] font-bold leading-tight text-[#fff8e8] shadow-md sm:block ${
                   contra
                     ? 'border-[#ffd43b] bg-[#8c1f1c]'
                     : 'border-[#f4cb66] bg-[#2b1c12]/95'
@@ -326,11 +329,31 @@ export function DeductionBoard() {
           )}
         </div>
 
+        {/* Compact link labels strip for narrow mobile screens so strings & cards stay unobstructed */}
+        {renderedLinks.some((r) => r.labelKey) && (
+          <div className="flex shrink-0 flex-wrap gap-1.5 border-b border-[#6b4c30]/40 bg-[#e6d5b2] px-3 py-2 sm:hidden">
+            {renderedLinks.map(({ link, contra, labelKey }) =>
+              labelKey ? (
+                <span
+                  key={`m-lbl-${link.a}-${link.b}`}
+                  className={`rounded-md border px-2 py-0.5 text-[11px] font-bold leading-snug text-[#fff8e8] ${
+                    contra
+                      ? 'border-[#ffd43b] bg-[#8c1f1c]'
+                      : 'border-[#f4cb66] bg-[#2b1c12]/95'
+                  }`}
+                >
+                  {t(labelKey)}
+                </span>
+              ) : null,
+            )}
+          </div>
+        )}
+
         {/* Bottom Deduction Controls: Timeline Order + Prime Suspect + Submit */}
-        <div className="grid gap-4 bg-[#efe3c8] p-4 lg:grid-cols-[1.5fr_1fr_auto] lg:items-end">
+        <div className="grid shrink-0 gap-3 bg-[#efe3c8] p-3 pb-5 sm:gap-4 sm:p-4 lg:grid-cols-[1.5fr_1fr_auto] lg:items-end lg:pb-4">
           {/* Timeline ordering */}
           <div>
-            <div className="mb-1.5 flex items-center gap-2 text-xs font-bold text-[#3b281a]">
+            <div className="mb-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-bold text-[#3b281a]">
               <span>{t('board.timelineTitle')}</span>
               {board.contradictionFound && (
                 <span className="flex items-center gap-1 text-[#9e2f2b]">
@@ -408,6 +431,7 @@ export function DeductionBoard() {
             <CheckCircle2 className="h-4 w-4" aria-hidden="true" />
             <span className="whitespace-nowrap">{t('board.submit')}</span>
           </button>
+        </div>
         </div>
       </div>
     </div>
